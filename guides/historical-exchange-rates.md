@@ -8,8 +8,8 @@ Exchange rates are quoted for today, but some of the most important questions ar
 
 ## Why you might need a historical rate
 
-- **Taxes**: many tax authorities require you to convert foreign income or gains at the rate on the transaction date (or a yearly average rate, depending on the country and the tax).
-- **Invoicing and accounting**: if you bill in a foreign currency, your books record the value at the exchange rate on the invoice date, and the difference at payment becomes an exchange gain or loss.
+- **Taxes**: tax authorities set their own rules for converting foreign income or gains. They may specify a transaction-date rate, an annual average, an accepted source or another method; check the applicable authority's current guidance for the tax and jurisdiction.
+- **Invoicing and accounting**: accounting standards and local rules govern the rate used to initially record foreign-currency transactions and later exchange differences. Check the applicable reporting framework and accounting policy.
 - **Insurance and claims**: losses abroad are often assessed at the rate on the loss date.
 - **Research and curiosity**: comparing prices across time only makes sense at consistent rates.
 
@@ -32,7 +32,7 @@ Look up the same date on two websites and you will often see slightly different 
 - **Buy vs sell vs mid**: a historical series may show mid-market rates while your receipt shows the customer rate, which includes a margin.
 - **Averaging windows**: "annual average rate" can mean the average of daily rates or a weighted average — the results differ slightly.
 
-For most personal purposes the differences are small. For tax filings, use the source your authority names; when none is named, a central-bank reference series is the defensible default.
+For tax filings and financial statements, use the source and method required by the relevant tax authority, accounting framework or reporting policy. Requirements vary by jurisdiction and transaction. If no source is prescribed, ask a qualified accountant or authority; a central-bank reference series may be useful for research but is not automatically acceptable for filing or reporting.
 
 ## Reading a rate table correctly
 
@@ -49,8 +49,8 @@ Over years, currency charts look dramatic — emerging-market currencies can los
 ## Practical workflow for a tax date
 
 1. Note the exact **transaction date** and the **currency pair and direction** you need.
-2. Pick your reference source (the one your authority or accountant prefers, otherwise a central-bank series).
-3. If the date is a weekend or holiday, apply the previous-business-day convention.
-4. Convert, then **save a screenshot or note of the source, series name and date** with your records. Future-you, or an auditor, will want the provenance.
+2. Check the applicable tax authority's instructions, accounting framework or reporting policy for the required source, rate and date convention.
+3. If the date is a weekend or holiday, follow the convention specified by that authority or policy; do not assume the previous business day applies.
+4. Convert, then save the source, series name, date and method with your records. For a filing or financial statement, confirm the method with the responsible authority or qualified accountant.
 
-Historical rates turn vague memories into precise numbers. The trick is not finding data — it is using one consistent, citable source and writing down which one you used.
+Historical rates help answer questions about past transactions and market movements. Choose a consistent source suited to the purpose, verify the applicable requirements for tax or accounting use, and record the source, method and date.

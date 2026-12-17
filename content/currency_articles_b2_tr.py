@@ -216,7 +216,7 @@ ARTICLES_B2["KWD"] = {
 ARTICLES_B2["KZT"] = {
     "sections": [
         ("h", "Kazak tengesinin kısa tarihi"),
-        ("p", "Kazakistan, kendi para birimini piyasaya süren eski Sovyetler Birliği'nin ilk Orta Asya cumhuriyeti oldu; 15 Kasım 1993'te Rus rubelinin yerine geçmek üzere tengiyi kullanıma soktu. Ad, Rusçadaki para kelimesiyle aynı eski Türkçe kökü paylaşır — bölgenin ticaret geleneklerinin ne kadar derin olduğunun bir hatırlatıcısı."),
+        ("p", "Kazakistan, Rus rubelinin yerine geçmek üzere tengiyi 15 Kasım 1993’te kullanıma soktu."),
         ("p", "Tengenin ilk iki on yılı bir petrol patlamasıyla çakıştı: Kazakistan, dünyanın kayda değer ham petrol ihracatçılarından biri hâline geldi, Ulusal Banka rezerv biriktirdi ve yıllarca tenge, dolara karşı yönetilen bantlarda işlem gördü. 2014–2015 petrol fiyatı çöküşü bunu sona erdirdi: bir değer kaybının ardından tenge Ağustos 2015'te dalgalanmaya bırakıldı ve merkez bankası enflasyon hedeflemesine geçti."),
         ("p", "Son yıllar çalkantılı geçti — Ocak 2022'deki toplumsal huzursuzluk, Ukrayna'daki savaştan taşan etkiler ve Ulusal Banka'yı agresif biçimde faiz artırmaya zorlayan enflasyon sıçraması. Bütün bunlara rağmen tenge, bölgenin en likit para birimi olmaya devam ediyor; arkasında işleyen bir piyasa ve derin rezervler var."),
         ("h", "KZT döviz kurunu ne etkiler?"),
@@ -237,7 +237,7 @@ ARTICLES_B2["KZT"] = {
         ("Tenge 2015'te neden bu denli sert düştü?",
          "Petrol fiyatlarının düşmesi ülkenin dolar gelirini kesti ve eski sabitlemeyi savunmak sürdürülemez hâle geldi. Bir değer kaybının ardından merkez bankası kuru piyasaya bıraktı ve enflasyon hedeflemesine geçti."),
         ("Tenge ne zaman kullanıma sunuldu?",
-         "15 Kasım 1993'te, Rus rubelinin yerine — Kazakistan, kendi para birimini ihraç eden ilk Orta Asyalı eski Sovyet cumhuriyeti oldu."),
+         "15 Kasım 1993’te Rus rubelinin yerine."),
     ],
 }
 

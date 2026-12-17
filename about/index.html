@@ -18,20 +18,15 @@
 <link rel="alternate" hreflang="hi" href="https://fxverter.com/hi/about/">
 <link rel="alternate" hreflang="ar" href="https://fxverter.com/ar/about/">
 <link rel="alternate" hreflang="it" href="https://fxverter.com/it/about/">
-<link rel="alternate" hreflang="th" href="https://fxverter.com/th/about/">
 <link rel="alternate" hreflang="tr" href="https://fxverter.com/tr/about/">
 <link rel="alternate" hreflang="id" href="https://fxverter.com/id/about/">
 <link rel="alternate" hreflang="ms" href="https://fxverter.com/ms/about/">
-<link rel="alternate" hreflang="tl" href="https://fxverter.com/tl/about/">
 <link rel="alternate" hreflang="nl" href="https://fxverter.com/nl/about/">
 <link rel="alternate" hreflang="pl" href="https://fxverter.com/pl/about/">
 <link rel="alternate" hreflang="uk" href="https://fxverter.com/uk/about/">
 <link rel="alternate" hreflang="sv" href="https://fxverter.com/sv/about/">
 <link rel="alternate" hreflang="vi" href="https://fxverter.com/vi/about/">
 <link rel="alternate" hreflang="el" href="https://fxverter.com/el/about/">
-<link rel="alternate" hreflang="lo" href="https://fxverter.com/lo/about/">
-<link rel="alternate" hreflang="bn" href="https://fxverter.com/bn/about/">
-<link rel="alternate" hreflang="fa" href="https://fxverter.com/fa/about/">
 <link rel="alternate" hreflang="cs" href="https://fxverter.com/cs/about/">
 <link rel="alternate" hreflang="ro" href="https://fxverter.com/ro/about/">
 <link rel="alternate" hreflang="da" href="https://fxverter.com/da/about/">
@@ -367,9 +362,17 @@ if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
 <h2>Why we built it</h2>
 <p>Most converter sites bury the actual rate under pop-ups, sign-up walls and app-install nagging. We wanted the opposite: a fast, private tool that shows the honest mid-market reference rate first and gets out of the way. The whole product is one static page that works on any device, in 29 languages, even offline after installation.</p>
 <h2>What makes it different</h2>
-<ul><li>No account, no tracking — conversions run locally in your browser</li><li>Three switchable public data sources: Frankfurter (European Central Bank reference rates), ExchangeRate-API and the Fawaz Currency API</li><li>56 major currencies with dedicated pages: live conversion tables, 30/90-day trend charts and currency profiles</li><li>Plain-language guides that explain how exchange rates actually work</li><li>Installable as an app (PWA) that keeps working offline with the last known rates</li></ul>
-<h2>The data</h2>
+<ul><li>No account is required. Conversion amounts stay in your browser, while rate and font services receive connection metadata; see the Privacy Policy for details.</li><li>Three switchable public data sources: Frankfurter (European Central Bank reference rates), ExchangeRate-API and the Fawaz Currency API</li><li>56 major currencies with dedicated pages: live conversion tables, 30/90-day trend charts and currency profiles</li><li>Plain-language guides that explain how exchange rates actually work</li><li>Installable as an app (PWA) that keeps working offline with the last known rates</li></ul>
+<h2>How we source and verify rates</h2>
 <p>Rates are indicative reference rates from public central-bank and market sources, updated daily. They are the same benchmark you see on Google or in financial news — useful for comparison and planning, not a contractual quote for a specific transfer.</p>
+<p>Our default feed is the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" rel="noopener">European Central Bank's euro reference rates</a>, published once each working day around 16:00 CET and delivered through the Frankfurter API. For currencies the ECB does not publish, we fall back to ExchangeRate-API and the Fawaz Currency API. Each currency page names the source it uses, and pair pages show the date of the reference-rate snapshot they display.</p>
+<p>Reference rates are not transaction rates. Banks, card networks and transfer services add their own margin and fees, so the rate you actually pay will differ. We publish the benchmark, not a quote for a specific transfer.</p>
+<h2>How our content is produced and reviewed</h2>
+<p>Currency profiles and guides are written for people who need to understand a rate, not for traders. Factual claims about currency regimes, central banks and monetary history are checked against primary sources — central-bank publications, the <a href="https://www.bis.org/statistics/rpfx22.htm" rel="noopener">BIS Triennial Survey</a> and <a href="https://data.imf.org/" rel="noopener">IMF data</a> — and every currency article links its sources at the bottom of the page.</p>
+<p>We do not publish an article-by-article review date or claim a fixed review schedule. Pair pages show the date of the rate snapshot, not a content review date. When we identify a material change, such as a currency regime change, we update the affected pages. If you spot an error, write to <a href="mailto:hello@fxverter.com">hello@fxverter.com</a> with the page URL and correction; you can also suggest changes through the public GitHub repository. We read reports and aim to reply within a few working days.</p>
+<h2>Advertising and editorial independence</h2>
+<p>Fxverter may display advertising to cover hosting and development costs. Advertisers do not review, approve or influence our content, and we do not sell placement in articles or guides. Where required by law, personalized advertising is shown only with consent.</p>
+<p>Voluntary contributions through the support page help keep the site free. They do not buy influence over content, rankings or rates.</p>
 <h2>Who is behind it</h2>
 <p>Fxverter is built and maintained by an independent developer and supported by its users. The complete source code is public on GitHub — anyone can audit it, self-host it or contribute improvements.</p>
 <p>Questions, corrections or ideas? Write to <a href="mailto:hello@fxverter.com">hello@fxverter.com</a> — we read everything.</p>

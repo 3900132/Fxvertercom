@@ -8,28 +8,27 @@ menggabungkan keduanya ke PAIR_UI / PAIR_CONTENT untuk bahasa id.
 """
 
 PAIR_UI_L10N = {
-    "pairConvert": "Konverter real-time",
-    "pairRateHead": "Kurs saat ini",
-    "pairAsOf": "Kurs referensi per {d}. Konverter real-time di atas selalu mengambil kurs terbaru — tabel di bawah adalah cuplikan saat halaman dibangun, untuk gambaran.",
+    "pairConvert": 'Konverter kurs referensi',
+    "pairRateHead": 'Kurs referensi',
+    "pairAsOf": 'Kurs referensi per {d}. Konverter mengambil kurs dari penyedia data yang tersedia; tabel di bawah adalah cuplikan saat halaman dibuat, hanya sebagai gambaran.',
     "pairAmounts": "Jumlah umum: {f} ke {t}",
     "pairReverse": "Jumlah umum: {t} ke {f}",
     "pairMore": "Konversi {f} lainnya",
     "pairMorePairs": "Pasangan mata uang lainnya",
     "pairIntroHead": "Tentang nilai tukar {f} ke {t}",
     "pairCurLinks": "Halaman mata uang",
-    "pairMetaTmpl": ("Konversi {f} ke {t} dengan kurs real-time: kurs {f}/{t} hari ini, kalkulator gratis, "
-                     "tabel jumlah umum dan apa yang memengaruhi pasangan mata uang ini."),
+    "pairMetaTmpl": ('Konversikan {f} ke {t} dengan kurs referensi yang dipublikasikan: kurs referensi {f}/{t}, kalkulator gratis, tabel jumlah umum, dan faktor yang memengaruhi pasangan ini.'),
 }
 
 PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → EUR ─────────────────────────
     "USD-EUR": {
         "title": "USD ke EUR — kurs hari ini, konverter gratis dan tabel jumlah",
-        "description": "Konversi dolar AS ke euro dengan kurs real-time: nilai tukar USD/EUR hari ini, kalkulator gratis, tabel jumlah umum dan faktor yang memengaruhi pasangan ini.",
+        "description": "Konversi dolar AS ke euro dengan kurs indikatif: nilai tukar USD/EUR hari ini, kalkulator gratis, tabel jumlah umum dan faktor yang memengaruhi pasangan ini.",
         "h1": "USD ke EUR — konversi dolar AS ke euro",
         "intro": [
             "USD/EUR adalah pasangan mata uang yang paling banyak diperdagangkan di dunia — sekitar seperempat seluruh perputaran pasar valas — itulah sebabnya pasangan ini memiliki spread paling rapat dan pasar terdalam dari segala konversi. Kursnya semata harga satu dolar AS dalam euro, ditentukan terus-menerus oleh perdagangan global, arus investasi, dan selisih suku bunga antara Federal Reserve dan Bank Sentral Eropa.",
-            "Untuk konversi sehari-hari, pertanyaan praktisnya adalah berapa margin yang Anda bayarkan di atas kurs tengah pasar yang ditampilkan di sini. Bank biasanya menambahkan 1–4 persen; layanan kartu dan transfer bervariasi lebar. Memeriksa kurs real-time sebelum pembelian atau transfer langsung memberi tahu apakah sebuah penawaran adil.",
+            "Untuk konversi sehari-hari, pertanyaan praktisnya adalah berapa margin yang Anda bayarkan di atas kurs tengah pasar yang ditampilkan di sini. Biaya berbeda menurut penyedia dan transaksi. Bandingkan kurs yang ditawarkan, semua biaya, dan jumlah akhir yang diterima sebelum memilih.",
         ],
         "faq": [
             ("Bagaimana nilai tukar USD ke EUR ditentukan?",
@@ -41,7 +40,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → GBP ─────────────────────────
     "USD-GBP": {
         "title": "USD ke GBP — kurs hari ini, konverter gratis dan pendorong utama pound",
-        "description": "Konversi dolar AS ke pound sterling dengan kurs real-time: kurs USD/GBP hari ini, kalkulator gratis, tabel jumlah dan faktor yang menggerakkan pound.",
+        "description": "Konversi dolar AS ke pound sterling dengan kurs indikatif: kurs USD/GBP hari ini, kalkulator gratis, tabel jumlah dan faktor yang menggerakkan pound.",
         "h1": "USD ke GBP — konversi dolar AS ke pound sterling",
         "intro": [
             "Kurs dolar–pound, dijuluki “cable” merujuk pada kabel telegraf transatlantik yang pertama kali mengantarnya pada 1860-an, adalah salah satu kurs yang paling lama terus dikutip di dunia. Kini kurs ini mencerminkan selisih suku bunga antara Federal Reserve dan Bank of England, inflasi Inggris, serta kondisi perdagangan dan fiskal Britania.",
@@ -57,7 +56,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → JPY ─────────────────────────
     "USD-JPY": {
         "title": "USD ke JPY — kurs hari ini, kalkulator gratis dan tabel nilai tukar",
-        "description": "Konversi dolar AS ke yen Jepang dengan kurs real-time: kurs USD/JPY hari ini, kalkulator gratis, tabel jumlah dan faktor yang menggerakkan yen.",
+        "description": "Konversi dolar AS ke yen Jepang dengan kurs indikatif: kurs USD/JPY hari ini, kalkulator gratis, tabel jumlah dan faktor yang menggerakkan yen.",
         "h1": "USD ke JPY — konversi dolar AS ke yen Jepang",
         "intro": [
             "USD/JPY adalah pasangan mata uang paling banyak diperdagangkan kedua di dunia dan barometer klasik selisih suku bunga Amerika–Jepang. Karena suku bunga Jepang bertahun-tahun bertahan dekat nol, yen menjadi mata uang pendanaan favorit dunia — ia melemah saat pasar percaya diri dan menguat tajam saat krisis membongkar posisi-posisi itu.",
@@ -73,7 +72,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → CNY ─────────────────────────
     "USD-CNY": {
         "title": "USD ke CNY — kurs hari ini, konverter gratis dan cara kerja kurs terkelola",
-        "description": "Konversi dolar AS ke yuan Tiongkok dengan kurs real-time: kurs USD/CNY hari ini, kalkulator gratis, tabel jumlah dan cara kerja kurs terkelola.",
+        "description": "Konversi dolar AS ke yuan Tiongkok dengan kurs indikatif: kurs USD/CNY hari ini, kalkulator gratis, tabel jumlah dan cara kerja kurs terkelola.",
         "h1": "USD ke CNY — konversi dolar AS ke yuan Tiongkok",
         "intro": [
             "Kurs dolar–yuan adalah pasangan mata uang terbesar yang dikelola oleh bank sentral. Setiap pagi People’s Bank of China menetapkan fixing harian, dan kurs onshore (CNY) hanya boleh bergerak dalam koridor di sekitarnya — alasan USD/CNY bergerak jauh lebih kecil dari hari ke hari dibanding bobot ekonominya.",
@@ -81,7 +80,7 @@ PAIR_CONTENT_L10N = {
         ],
         "faq": [
             ("Apakah yuan Tiongkok dapat dikonversi bebas?",
-             "Belum sepenuhnya. Konversi terkait perdagangan mudah, tetapi arus investasi lintas batas dikendalikan lewat kuota dan izin. Karena itu versi offshore (CNH) diperdagangkan sedikit berbeda dari CNY onshore — selisihnya mencerminkan seberapa mahal memindahkan uang melewati perbatasan."),
+             "Belum sepenuhnya. Konversi terkait perdagangan mudah, tetapi arus investasi lintas batas tunduk pada aturan pengendalian modal dan perizinan. Karena itu versi offshore (CNH) diperdagangkan sedikit berbeda dari CNY onshore — selisihnya mencerminkan seberapa mahal memindahkan uang melewati perbatasan."),
             ("Mengapa USD/CNY nyaris tidak bergerak dibanding pasangan lain?",
              "Karena dikelola oleh bank sentral. Fixing harian dan koridor perdagangan menjaga kurs stabil terhadap dolar, sejalan dengan preferensi kebijakan Tiongkok akan keteraturan dalam perdagangan. Terkelola bukan berarti tetap: dalam hitungan bulan dan tahun kurs tetap bergerak mengikuti fundamental."),
         ],
@@ -89,7 +88,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → INR ─────────────────────────
     "USD-INR": {
         "title": "USD ke INR — kurs hari ini, konverter gratis dan koridor remitansi",
-        "description": "Konversi dolar AS ke rupee India dengan kurs real-time: kurs USD/INR hari ini, kalkulator gratis, tabel jumlah dan faktor yang menggerakkan rupee.",
+        "description": "Konversi dolar AS ke rupee India dengan kurs indikatif: kurs USD/INR hari ini, kalkulator gratis, tabel jumlah dan faktor yang menggerakkan rupee.",
         "h1": "USD ke INR — konversi dolar AS ke rupee India",
         "intro": [
             "USD/INR adalah salah satu koridor remitansi terpenting di dunia — India menerima remitansi lebih banyak daripada negara mana pun — dan pasangan pasar berkembang yang ramai diperdagangkan. Reserve Bank of India mengendalikan volatilitas, bukan level: ia menghaluskan pergerakan tajam dengan cadangannya tetapi membiarkan rupee menemukan tren jangka panjangnya.",
@@ -99,13 +98,13 @@ PAIR_CONTENT_L10N = {
             ("Mengapa rupee India terdepresiasi dari waktu ke waktu?",
              "Terutama karena diferensial inflasi dan defisit perdagangan: India mengimpor jauh lebih banyak daripada mengekspor, dan selisihnya dibiayai masuknya modal. RBI menghaluskan lintasannya, tetapi selama puluhan tahun rupee perlahan melemah terhadap dolar — hal yang wajar bagi ekonomi berkembang."),
             ("Bagaimana mendapatkan kurs terbaik saat mengirim uang ke India?",
-             "Bandingkan kurs yang ditawarkan dengan kurs tengah pasar sebelum mengirim, bukan hanya biayanya. Layanan remitansi khusus biasanya mengungguli transfer bank pada koridor ini, dan selisih 1 persen pun berarti besar untuk transfer keluarga rutin selama setahun."),
+             "Bandingkan kurs yang ditawarkan dengan kurs tengah pasar sebelum mengirim, bukan hanya biayanya. Biaya dan kurs berbeda menurut penyedia serta jenis transfer. Bandingkan total yang diterima setelah semua biaya sebelum memilih."),
         ],
     },
     # ───────────────────────── USD → CAD ─────────────────────────
     "USD-CAD": {
         "title": "USD ke CAD — kurs hari ini, konverter gratis dan penggerak loonie",
-        "description": "Konversi dolar AS ke dolar Kanada dengan kurs real-time: kurs USD/CAD hari ini, kalkulator gratis, tabel jumlah dan faktor yang menggerakkan loonie.",
+        "description": "Konversi dolar AS ke dolar Kanada dengan kurs indikatif: kurs USD/CAD hari ini, kalkulator gratis, tabel jumlah dan faktor yang menggerakkan loonie.",
         "h1": "USD ke CAD — konversi dolar AS ke dolar Kanada",
         "intro": [
             "USD/CAD — “loonie” — adalah pasangan lima besar dunia yang dibangun di atas salah satu hubungan dagang terbesar di bumi. Kanada mengirim kira-kira tiga perempat ekspornya ke Amerika Serikat, sehingga pasangan ini diperdagangkan kuat pada pertumbuhan AS, harga energi (Kanada pengekspor minyak utama), dan selisih suku bunga antara Fed dan Bank of Canada.",
@@ -121,7 +120,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → AUD ─────────────────────────
     "USD-AUD": {
         "title": "USD ke AUD — kurs hari ini, kalkulator gratis dan tabel konversi",
-        "description": "Konversi dolar AS ke dolar Australia dengan kurs real-time: kurs USD/AUD hari ini, kalkulator gratis, tabel jumlah dan faktor yang menggerakkan Aussie.",
+        "description": "Konversi dolar AS ke dolar Australia dengan kurs indikatif: kurs USD/AUD hari ini, kalkulator gratis, tabel jumlah dan faktor yang menggerakkan Aussie.",
         "h1": "USD ke AUD — konversi dolar AS ke dolar Australia",
         "intro": [
             "Dolar Australia adalah mata uang komoditas klasik: nasibnya mengikuti ekspor bijih besi, batu bara, dan gas, dan terutama permintaan Tiongkok atas semuanya. USD/AUD dengan demikian menjadi salah satu indikator waktu-nyata paling bersih untuk nafsu risiko global — Aussie menguat saat perdagangan dunia membludak dan melemah pada episode penghindaran risiko.",
@@ -137,7 +136,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → CHF ─────────────────────────
     "USD-CHF": {
         "title": "USD ke CHF — kurs hari ini, konverter gratis dan peran SNB",
-        "description": "Konversi dolar AS ke franc Swiss dengan kurs real-time: kurs USD/CHF hari ini, kalkulator gratis, tabel jumlah dan faktor yang menggerakkan franc.",
+        "description": "Konversi dolar AS ke franc Swiss dengan kurs indikatif: kurs USD/CHF hari ini, kalkulator gratis, tabel jumlah dan faktor yang menggerakkan franc.",
         "h1": "USD ke CHF — konversi dolar AS ke franc Swiss",
         "intro": [
             "Franc Swiss adalah mata uang tempat berlindung aman utama dunia: ketika perang, tekanan perbankan, atau kepanikan pasar melanda, uang mengalir ke Swiss dan CHF menguat. USD/CHF karena itu cenderung turun dalam krisis global bahkan saat dolar sendiri menjadi tempat perlindungan — franc semata tempat berteduh yang lebih kuat.",
@@ -153,23 +152,23 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → MXN ─────────────────────────
     "USD-MXN": {
         "title": "USD ke MXN — kurs hari ini, konverter gratis dan pasar paling likuid",
-        "description": "Konversi dolar AS ke peso Meksiko dengan kurs real-time: kurs USD/MXN hari ini, kalkulator gratis, tabel jumlah dan pasangan paling likuid di benua Amerika.",
+        "description": "Konversi dolar AS ke peso Meksiko dengan kurs indikatif: kurs USD/MXN hari ini, kalkulator gratis, tabel jumlah dan pasangan paling likuid di benua Amerika.",
         "h1": "USD ke MXN — konversi dolar AS ke peso Meksiko",
         "intro": [
             "USD/MXN adalah pasangan mata uang pasar berkembang paling banyak diperdagangkan di benua Amerika dan salah satu yang paling likuid di dunia. Peso diperdagangkan pada segala hal yang menggerakkan ekonomi AS — kebijakan dagang, pertumbuhan, selisih suku bunga antara Fed dan Banxico — ditambah harga minyak dan koridor remitansi raksasa dari Amerika Serikat.",
-            "Karena sangat likuid, pasangan ini bergerak cepat terhadap sentimen risiko global: target carry trade klasik yang menguat di pasar tenang dan melompat liar saat kepanikan. Bagi pelancong dan pengirim remitansi, margin 3–6 persen lazim di bandara — kurs tengah pasar di bawah adalah tolok ukur pembanding.",
+            "Karena sangat likuid, pasangan ini bergerak cepat terhadap sentimen risiko global: target carry trade klasik yang menguat di pasar tenang dan melompat liar saat kepanikan. Bagi pelancong dan pengirim remitansi, biaya penukaran di bandara berbeda menurut penyedia dan transaksi. Bandingkan kurs, semua biaya, dan jumlah akhir yang diterima.",
         ],
         "faq": [
             ("Mengapa USD/MXN begitu volatil?",
              "Suku bunga tinggi di Meksiko menarik uang carry jangka pendek yang pergi cepat dalam situasi stres; peso juga aset referensi bagi seluruh perdagangan dan berita politik AS–Meksiko. Kombinasinya membuatnya likuid tetapi mudah tersentak — pergerakan harian besar adalah hal normal, bukan kerusakan."),
             ("Apa cara termurah mengirim dolar ke Meksiko?",
-             "Layanan remitansi khusus secara konsisten mengungguli bank dan toko transfer tunai pada koridor ini. Bandingkan jumlah yang sampai dengan kurs tengah pasar: pada transfer 300 dolar, selisih antara penawaran yang adil dan margin 5 persen bisa setara upah harian penuh di sana."),
+             "Biaya dan kurs berbeda menurut penyedia serta jenis transfer. Bandingkan jumlah akhir yang diterima setelah semua biaya."),
         ],
     },
     # ───────────────────────── USD → PHP ─────────────────────────
     "USD-PHP": {
         "title": "USD ke PHP — kurs hari ini, konverter gratis dan remitansi OFW",
-        "description": "Konversi dolar AS ke peso Filipina dengan kurs real-time: kurs USD/PHP hari ini, kalkulator gratis, tabel jumlah dan koridor remitansi besar Filipina.",
+        "description": "Konversi dolar AS ke peso Filipina dengan kurs indikatif: kurs USD/PHP hari ini, kalkulator gratis, tabel jumlah dan koridor remitansi besar Filipina.",
         "h1": "USD ke PHP — konversi dolar AS ke peso Filipina",
         "intro": [
             "Peso Filipina ditopang salah satu arus remitansi terbesar dunia: jutaan pekerja Filipina di luar negeri (OFW) mengirim uang pulang, dan masuk dolar itu adalah pilar ekonomi. USD/PHP dengan demikian diperdagangkan pada nafsu risiko global, harga minyak (Filipina importir bersih), dan kebijakan Bangko Sentral ng Pilipinas.",
@@ -185,10 +184,10 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → GBP ────────────────────────
     "EUR-GBP": {
         "title": "EUR ke GBP — kurs hari ini, konverter gratis dan tabel jumlah",
-        "description": "Konversi euro ke pound sterling dengan kurs real-time: kurs EUR/GBP hari ini, kalkulator gratis, tabel jumlah dan faktor yang memengaruhi pasangan ini.",
+        "description": "Konversi euro ke pound sterling dengan kurs indikatif: kurs EUR/GBP hari ini, kalkulator gratis, tabel jumlah dan faktor yang memengaruhi pasangan ini.",
         "h1": "EUR ke GBP — konversi euro ke pound sterling",
         "intro": [
-            "EUR/GBP adalah cross Eropa klasik: dua ekonomi yang mengirim kira-kira separuh perdagangannya satu sama lain, dipisahkan satu perbatasan mata uang. Karena keduanya mata uang negara maju berinflasi rendah, pasangan ini bergerak jauh lebih kecil daripada cross dolar — hakikatnya taruhan pada keberuntungan relatif kawasan euro dan Inggris.",
+            "EUR/GBP adalah cross Eropa klasik yang menghubungkan kawasan euro dan Inggris. Hubungan dagang keduanya penting, tetapi porsinya bergantung pada ukuran yang digunakan. Karena keduanya mata uang negara maju berinflasi rendah, pasangan ini bergerak jauh lebih kecil daripada cross dolar — hakikatnya taruhan pada keberuntungan relatif kawasan euro dan Inggris.",
             "Selisih suku bunga antara ECB dan Bank of England menggerakkan sebagian besar tren, sementara berita politik dan fiskal Inggris menyumbang lonjakan. Bagi pekerja lintas selat, pensiunan, dan bisnis, stabilitas pasangan ini justru membuat perbedaan kurs kecil makin berarti: margin 1 persen adalah porsi besar dari total pergerakan tahunan.",
         ],
         "faq": [
@@ -201,7 +200,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → CHF ────────────────────────
     "EUR-CHF": {
         "title": "EUR ke CHF — kurs hari ini, konverter gratis dan peran Bank Nasional Swiss",
-        "description": "Konversi euro ke franc Swiss dengan kurs real-time: kurs EUR/CHF hari ini, kalkulator gratis, tabel jumlah dan peran SNB pada pasangan ini.",
+        "description": "Konversi euro ke franc Swiss dengan kurs indikatif: kurs EUR/CHF hari ini, kalkulator gratis, tabel jumlah dan peran SNB pada pasangan ini.",
         "h1": "EUR ke CHF — konversi euro ke franc Swiss",
         "intro": [
             "EUR/CHF adalah uji lakmus tempat berlindung aman Eropa: setiap kali tekanan kawasan euro meningkat — krisis utang 2011, kepanikan perbankan, perang di benua itu — uang mengalir ke Swiss dan pasangan ini turun. Bank Nasional Swiss memantau kurs ini lebih ketat daripada kurs mana pun, dan berulang kali berintervensi agar franc tidak mencekik ekspor Swiss.",
@@ -217,7 +216,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → PLN ────────────────────────
     "EUR-PLN": {
         "title": "EUR ke PLN — kurs hari ini, konverter gratis dan prospek adopsi euro",
-        "description": "Konversi euro ke zloty Polandia dengan kurs real-time: kurs EUR/PLN hari ini, kalkulator gratis, tabel jumlah dan faktor yang menggerakkan zloty.",
+        "description": "Konversi euro ke zloty Polandia dengan kurs indikatif: kurs EUR/PLN hari ini, kalkulator gratis, tabel jumlah dan faktor yang menggerakkan zloty.",
         "h1": "EUR ke PLN — konversi euro ke zloty Polandia",
         "intro": [
             "Polandia adalah ekonomi terbesar keenam Uni Eropa yang masih memakai mata uangnya sendiri, dan zloty adalah mata uang non-euro Uni Eropa yang paling banyak diperdagangkan. EUR/PLN diperdagangkan pada selisih suku bunga dengan Bank Nasional Polandia (NBP), dana Uni Eropa yang mengalir ke timur, pesanan pabrik Jerman bagi industri Polandia, dan risiko geopolitik kawasan.",
@@ -233,7 +232,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── GBP → JPY ────────────────────────
     "GBP-JPY": {
         "title": "GBP ke JPY — kurs hari ini, konverter gratis dan pasangan paling volatil",
-        "description": "Konversi pound sterling ke yen Jepang dengan kurs real-time: kurs GBP/JPY hari ini, kalkulator gratis, tabel jumlah pasangan yang paling volatil.",
+        "description": "Konversi pound sterling ke yen Jepang dengan kurs indikatif: kurs GBP/JPY hari ini, kalkulator gratis, tabel jumlah pasangan yang paling volatil.",
         "h1": "GBP ke JPY — konversi pound sterling ke yen Jepang",
         "intro": [
             "GBP/JPY — pedagang lama menyebutnya “the beast” atau “the dragon” — adalah salah satu pasangan besar paling volatil. Ia menumpuk dua mesin risiko sekaligus: sensitivitas sterling terhadap berita politik dan fiskal Inggris, dan peran yen sebagai mata uang pendanaan dunia yang membuatnya berayun keras setiap sentimen global berbalik.",
@@ -249,7 +248,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── AUD → JPY ────────────────────────
     "AUD-JPY": {
         "title": "AUD ke JPY — kurs hari ini, konverter gratis dan barometer risiko global",
-        "description": "Konversi dolar Australia ke yen Jepang dengan kurs real-time: kurs AUD/JPY hari ini, kalkulator gratis, tabel jumlah barometer risiko ini.",
+        "description": "Konversi dolar Australia ke yen Jepang dengan kurs indikatif: kurs AUD/JPY hari ini, kalkulator gratis, tabel jumlah barometer risiko ini.",
         "h1": "AUD ke JPY — konversi dolar Australia ke yen Jepang",
         "intro": [
             "AUD/JPY adalah barometer risiko termurni di pasar mata uang. Dolar Australia mewakili pertumbuhan global dan permintaan komoditas — terutama permintaan industri Tiongkok — sementara yen mewakili keamanan. Saat ekonomi dunia tumbuh, pasangan ini memanjat; saat kepanikan melanda, ia jatuh lebih cepat daripada hampir semua cross besar lain.",

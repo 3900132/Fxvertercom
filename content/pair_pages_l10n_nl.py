@@ -8,40 +8,39 @@ versie. build-lang-pages.py voegt beide samen in PAIR_UI / PAIR_CONTENT.
 """
 
 PAIR_UI_L10N = {
-    "pairConvert": "Live omrekenaar",
-    "pairRateHead": "Actuele wisselkoers",
-    "pairAsOf": "Referentiekoers van {d}. De live omrekenaar hierboven haalt altijd de nieuwste koers op — de tabellen hieronder zijn een momentopname bij het bouwen van de site, ter oriëntatie.",
+    "pairConvert": 'Omrekenaar met referentiekoers',
+    "pairRateHead": 'Referentiewisselkoers',
+    "pairAsOf": 'Referentiekoers van {d}. De omrekenaar haalt een koers op bij een beschikbare dataleverancier; de tabellen hieronder zijn een momentopname bij het bouwen van de pagina, ter oriëntatie.',
     "pairAmounts": "Gebruikelijke bedragen: {f} in {t}",
     "pairReverse": "Gebruikelijke bedragen: {t} in {f}",
     "pairMore": "Meer {f}-omrekeningen",
     "pairMorePairs": "Meer valutaparen",
     "pairIntroHead": "Over de wisselkoers van {f} naar {t}",
     "pairCurLinks": "Valutapagina’s",
-    "pairMetaTmpl": ("Bereken {f} naar {t} met actuele wisselkoersen: de koers {f}/{t} van vandaag, een gratis omrekenaar, "
-                     "tabellen met gebruikelijke bedragen en wat dit valutapaar beweegt."),
+    "pairMetaTmpl": ('Reken {f} om naar {t} met een gepubliceerde referentiekoers: referentiekoers {f}/{t}, een gratis omrekenaar, tabellen met gangbare bedragen en factoren die dit paar beïnvloeden.'),
 }
 
 PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → EUR ─────────────────────────
     "USD-EUR": {
         "title": "USD naar EUR — koers van vandaag, gratis omrekenaar en bedragtabellen",
-        "description": "Dollar naar euro omrekenen met live koersen: de USD/EUR-koers van vandaag, een gratis omrekenaar, tabellen met gebruikelijke bedragen en wat dit paar beweegt.",
+        "description": "Dollar naar euro omrekenen met indicatieve koersen: de USD/EUR-koers van vandaag, een gratis omrekenaar, tabellen met gebruikelijke bedragen en wat dit paar beweegt.",
         "h1": "USD naar EUR — Amerikaanse dollar naar euro omrekenen",
         "intro": [
             "USD/EUR is het meest verhandelde valutapaar ter wereld — ruwweg een kwart van de totale deviezenomzet — en heeft daardoor de nauwste spreads en de diepste markt van alle omrekeningen. De koers is niets meer of minder dan de prijs van één Amerikaanse dollar in euro’s, voortdurend vastgesteld door wereldhandel, investeringsstromen en de rentekloof tussen de Federal Reserve en de Europese Centrale Bank.",
-            "Bij alledaagse omrekeningen is de praktische vraag welke marge u betaalt boven de middenkoers die hier staat. Banken tellen doorgaans 1–4 procent op; kaart- en overschrijvingsdiensten lopen sterk uiteen. Wie vóór een aankoop of overboeking de live koers controleert, ziet meteen of een aanbod eerlijk is.",
+            "Vergelijk bij alledaagse omrekeningen de toegepaste koers, kosten en het bedrag dat de ontvanger krijgt met de referentiekoers die hier staat. Kosten verschillen per aanbieder en transactie; controleer alle voorwaarden voordat u kiest.",
         ],
         "faq": [
             ("Hoe wordt de wisselkoers USD naar EUR bepaald?",
              "Hij zweeft vrij — vraag en aanbod naar de twee munten bepalen de koers rond de klok, beïnvloed vooral door het rentebeleid van de Fed en de ECB, de inflatie aan weerszijden van de Atlantische Oceaan en het wereldwijde risicosentiment. Er bestaat geen vast of beheerd doel."),
             ("Wanneer is het beste moment om USD naar EUR om te rekenen?",
-             "De liquiditeit is het diepst en de spreads het nauwst tijdens de overlapping van de Europese en Amerikaanse handelsuren (ruwweg 13:00–17:00 UTC). Niemand kan de korte termijnrichting betrouwbaar voorspellen, dus voor grote bedragen is het verstandiger in delen om te rekenen dan op een betere dag te wachten."),
+             "De liquiditeit is doorgaans het grootst en de spreads het kleinst wanneer de Europese en Amerikaanse handelsuren overlappen (ongeveer 13:00–17:00 UTC), maar dat garandeert niet voor elke transactie een betere koers. Niemand kan de korte termijn betrouwbaar voorspellen; of u een groot bedrag in één keer of in delen omrekent, hangt af van uw behoeften en de voorwaarden."),
         ],
     },
     # ───────────────────────── USD → GBP ─────────────────────────
     "USD-GBP": {
         "title": "USD naar GBP — actuele wisselkoers, omrekenaar en wat het pond beweegt",
-        "description": "Amerikaanse dollars naar Britse ponden omrekenen met live koersen: de USD/GBP-koers van vandaag, een gratis omrekenaar en wat het pond beweegt.",
+        "description": "Amerikaanse dollars naar Britse ponden omrekenen met indicatieve koersen: de USD/GBP-koers van vandaag, een gratis omrekenaar en wat het pond beweegt.",
         "h1": "USD naar GBP — Amerikaanse dollar naar Brits pond omrekenen",
         "intro": [
             "De koers tussen dollar en pond — bij handelaren ‘cable’ genoemd, naar de transatlantische telegraafkabel die hem in de jaren 1860 voor het eerst doorgaf — behoort tot de oudste doorlopend genoteerde wisselkoersen ter wereld. Vandaag weerspiegelt hij de rentekloof tussen de Federal Reserve en de Bank of England, de Britse inflatie en de staat van de Britse handel en overheidsfinanciën.",
@@ -57,7 +56,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → JPY ─────────────────────────
     "USD-JPY": {
         "title": "USD naar JPY — yen-koers van vandaag met gratis omrekenaar en tabellen",
-        "description": "Dollar naar Japanse yen omrekenen met live koersen: de USD/JPY-koers van vandaag, een gratis omrekenaar, bedragtabellen en uitleg over de rentekloof.",
+        "description": "Dollar naar Japanse yen omrekenen met indicatieve koersen: de USD/JPY-koers van vandaag, een gratis omrekenaar, bedragtabellen en uitleg over de rentekloof.",
         "h1": "USD naar JPY — Amerikaanse dollar naar Japanse yen omrekenen",
         "intro": [
             "USD/JPY is het op één na meest verhandelde valutapaar ter wereld en de klassieke barometer van de rentekloof tussen de Verenigde Staten en Japan. Omdat de Japanse rente decennialang rond nul lag, werd de yen de favoriete financieringsmunt van de wereld — hij verzwakt wanneer de markten zelfverzekerd zijn en trekt scherp aan wanneer crises die posities afwikkelen.",
@@ -73,7 +72,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → CNY ─────────────────────────
     "USD-CNY": {
         "title": "USD naar CNY — actuele koers, omrekenaar en uitleg over de yuan",
-        "description": "Dollar naar Chinese yuan omrekenen met live koersen: de USD/CNY-koers van vandaag, een gratis omrekenaar en hoe de beheerde koers van China werkt.",
+        "description": "Dollar naar Chinese yuan omrekenen met indicatieve koersen: de USD/CNY-koers van vandaag, een gratis omrekenaar en hoe de beheerde koers van China werkt.",
         "h1": "USD naar CNY — Amerikaanse dollar naar Chinese yuan omrekenen",
         "intro": [
             "De koers tussen dollar en yuan is het grootste valutapaar dat door een centrale bank wordt beheerd. Elke ochtend stelt de People’s Bank of China een officiële fixing vast, en de onshore koers (CNY) mag zich alleen binnen een band daaromheen bewegen — daarom beweegt USD/CNY van dag tot dag veel minder dan zijn economische gewicht doet vermoeden.",
@@ -81,7 +80,7 @@ PAIR_CONTENT_L10N = {
         ],
         "faq": [
             ("Is de Chinese yuan vrij converteerbaar?",
-             "Niet volledig. Conversie voor handel is eenvoudig, maar investeringsstromen over de grens vallen onder quota en goedkeuringen. Daarom noteert de offshorevariant (CNH) iets anders dan de onshore CNY — het gat laat zien hoe duur het is om geld over de grens te bewegen."),
+             "Niet volledig. Conversie voor handel is eenvoudig, maar grensoverschrijdende investeringsstromen zijn onderworpen aan kapitaalcontroles en regels. Daarom noteert de offshorevariant (CNH) iets anders dan de onshore CNY — het gat laat zien hoe duur het is om geld over de grens te bewegen."),
             ("Waarom beweegt USD/CNY nauwelijks vergeleken met andere paren?",
              "Omdat de centrale bank hem beheert. De dagelijkse fixing en de handelsband houden de koers stabiel ten opzichte van de dollar, in lijn met de voorkeur van China voor voorspelbaarheid in de handel. Beheerd betekent niet vast: over maanden en jaren beweegt de koers toch met de fundamenten mee."),
         ],
@@ -89,7 +88,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → INR ─────────────────────────
     "USD-INR": {
         "title": "USD naar INR — actuele roepie-koers, gratis omrekenaar en bedragtabellen",
-        "description": "Dollar naar Indiase roepie omrekenen met live koersen: de USD/INR-koers van vandaag, een gratis omrekenaar, bedragtabellen en overmaaktips.",
+        "description": "Dollar naar Indiase roepie omrekenen met indicatieve koersen: de USD/INR-koers van vandaag, een gratis omrekenaar, bedragtabellen en overmaaktips.",
         "h1": "USD naar INR — Amerikaanse dollar naar Indiase roepie omrekenen",
         "intro": [
             "USD/INR is een van de belangrijkste corridors voor geldovermakingen ter wereld — India ontvangt meer overmakingen dan enig ander land — en een intens verhandeld opkomend-marktpaar. De Reserve Bank of India beheert de volatiliteit, niet het niveau: ze gladt scherpe bewegingen met haar reserves, maar laat de roepie zijn langetermijntraject vinden.",
@@ -99,13 +98,13 @@ PAIR_CONTENT_L10N = {
             ("Waarom verliest de Indiase roepie door de jaren heen waarde?",
              "Vooral inflatieverschillen en het handelstekort: India importeert veel meer dan het exporteert, en het verschil wordt gefinancierd door kapitaalinstroom. De RBI gladt het pad, maar decennia lang is de roepie gestaag zwakker geworden tegenover de dollar — normaal voor een ontwikkelingseconomie."),
             ("Hoe krijgt u de beste koers bij het sturen van geld naar India?",
-             "Vergelijk vóór het versturen de geboden koers met de middenkoers, niet alleen de kosten. Gespecialiseerde overmakingsdiensten verslaan op deze corridor meestal de bankoverschrijving, en zelfs een verschil van 1 procent weegt op over een jaar van regelmatige gezinsoverboekingen."),
+             "Vergelijk vóór het versturen de aangeboden koers, kosten en het bedrag dat de ontvanger krijgt met de middenkoers. Omdat kosten per aanbieder en transactie verschillen, is het verstandig alle voorwaarden te controleren."),
         ],
     },
     # ───────────────────────── USD → CAD ─────────────────────────
     "USD-CAD": {
         "title": "USD naar CAD — wisselkoers van vandaag en omrekenaar voor de loonie",
-        "description": "US-dollar naar Canadese dollar omrekenen met live koersen: de USD/CAD-koers van vandaag, een gratis omrekenaar en wat de loonie beweegt.",
+        "description": "US-dollar naar Canadese dollar omrekenen met indicatieve koersen: de USD/CAD-koers van vandaag, een gratis omrekenaar en wat de loonie beweegt.",
         "h1": "USD naar CAD — Amerikaanse dollar naar Canadese dollar omrekenen",
         "intro": [
             "USD/CAD — in FX-jargon de ‘loonie’ — behoort tot de vijf meest verhandelde paren ter wereld en rust op een van de grootste handelsrelaties op aarde. Canada stuurt ruwweg driekwart van zijn export naar de Verenigde Staten, dus het paar handelt sterk op Amerikaanse groei, energieprijzen (Canada is een belangrijke olie-exporteur) en de rentekloof tussen de Fed en de Bank of Canada.",
@@ -137,7 +136,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → CHF ─────────────────────────
     "USD-CHF": {
         "title": "USD naar CHF — wisselkoers van vandaag, omrekenaar en de Zwitserse frank",
-        "description": "Dollar naar Zwitserse frank omrekenen met live koersen: de USD/CHF-koers van vandaag, een gratis omrekenaar en wat de frank beweegt.",
+        "description": "Dollar naar Zwitserse frank omrekenen met indicatieve koersen: de USD/CHF-koers van vandaag, een gratis omrekenaar en wat de frank beweegt.",
         "h1": "USD naar CHF — Amerikaanse dollar naar Zwitserse frank omrekenen",
         "intro": [
             "De Zwitserse frank is de belangrijkste veilige haven ter wereld: bij oorlog, bankstress of marktpaniek stroomt geld naar Zwitserland en sterkt de CHF aan. USD/CHF daalt daarom vaak in mondiale crises, zelfs wanneer de dollar zelf een toevlucht is — de frank is simpelweg de sterkere schuilplaats.",
@@ -153,27 +152,27 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → MXN ─────────────────────────
     "USD-MXN": {
         "title": "USD naar MXN — actuele peso-koers, gratis omrekenaar en bedragtabellen",
-        "description": "Dollar naar Mexicaanse peso omrekenen met live koersen: de USD/MXN-koers van vandaag, een gratis omrekenaar, bedragtabellen en overmaaktips.",
+        "description": "Dollar naar Mexicaanse peso omrekenen met indicatieve koersen: de USD/MXN-koers van vandaag, een gratis omrekenaar, bedragtabellen en overmaaktips.",
         "h1": "USD naar MXN — Amerikaanse dollar naar Mexicaanse peso omrekenen",
         "intro": [
             "USD/MXN is het meest verhandelde opkomend-marktpaar van Amerika en een van de meest liquide ter wereld. De peso handelt op alles wat de Amerikaanse economie beweegt — handelsbeleid, groei, de rentekloof tussen de Fed en Banxico — plus olieprijzen en de enorme overmakingscorridor vanuit de Verenigde Staten.",
-            "Omdat het paar zo liquide is, reageert het snel op het wereldwijde risicosentiment: een klassiek carry trade-doel dat sterkt in rustige markten en bij paniek gewelddadige sprongen maakt. Reizigers en overmakers vinden op luchthavens vaak marges van 3–6 procent — de middenkoers hieronder is de maatstaf om mee te vergelijken.",
+            "Door de hoge liquiditeit reageert het paar snel op het wereldwijde risicosentiment en kan het bij onrust sterk bewegen. Marges en kosten voor reizigers en overmakers verschillen per aanbieder en transactie; vergelijk de totale kosten en het ontvangen bedrag.",
         ],
         "faq": [
             ("Waarom is USD/MXN zo volatiel?",
              "Hoge rentes in Mexico trekken kortlopend carry-geld aan dat bij stress snel vertrekt; de peso is bovendien het referentieactivum voor alle handel en politieke nieuwsberichten tussen de VS en Mexico. Samen maakt dat hem liquide maar springerig — grote dagbewegingen zijn normaal, geen storing."),
             ("Wat is de goedkoopste manier om dollars naar Mexico te sturen?",
-             "Gespecialiseerde overmakingsdiensten verslaan banken en contante transferwinkels op deze corridor steevast. Vergelijk het aangekomen bedrag met de middenkoers: bij een overboeking van 300 dollar kan het verschil tussen een eerlijke offerte en een marge van 5 procent een volledig dagloon ter plekke zijn."),
+             "De kosten verschillen per aanbieder en per overboeking. Vergelijk het bedrag dat de ontvanger krijgt, inclusief kosten en de toegepaste wisselkoers, en controleer de voorwaarden voordat u kiest."),
         ],
     },
     # ───────────────────────── USD → PHP ─────────────────────────
     "USD-PHP": {
         "title": "USD naar PHP — wisselkoers van vandaag en gratis omrekenaar voor de peso",
-        "description": "Dollar naar Filipijnse peso omrekenen met live koersen: de USD/PHP-koers van vandaag, een gratis omrekenaar en wat de peso beweegt.",
+        "description": "Dollar naar Filipijnse peso omrekenen met indicatieve koersen: de USD/PHP-koers van vandaag, een gratis omrekenaar en wat de peso beweegt.",
         "h1": "USD naar PHP — Amerikaanse dollar naar Filipijnse peso omrekenen",
         "intro": [
             "De Filipijnse peso is verankerd in een van de grootste overmakingsstromen ter wereld: miljoenen Filipijnse arbeiders in het buitenland sturen geld naar huis, en die dollarinstroom is een pijler van de economie. USD/PHP handelt daarom op de wereldwijde risicobereidheid, olieprijzen (de Filipijnen zijn netto-importeur) en het beleid van de Bangko Sentral ng Pilipinas.",
-            "De officiële koers wordt met een lichte hand beheerd — de centrale bank staat geleidelijke aanpassing toe en gladt pieken weg. Voor OFW-gezinnen en reizigers lopen de spreads tussen aanbieders op deze corridor breed uiteen, dus de middenkoers controleren vóór het versturen is de eenvoudigste besparing die er bestaat.",
+            "De officiële koers wordt met een lichte hand beheerd — de centrale bank staat geleidelijke aanpassing toe en gladt pieken weg. Vergelijk voor een overmaking het tarief, alle kosten en het bedrag dat de ontvanger krijgt; een referentiekoers alleen toont niet de volledige transactiekosten.",
         ],
         "faq": [
             ("Hoe beïnvloeden overmakingen de Filipijnse peso?",
@@ -185,10 +184,10 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → GBP ────────────────────────
     "EUR-GBP": {
         "title": "EUR naar GBP — actuele koers, omrekenaar en wat dit Europese paar beweegt",
-        "description": "Euro naar Brits pond omrekenen met live koersen: de EUR/GBP-koers van vandaag, een gratis omrekenaar, bedragtabellen en wat dit paar beweegt.",
+        "description": "Euro naar Brits pond omrekenen met indicatieve koersen: de EUR/GBP-koers van vandaag, een gratis omrekenaar, bedragtabellen en wat dit paar beweegt.",
         "h1": "EUR naar GBP — euro naar Brits pond omrekenen",
         "intro": [
-            "EUR/GBP is de klassieke Europese cross: twee economieën die ruwweg de helft van hun handel met elkaar doen, gescheiden door slechts één valutagrens. Omdat beide ontwikkelde, laaginflatie munten zijn, beweegt het paar veel minder dan dollarcrossen — in wezen is het een weddenschap op de relatieve fortuinen van de eurozone en het Verenigd Koninkrijk.",
+            "EUR/GBP is de klassieke Europese cross tussen de eurozone en het Verenigd Koninkrijk. Hun handelsbanden zijn belangrijk, maar het aandeel hangt af van de gebruikte maatstaf. Omdat beide ontwikkelde, laaginflatie munten zijn, beweegt het paar veel minder dan dollarcrossen — in wezen is het een weddenschap op de relatieve fortuinen van de eurozone en het Verenigd Koninkrijk.",
             "De rentekloof tussen de ECB en de Bank of England stuurt het grootste deel van de trend, terwijl Brits politiek en begrotingsnieuws de pieken veroorzaken. Voor grensarbeiders, gepensioneerden en bedrijven maakt de stabiliteit van het paar kleine koersverschillen juist belangrijker: een marge van 1 procent is een groot deel van de totale jaarbeweging.",
         ],
         "faq": [
@@ -201,7 +200,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → CHF ────────────────────────
     "EUR-CHF": {
         "title": "EUR naar CHF — wisselkoers van vandaag, gratis omrekenaar en de rol van de SNB",
-        "description": "Euro naar Zwitserse frank omrekenen met live koersen: de EUR/CHF-koers van vandaag, een gratis omrekenaar en de rol van de SNB bij dit paar.",
+        "description": "Euro naar Zwitserse frank omrekenen met indicatieve koersen: de EUR/CHF-koers van vandaag, een gratis omrekenaar en de rol van de SNB bij dit paar.",
         "h1": "EUR naar CHF — euro naar Zwitserse frank omrekenen",
         "intro": [
             "EUR/CHF is de lakmoesproef voor de veilige haven van Europa: zodra de stress in de eurozone toeneemt — de schuldencrisis van 2011, bankpaniek, oorlog op het continent — stroomt geld de Zwitserse grens over en daalt het paar. De Zwitserse Nationale Bank volgt deze koers nauwkeuriger dan enige andere en heeft herhaaldelijk ingegrepen om te voorkomen dat de frank de Zwitserse export verstikt.",
@@ -217,7 +216,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → PLN ────────────────────────
     "EUR-PLN": {
         "title": "EUR naar PLN — actuele złoty-koers, omrekenaar en bedragtabellen",
-        "description": "Euro naar Poolse złoty omrekenen met live koersen: de EUR/PLN-koers van vandaag, een gratis omrekenaar, bedragtabellen en wat de złoty beweegt.",
+        "description": "Euro naar Poolse złoty omrekenen met indicatieve koersen: de EUR/PLN-koers van vandaag, een gratis omrekenaar, bedragtabellen en wat de złoty beweegt.",
         "h1": "EUR naar PLN — euro naar Poolse złoty omrekenen",
         "intro": [
             "Polen is de zesde economie van de Europese Unie die nog met een eigen munt werkt, en de złoty is de meest verhandelde van de niet-euromunten van de unie. EUR/PLN handelt op de rentekloof met de Nationale Bank van Polen, op EU-middelen die naar het oosten stromen, op Duitse fabrieksorders voor de Poolse industrie en op het geopolitieke risico van de regio.",
@@ -233,23 +232,23 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── GBP → JPY ────────────────────────
     "GBP-JPY": {
         "title": "GBP naar JPY — wisselkoers van vandaag en omrekenaar voor dit volatiele paar",
-        "description": "Brits pond naar Japanse yen omrekenen met live koersen: de GBP/JPY-koers van vandaag, een gratis omrekenaar en wat dit volatiele paar beweegt.",
+        "description": "Brits pond naar Japanse yen omrekenen met indicatieve koersen: de GBP/JPY-koers van vandaag, een gratis omrekenaar en wat dit volatiele paar beweegt.",
         "h1": "GBP naar JPY — Brits pond naar Japanse yen omrekenen",
         "intro": [
             "GBP/JPY — oudere handelaren noemden het ‘het beest’ of ‘de draak’ — behoort tot de meest volatiele grote valutaparen. Het stapelt twee risicomotoren op elkaar: de gevoeligheid van sterling voor Brits politiek en begrotingsnieuws, en de rol van de yen als financieringsmunt van de wereld, die hem bij elke ommezwaai in het sentiment hard laat uithalen.",
-            "Het paar is een lieveling van de carry trade: yen lenen tegen bijna nul rente om hoger renderende ponden te kopen. Dat werkt totdat een crisis iedereen dwingt tegelijk af te rollen — daarom klimt GBP/JPY jarenlang gestaag op en valt hij in weken gewelddadig. Positiegrootte en timing tellen hier meer dan bij vrijwel elk ander groot paar.",
+            "Carry trades kunnen gebruikmaken van renteverschillen tussen valuta’s. GBP/JPY wordt beïnvloed door nieuws uit het VK en Japan en door het wereldwijde marktsentiment; de koers kan beide kanten op bewegen. Het resultaat hangt af van de marktomstandigheden, positiegrootte en timing.",
         ],
         "faq": [
             ("Waarom is GBP/JPY volatieler dan USD/JPY?",
-             "Omdat hij twee volatiliteiten vermenigvuldigt. Sterling legt het Britse politieke en economische risico bovenop het mondiale risicosentiment dat USD/JPY al aandrijft. Het paar heeft geen gedeelde ankereconomie en handelt daarom vrijwel puur op rentekloven en sentiment — ingrediënten voor grote bewegingen."),
+             "GBP/JPY wordt beïnvloed door ontwikkelingen in het VK en Japan en door het wereldwijde marktsentiment, dat ook USD/JPY beïnvloedt. Er is geen vaste regel dat het ene paar altijd volatieler is; beide kunnen afhankelijk van de omstandigheden sterk bewegen."),
             ("Wat is de carry trade in GBP/JPY?",
-             "Yen lenen tegen de bijna-nulrente van Japan en beleggen in ponden tegen hogere Britse rente, om het verschil op te strijken. Het rendeert zolang de markten rustig zijn en bestraft hard wanneer dat niet zo: in risicoperiodes springt de yen omhoog wanneer carry-posities worden afgerold — vaak 10 procent of meer tegenover het pond in maanden."),
+             "Bij een carry trade wordt een valuta met een lagere rente geleend om te beleggen in een valuta met een hogere rente. Rentes en wisselkoersen kunnen veranderen, waardoor de strategie ook verlies kan opleveren."),
         ],
     },
     # ───────────────────────── AUD → JPY ────────────────────────
     "AUD-JPY": {
         "title": "AUD naar JPY — wisselkoers van vandaag, gratis omrekenaar en risicobarometer",
-        "description": "Australische dollar naar yen omrekenen met live koersen: de AUD/JPY-koers van vandaag, een gratis omrekenaar, tabellen en risicouitleg.",
+        "description": "Australische dollar naar yen omrekenen met indicatieve koersen: de AUD/JPY-koers van vandaag, een gratis omrekenaar, tabellen en risicouitleg.",
         "h1": "AUD naar JPY — Australische dollar naar Japanse yen omrekenen",
         "intro": [
             "AUD/JPY is de zuiverste risicobarometer van de valutamarkt. De Australische dollar staat voor mondiale groei en grondstoffenvraag — boven alles Chinese industriële vraag — terwijl de yen voor veiligheid staat. Draait de wereldeconomie, dan klimt het paar; bij paniek valt het sneller dan vrijwel elke andere grote cross.",

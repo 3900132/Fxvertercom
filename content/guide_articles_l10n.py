@@ -1,229 +1,15 @@
 # -*- coding: utf-8 -*-
 """Translated long-form exchange-rate guides.
 
-GUIDE_L10N[lang][slug] mirrors the English entry in guides/*.md:
-{"title", "description", "sections": [...]}.
-The build script renders a guide page in each indexed language that
-has a translation here, so guides can be translated one at a time
-without touching the build logic.
+English articles live only in guides/*.md and are the canonical source; this
+module holds the translations, mirrored as
+GUIDE_L10N[lang][slug] = {"title", "description", "sections": [...]}.
+The build script renders a guide page in each indexed language that has a
+translation here, so guides can be translated one at a time without touching
+the build logic.
 """
 
 GUIDE_L10N = {}
-
-# ═══════════════════ English ═══════════════════
-GUIDE_L10N["en"] = {
-    "exchange-rate-risk": {
-        "title": "Exchange Rate Risk — A Guide for Freelancers and Small Businesses",
-        "description": "If you invoice or pay in a foreign currency, exchange rate risk is already in your business. Here is how to see it, measure it and reduce it without becoming a trader.",
-        "sections": [
-            ("p", "If a client pays you in a currency you don't spend, or your supplier bills you in a currency you don't earn, you carry **exchange rate risk** whether you have thought about it or not. A 5% move against you can erase a project's margin entirely. The good news: you don't need to become a currency trader to get the risk under control — you need a few habits."),
-            ("h", "First, see where the risk lives"),
-            ("p", "Draw two lines: what you **earn** and what you **spend**, each in its currency."),
-            ("li", "A freelancer billing American clients but living on euros earns dollars and spends euros — every invoice carries a rate until it is paid and converted"),
-            ("li", "An importer buying from Asia and selling at home does the reverse — the cost arrives in a foreign currency first"),
-            ("li", "A SaaS business charging globally has a mixed exposure that averages out only if the currencies are truly spread"),
-            ("p", "The gap between the two lines — what you must convert, in which direction, and when — is your exposure. If it is small and infrequent, this entire guide is a ten-minute read. If it is large and recurring, the habits below pay for themselves quickly."),
-            ("h", "Habit 1: invoice in your own currency when you can"),
-            ("p", "The simplest risk reduction is to make it the **client's** problem: price in your currency and state clearly that the amount is fixed in it. Many clients accept this without blinking; some push back, and a discount may be cheaper than a year of rate swings. Large clients often prefer their own currency regardless — that is when the other habits matter."),
-            ("h", "Habit 2: convert promptly, on a rule"),
-            ("p", "If you receive foreign currency and hold it \"until the rate looks good\", you are speculating with revenue you may need. A simple rule — convert within a set number of days of receiving, or when the rate touches a level you would accept — converts luck into process. Most banking and transfer apps support rate alerts for exactly this."),
-            ("h", "Habit 3: use a multi-currency balance"),
-            ("p", "Modern business accounts let you **hold** foreign currency instead of auto-converting it. If you pay some suppliers or contractors in the same currency you invoice in, matching them cancels part of the risk naturally — no conversion, no cost, no decision."),
-            ("h", "Habit 4: split large conversions"),
-            ("p", "For a single large payment — equipment, a deposit, a tax bill — splitting the conversion into two or three parts over several days helps average out the rate and reduces the chance of converting everything on the worst day of the month. For genuinely large and predictable future payments, banks offer **forward contracts** that lock today's rate for a date months out; the trade-off is giving up any favorable move."),
-            ("h", "Habit 5: price with a buffer"),
-            ("p", "If you must quote in the client's currency, add a margin for the rate moving between quote and payment — and state that the price is valid for a limited window. Freelancers who quote \"valid for 30 days\" have quietly converted a known risk into a bounded one."),
-            ("h", "What not to do"),
-            ("li", "Don't trade currency \"on the side\" with money your business needs — that is no longer hedging"),
-            ("li", "Don't ignore the conversion **cost** while managing the rate: a 3% spread eats more than most rate timing gains"),
-            ("li", "Don't leave the risk unmeasured: write down what you earn and spend in each currency per year, and look at the gap"),
-            ("p", "Managed this way, exchange rates stop being a lottery ticket attached to your income and become what they should be — a line item you understand, with a cost you control."),
-        ],
-    },
-    "hidden-currency-fees": {
-        "title": "Hidden Currency Conversion Fees (and How to Avoid Them)",
-        "description": "The fee on the screen is rarely the whole cost. Spreads, dynamic currency conversion, ATM and intermediary fees all take a cut — here is how to spot them and keep the difference.",
-        "sections": [
-            ("p", "The fee you see on the screen is rarely the fee you pay. Currency conversion costs arrive in four disguises, and the biggest one never shows up as a fee at all."),
-            ("h", "1. The exchange rate margin"),
-            ("p", "When a provider quotes you a rate 2% worse than the mid-market rate, that 2% is a fee — it just doesn't look like one. On a 5,000-unit transfer, a 2% margin costs 100 units while the \"zero fee\" banner takes the applause. This is the single largest cost in most conversions, and the only way to see it is to compare the offered rate against the **mid-market reference rate** before you commit."),
-            ("h", "2. Dynamic currency conversion (DCC)"),
-            ("p", "The most expensive button in travel: when a card terminal or ATM abroad offers to charge you **in your home currency**, it is offering to convert at its own rate — usually 3–10% worse than your bank's. Always choose to pay in the **local currency**, and let your own bank handle the conversion."),
-            ("h", "3. Cash machine and card fees"),
-            ("li", "Foreign ATM operators often add a **flat fee** per withdrawal"),
-            ("li", "Your own bank may add its own **foreign transaction surcharge** (often 1–3%)"),
-            ("li", "Withdraw larger amounts less often to spread the flat fees thinner, and prefer **bank-affiliated ATMs** over standalone machines in shops"),
-            ("h", "4. Wire and intermediary fees"),
-            ("p", "International bank wires can pass through one or two **intermediary banks**, each deducting its own fee before the money lands — so the recipient receives noticeably less than you sent, with no line item explaining where it went. Specialist transfer services publish their fee up front, which is exactly why they are usually cheaper."),
-            ("h", "The comparison that never lies"),
-            ("p", "Ignore advertised fees and headline rates. For any provider, one question decides everything:"),
-            ("p", "**If I send X today, how much exactly arrives — in the recipient's currency, after everything?**"),
-            ("p", "Collect that number from two or three providers on the same day and pick the largest. Rates move daily, so repeat the comparison when you next send — the cheapest provider last year is not automatically the cheapest now."),
-            ("h", "A quick checklist"),
-            ("li", "Compare the offered rate against the mid-market rate first"),
-            ("li", "Always pay in the local currency abroad — refuse conversion offers"),
-            ("li", "Batch ATM withdrawals to dilute flat fees"),
-            ("li", "Prefer providers that quote \"total received\" up front"),
-            ("li", "Re-check before every transfer, not once a year"),
-            ("p", "None of these steps takes more than a few minutes, and together they routinely save 2–5% per conversion — which, on a year of transfers, is real money."),
-        ],
-    },
-    "how-exchange-rates-work": {
-        "title": "How Exchange Rates Are Set",
-        "description": "Who decides what a currency is worth? A plain-language explanation of fixed, floating and managed exchange-rate systems.",
-        "sections": [
-            ("p", "Exchange rates answer one question: how much of one currency do you need to buy another? But who sets that number? The answer depends on the currency — there are three main systems."),
-            ("h", "Floating rates"),
-            ("p", "Most major currencies — the US Dollar, Euro, Japanese Yen, British Pound — **float freely**. Their value is set continuously by supply and demand on the global foreign-exchange market, the largest financial market in the world with a daily turnover of more than 7 trillion US dollars."),
-            ("h", "Fixed (pegged) rates"),
-            ("p", "Some currencies are **pegged** to another currency. The Saudi Riyal and UAE Dirham are fixed against the US Dollar; the Danish Krone is pegged to the Euro. The central bank commits to buying or selling its currency to keep the rate inside a narrow band."),
-            ("h", "Managed rates"),
-            ("p", "Many currencies, such as the Chinese Yuan, are **managed**: the central bank allows market movement but steps in when the rate moves outside an acceptable range."),
-            ("h", "Where Fxverter's rates come from"),
-            ("p", "Fxverter shows **reference rates**: end-of-day rates published by the European Central Bank and other public sources. They are excellent for comparing, planning and estimating — but banks and card networks add their own margins and fees, so the rate you actually pay for a transfer will differ. Always confirm the final rate with your bank or provider."),
-        ],
-    },
-    "inflation-and-exchange-rates": {
-        "title": "Inflation and Exchange Rates — How They Connect",
-        "description": "High inflation erodes a currency over years, and central banks fight it with interest rates. Understanding both forces explains most long-term currency stories.",
-        "sections": [
-            ("p", "Ask why one currency weakened over a decade and the answer usually starts with inflation. Ask why it strengthened this month and the answer usually starts with interest rates. The two forces are connected — here is how the mechanism works."),
-            ("h", "Inflation erodes a currency slowly"),
-            ("p", "A currency is, at bottom, a claim on an economy's goods and services. If prices double while the amount of money stays the same, each unit of that money buys half as much — and foreign investors will pay correspondingly less for it. Over years, a country with **persistently higher inflation than its trading partners** tends to see its currency depreciate against theirs."),
-            ("p", "The clearest examples are the currencies that lost most of their value over a generation: the Turkish lira, the Argentine peso, the Venezuelan bolívar. In each case, years of money printing and double-digit inflation ended where purchasing-power logic said they would."),
-            ("h", "Purchasing power parity: the slow anchor"),
-            ("p", "The idea behind this is called **purchasing power parity (PPP)**: over the long run, exchange rates adjust so that the same basket of goods costs roughly the same everywhere. If a basket costs 100 units at home and the same basket costs twice as much abroad after converting, the exchange rate is out of line — and over time, either the rate or the prices move to close the gap."),
-            ("p", "PPP is useless for predicting next week. It is surprisingly useful for judging whether a currency is **obviously stretched** after a big move — which is why economists keep publishing Big-Mac-style comparisons."),
-            ("h", "Interest rates: the fast lever"),
-            ("p", "Central banks fight inflation by raising interest rates. Higher rates make deposits and bonds in that currency more attractive, pulling foreign money in and supporting the exchange rate — at least while investors believe the central bank will stay the course."),
-            ("p", "This is why the pattern repeats worldwide: a central bank **hikes hard**, the currency strengthens; the bank **cuts or loses credibility**, the currency weakens. Turkey's lira fell through an experiment of cutting rates into rising inflation and recovered when policy turned orthodox. Brazil's real draws strength from some of the world's highest real interest rates."),
-            ("h", "Real rates are what matter"),
-            ("p", "What moves money is not the nominal rate but the **real rate**: the policy rate minus inflation. A 40% policy rate with 50% inflation is still deeply negative — money parked there loses purchasing power every year, which is exactly why locals prefer dollars. A 5% rate with 2% inflation, by contrast, is a genuine attraction."),
-            ("h", "What this means for you"),
-            ("li", "**Travelers:** high-inflation destinations get cheaper over time in hard-currency terms — but check current rates, since the market has usually priced in part of the story"),
-            ("li", "**Savers:** keeping savings in a currency with high inflation and negative real rates is a slow loss, even if the account \"pays interest\""),
-            ("li", "**Businesses:** price long contracts in hard currency, or index them to inflation, when the counterparty's currency has a credibility problem"),
-            ("p", "Inflation is the slow tide that decides where currencies end up. Interest rates are the waves that decide where they go this month."),
-        ],
-    },
-    "mid-market-rate": {
-        "title": "What Is the Mid-Market Rate?",
-        "description": "The mid-market rate is the midpoint between what buyers pay and sellers accept — and the benchmark you should compare money transfers against.",
-        "sections": [
-            ("p", "When you send money abroad or buy foreign currency, providers quote you a rate with a markup. To know whether the offer is fair, you need one number: the **mid-market rate**."),
-            ("h", "Definition"),
-            ("p", "The mid-market rate is the midpoint between the **bid** (what buyers are currently willing to pay) and the **ask** (what sellers accept) on the global currency market. It is the fairest single snapshot of a currency's value — the same rate you see on Fxverter, Google and financial news sites."),
-            ("h", "Why your bank's rate is worse"),
-            ("p", "Banks and transfer services typically hide a margin **inside** the exchange rate — often 1–4% and sometimes much more — plus fees on top. A 3% margin on a 10,000-unit transfer silently costs 300 units, usually more than any stated \"fee\"."),
-            ("h", "How to use it"),
-            ("li", "Compare the rate you are offered with the Fxverter rate for the same pair"),
-            ("li", "Ask the provider for the **total cost in the received currency**, including all fees and margins"),
-            ("li", "Smaller differences are normal — providers need some margin — but several percent is worth shopping around"),
-            ("h", "Limitations to know"),
-            ("p", "Mid-market rates are reference rates, usually updated once or a few times per day, not a live trading price. The exact rate of any real transfer will differ slightly; the mid-market rate is the benchmark, not the contract."),
-        ],
-    },
-    "reading-exchange-rate-quotes": {
-        "title": "How to Read Exchange Rate Quotes",
-        "description": "Base currency, quote currency, pips and spreads — a five-minute guide to understanding what an exchange rate quote actually says.",
-        "sections": [
-            ("p", "An exchange rate quote looks simple — **EUR/USD 1.08** — but it packs several pieces of information into one number. Here is how to read it, and how to spot when a quoted rate is hiding a cost."),
-            ("h", "Which currency is which"),
-            ("p", "In any pair, the **base currency** comes first and the **quote currency** second. The number tells you how much of the quote currency one unit of the base currency buys:"),
-            ("li", "**EUR/USD 1.08** → 1 euro buys 1.08 US dollars"),
-            ("li", "**USD/JPY 150.00** → 1 US dollar buys 150 Japanese yen"),
-            ("p", "The order is a market convention, not a choice: some pairs always appear one way (EUR/USD, GBP/USD) and others the opposite (USD/JPY, USD/CAD). When you look up a rate, make sure you know which currency is the base — otherwise you might read 150 yen as 150 dollars."),
-            ("h", "The big figure and the pips"),
-            ("p", "In EUR/USD 1.0850, the **big figure** is 1.08 and the last two digits — the pips — are 50. Most pairs are quoted to four or five decimal places, and yen pairs to two or three. Daily moves for major pairs are often just a few dozen pips, which is why a 1% move in a day counts as a big day."),
-            ("h", "Why you see one rate and the market sees two"),
-            ("p", "Professional markets quote **two prices**: the bid (the price at which a dealer is willing to buy) and the ask (the price at which a dealer is willing to sell). The gap between them is the **spread** — the market's own transaction cost. For EUR/USD it can be a fraction of a pip; for an exotic pair it can be hundreds of times wider."),
-            ("p", "When you exchange money as a customer, you usually see **one rate**. That rate is the mid-market rate plus the provider's margin. The wider the gap between the mid-market rate and the rate you are offered, the more the conversion actually costs — regardless of what the fee column says."),
-            ("h", "Cross rates: why the dollar is everywhere"),
-            ("p", "Most currency pairs are not traded directly. If you want to convert Danish kroner to Brazilian reais, the market prices it as DKK→USD and USD→BRL stitched together. This is why dollar-based reference rates are useful for everything, and why some unusual pairs have wider spreads — you are paying for two conversions even when you see one."),
-            ("h", "A practical reading routine"),
-            ("li", "Find the **mid-market rate** for your pair (Fxverter, Google, or any reference source)"),
-            ("li", "Get the provider's **total received** amount for your transfer"),
-            ("li", "Divide the received amount by what the mid-market rate would give — the gap is the true cost"),
-            ("li", "Repeat with a second provider; the gap, not the fee, decides the winner"),
-            ("p", "Once you can read a quote this way, \"no commission\" marketing stops working on you — because you are no longer looking at the number they want you to see."),
-        ],
-    },
-    "send-money-abroad": {
-        "title": "How to Send Money Abroad Without Overpaying",
-        "description": "Banks hide 1-4% inside the exchange rate. Here is how to compare the total cost of an international transfer in three minutes and keep the margin for yourself.",
-        "sections": [
-            ("p", "When you send money across borders, you rarely pay just the \"fee\" you see on the screen. The real cost hides inside the exchange rate — and it is usually the bigger half of the bill."),
-            ("h", "The hidden cost: the rate margin"),
-            ("p", "Banks and many transfer services quote you a rate worse than the mid-market rate (the midpoint between buy and sell prices you see on Fxverter or Google). The difference is a margin of typically **1–4%** — sometimes much more on exotic corridors. On a 10,000-unit transfer, a 3% margin silently costs you 300 units, usually more than any advertised fee."),
-            ("h", "Compare the total received, not the fee"),
-            ("p", "The only number that matters is **how much arrives**. For any provider, calculate:"),
-            ("li", "The fee they charge, plus"),
-            ("li", "The gap between their rate and the mid-market rate"),
-            ("p", "Multiply both into the destination currency and you get the true cost. A provider with \"no fee\" and a 4% margin is far more expensive than one with a visible $5 fee and a 0.3% margin."),
-            ("h", "Three minutes of due diligence"),
-            ("li", "Check the **mid-market rate** for your pair right before you send — rates move"),
-            ("li", "Ask the provider for the **total amount in the recipient's currency**, including everything"),
-            ("li", "Compare at least two providers on the same day; margins differ wildly by corridor"),
-            ("li", "For large amounts, ask whether a **better rate tier** exists — many services negotiate above certain sizes"),
-            ("li", "Watch out for **promo rates** that apply only to the first transfer"),
-            ("h", "Timing and method"),
-            ("p", "For most retail corridors, transfer-specialist services beat bank wires on cost, and speed is similar (minutes to a day). Avoid converting cash at airports — their margins are the worst in the industry. If the transfer is not urgent, watching the rate for a few days and setting an alert at a favorable level can be worth more than any fee discount."),
-            ("h", "The one-line rule"),
-            ("p", "**Ignore the fee, compare the received amount.** Everything else is marketing."),
-        ],
-    },
-    "travel-money": {
-        "title": "Travel Money — Cash, Card or Exchange?",
-        "description": "How much cash to carry abroad, which card to pay with, and why \"pay in your own currency\" is the most expensive button on any payment terminal.",
-        "sections": [
-            ("p", "Every trip starts with the same question: how much money to exchange before leaving, and what to pay with once you are there. The answer depends less on the destination than on three decisions you make at the terminal."),
-            ("h", "The golden rule at every terminal"),
-            ("p", "When a card terminal or ATM offers to charge you **in your home currency instead of the local one**, always refuse. It is called dynamic currency conversion (DCC), and it hides a 3–10% markup behind a screen that looks like a convenience. Choose to **always pay in the local currency** and let your own bank do the conversion — even mediocre bank rates beat DCC almost every time."),
-            ("h", "How much cash to carry"),
-            ("li", "**Cash-heavy destinations:** Japan, Germany, Southeast Asia outside big cities, markets and rural areas everywhere"),
-            ("li", "**Card-first destinations:** the Nordics, the UK, China (mobile payments), most of urban North America"),
-            ("li", "A reasonable default: carry **one to two days of spending** in local cash, and top up from ATMs rather than exchanging large amounts up front"),
-            ("h", "The ATM strategy"),
-            ("p", "Airport exchange desks have the worst margins in the industry — use them only in emergencies. Withdrawing from bank-affiliated ATMs at your destination usually gives you close to the mid-market rate. The standard pattern: withdraw a few days' worth at once so fixed ATM fees spread thinner, and decline the machine's offer to convert for you (same DCC trap)."),
-            ("h", "Cards that travel well"),
-            ("li", "Cards with **no foreign-transaction fee** save the typical 1–3% surcharge on every purchase"),
-            ("li", "**Prepaid travel cards** lock in a rate — useful for budgeting, but you lose the upside if the rate moves your way"),
-            ("li", "**Mobile wallets** (Apple Pay, Google Pay) ride on your card's terms and are accepted more widely than many travelers expect"),
-            ("h", "Keep a small reserve of hard currency"),
-            ("p", "A folded stash of **US Dollars or Euros** is the universal backup: exchangeable in every country on earth, and the classic escape hatch when cards fail, ATMs are down, or a local currency is in turmoil. You will probably never need it — that is exactly what a backup is for."),
-            ("h", "The checklist"),
-            ("li", "Notify your bank, or better, use a no-foreign-fee card"),
-            ("li", "Take a small amount of home cash for the first hours, not the whole budget"),
-            ("li", "Withdraw locally at bank ATMs, decline conversion offers"),
-            ("li", "Always pay in local currency"),
-            ("li", "Keep a USD/EUR reserve somewhere separate from your wallet"),
-            ("p", "Do those five things and you will beat the rate most travelers get, without thinking about money again until the flight home."),
-        ],
-    },
-    "when-to-exchange": {
-        "title": "When Is the Best Time to Exchange Currency?",
-        "description": "Nobody can predict exchange rates reliably — but you can avoid the worst moments, use alerts instead of guessing, and split large conversions to average your rate.",
-        "sections": [
-            ("p", "The honest answer first: **nobody reliably predicts exchange rates** — not banks, not analysts, not algorithms. Professional currency traders with better data than any of us are right barely more often than a coin flip over short horizons. So the goal is not to guess the perfect moment; it is to avoid the worst ones and let simple mechanics do the rest."),
-            ("h", "What actually moves rates in the short term"),
-            ("p", "Daily moves are driven by news: central bank decisions, inflation prints, employment figures and political events. These are scheduled or sudden, and the market reacts within seconds. By the time a \"strong dollar\" headline reaches you, the move has usually already happened."),
-            ("p", "Over weeks and months, rates drift with interest-rate differentials and economic momentum. Over years, currencies tend to revert toward what their economies justify — but \"years\" is not a planning horizon for a trip or an invoice."),
-            ("h", "Use alerts instead of predictions"),
-            ("p", "Most banking and transfer apps offer **rate alerts**: you set the level you would consider good, and you get notified when the market touches it. This replaces guessing with a rule. If the rate never reaches your level, you still converted — just without the luck. If it does, you did slightly better than the market's average user, which compounds over a year of transfers."),
-            ("h", "Split large conversions"),
-            ("p", "If you are moving a large amount — tuition, a property deposit, a business payment — consider **splitting it into parts** over days or weeks. You will not catch the top or the bottom, but you will get the **average** of the period, which is usually close to the fair rate and removes the risk of converting everything on the single worst day of the month."),
-            ("h", "The worst moments to convert"),
-            ("li", "**Airport counters** — the worst margins in the industry, at any hour"),
-            ("li", "**Last-minute deadline pressure** — if you must convert today, you have zero negotiating power"),
-            ("li", "**Holiday rushes** — demand spikes around major holidays in the destination country"),
-            ("li", "**Right after a dramatic headline** — volatility is highest exactly when everyone is reacting; spreads widen"),
-            ("h", "For businesses: stop timing, start hedging"),
-            ("p", "Companies with recurring foreign invoices should not play the timing game at all. The standard tools are simple: invoice in your own currency where possible, keep a multi-currency balance to pay and receive naturally, and for large predictable payments ask your bank about a **forward contract** — it locks today's rate for a future date, converting an unpredictable cost into a known one."),
-            ("h", "The takeaway"),
-            ("p", "Set an alert, avoid the known-bad moments, split big amounts, and get on with your life. The time you don't spend watching charts is worth more than the fraction of a percent you might catch by watching them."),
-        ],
-    },
-}
 
 # ═══════════════════ 中文 ═══════════════════
 GUIDE_L10N["zh"] = {
@@ -439,3 +225,9 @@ GUIDE_L10N["zh"] = {
         ],
     },
 }
+
+
+
+# Expanded Chinese versions of the two short guides (mirror guides/*.md)
+GUIDE_L10N["zh"]["how-exchange-rates-work"] = {'title': '汇率是如何设定的', 'description': '谁决定一种货币值多少？关于固定、浮动和有管理汇率制度的通俗解释，以及为什么你实际支付的汇率与新闻里的不同。', 'sections': [('p', '汇率回答一个问题：买入另一种货币需要多少？但谁设定这个数字？答案取决于货币——主要有三种制度。'), ('h', '汇率到底是什么意思'), ('p', '每个汇率都是一个价格，而价格需要两种货币。看到 **EUR/USD = 1.08** 时，前面的 EUR 是基准货币，后面的 USD 是报价货币：1 欧元可以换 1.08 美元。把货币对反过来，数字就取倒数——USD/EUR 约为 0.93。'), ('p', '这解释了一个常见困惑：汇率从 1.08 涨到 1.10，意味着欧元对美元走强，每一欧元能换更多美元；同一变动也意味着美元对欧元走弱。只有先确定谁是基准货币，才能判断汇率是涨还是跌。'), ('h', '浮动汇率'), ('p', '大多数主要货币——美元、欧元、日元、英镑——**自由浮动**。其价值由全球外汇市场上的供求关系持续决定，这个市场是世界上最大的金融市场。国际清算银行（BIS）的统计显示，全球外汇日交易量超过 7 万亿美元，其中绝大部分发生在银行和金融机构之间，而不是游客或日常购物者。'), ('p', '浮动制度下没有哪个机构每天宣布汇率。它由每秒钟成千上万笔交易共同形成，你看到的报价只是服务商当时能拿到的最好价格，再加上自己的点差。'), ('h', '固定（盯住）汇率'), ('p', '有些货币**盯住**另一种货币。沙特里亚尔和阿联酋迪拉姆盯住美元；丹麦克朗盯住欧元。央行承诺买卖本币，把汇率维持在窄幅区间内。'), ('p', '盯住是一种政策选择，不是市场结果。它能带来贸易和投资的稳定，但要求央行持有足够的外汇储备来守住目标。当储备不足或压力过大时，盯住汇率会被重估或放弃——而且往往来得很突然，这也是盯住货币一旦破位就剧烈波动的原因。'), ('h', '有管理汇率'), ('p', '许多货币（如人民币）是**有管理的**：央行允许市场波动，但在汇率超出可接受范围时介入。结果介于浮动和盯住之间——比硬盯住灵活，又比自由交易波动小。'), ('p', '有管理的浮动在新兴市场很常见。它能平滑破坏性波动，但也意味着压力时期官方汇率可能滞后于市场，而且央行防守汇率时可能限制换汇。'), ('h', '谁在真正交易'), ('p', '外汇市场不是一个单一的交易所，而是由银行、经纪商、对冲基金、企业和央行组成的场外网络。一家公司给海外供应商付款、一位投资者买入外国债券、一家央行管理储备、一位游客换旅行现金——这些行为都在制造一种货币对另一种货币的需求。零售交易只占其中很小一部分。'), ('p', '这很重要：你得到的汇率来自银行间市场，而不是你的银行单独决定的。服务商以接近银行间的价格买入或拆借货币，然后加上处理、风险和利润的点差。'), ('h', '为什么你付的汇率不一样'), ('p', '三个数字经常被混淆：**中间市场汇率**（批发市场最优买价和卖价的中点，也是 Fxverter 和财经新闻展示的基准）、**参考汇率**（如欧洲央行每日发布的欧元参考汇率，是用于比较和记账的快照）、**成交汇率**（实际用于你的转账、刷卡或换现金的汇率，包含服务商点差，可能还有单独的手续费）。'), ('p', '一家号称“真实汇率”但收 3% 点差的服务商，并不比一家汇率略差但不收点差的服务商更划算。唯一公平的比较是**你最终收到的货币金额**。'), ('h', '一个算例'), ('p', '假设 EUR/USD 为 1.08，你要向美元账户汇 1,000 欧元。按中间市场汇率，1,000 欧元可换 1,080 美元。若服务商报价 1.05，点差约 2.8%，你收到 1,050 美元，少 30 美元。如果还要收 10 美元手续费，总成本是 40 美元，约占转账金额的 3.7%。'), ('p', '百分比比费用名目更重要。“零手续费”加 3% 点差，通常比低固定费用加接近中间市场的汇率更贵。'), ('h', '什么在推动浮动汇率'), ('li', '**利率。** 利率上升往往吸引资金、支撑货币；降息则相反。央行议息会议是外汇市场最受关注的日程事件。'), ('li', '**通胀。** 购买力下降的货币长期趋于贬值，尤其是当央行被认为反应迟缓时。'), ('li', '**增长与贸易。** 强劲的出口和增长吸引外国买家，支撑本币需求；巨额贸易逆差则可能相反。'), ('li', '**风险情绪。** 危机时资金往往流向被视为避险的货币——通常是美元、瑞士法郎和日元——离开规模较小、更脆弱的市场。'), ('p', '没有哪个因素永远主导。这就是为什么连专业投资者也无法确定预测，也是为什么分批换汇通常比押注某一天更稳妥。'), ('h', 'Fxverter 的汇率来源'), ('p', 'Fxverter 显示**参考汇率**：由欧洲央行和其他公开来源发布的每日收盘汇率。它们非常适合比较、规划和估算——但银行和卡网络会加收自己的点差和费用，因此你实际支付的转账汇率会有所不同。始终与你的银行或服务商确认最终汇率。'), ('h', '来源与延伸阅读'), ('p', '欧洲央行——[欧元参考汇率](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html)；国际清算银行——[三年期外汇调查](https://www.bis.org/statistics/rpfx22.htm)；Frankfurter——[欧洲央行参考汇率的开放 API](https://frankfurter.dev/)。')]}
+GUIDE_L10N["zh"]["mid-market-rate"] = {'title': '什么是中间市场汇率', 'description': '中间市场汇率是买方出价和卖方要价的中点——也是你比较汇款成本时应使用的基准。本文说明它的来源、点差怎么算，以及银行报价为什么更差。', 'sections': [('p', '当你向境外汇款或购买外币时，服务商提供带点差的报价。要判断报价是否公平，你需要一个数字：**中间市场汇率**。'), ('h', '定义'), ('p', '中间市场汇率是买方出价（bid）和卖方要价（ask）之间的中点。它是货币价值最公平的单次快照——你在 Fxverter、Google 和财经新闻网站上看到的同一汇率。'), ('p', '买价和卖价从不会完全相同。两者之间的差距叫**点差**，是批发市场对风险和流动性的补偿。EUR/USD 这类高流动性货币对的点差极小，不到 1%；交易稀薄或受管制的货币可能高达几个百分点，这也是换这些货币更贵的原因之一。'), ('h', '这个数字从哪来'), ('p', '并不存在一个官方统一的“中间市场汇率”。它由银行和经纪商在银行间外汇市场报出的价格推导而来，这个市场在工作日连续交易。数据商和央行再根据这些价格发布**参考汇率**。例如欧洲央行每个工作日约 16:00（中欧时间）发布一次欧元参考汇率，Fxverter 的默认数据源就是经 Frankfurter API 提供的这些汇率。'), ('p', '欧洲央行不覆盖的货币，则回退到 ExchangeRate-API 和 Fawaz Currency API 提供的商业或央行数据。所以换算器上的数字最好理解为每日基准，而不是你一定能成交的价格——它告诉你市场认为一种货币值多少，但不保证任何银行会按这个精确汇率卖给你。'), ('h', '为什么你的银行汇率更差'), ('p', '银行和转账服务通常将点差**隐藏在**汇率之内——常常是 1–4%，有时更多——外加额外费用。10000 单位转账中的 3% 点差悄悄花费 300 单位，通常比任何明示的“手续费”还多。'), ('p', '点差之所以容易被忽略，是因为报价看起来就是一个正常汇率。如果中间市场汇率是 1.08，而你被报 1.05，这不是四舍五入误差，而是约 2.8% 的费用已经写进了价格。一笔 1 万美元的转账，就是约 280 美元，不管服务商是否宣称免手续费。'), ('h', '如何计算你付的点差'), ('li', '用你被报的汇率除以同一货币对、同一方向的中间市场汇率'), ('li', '减去 1'), ('li', '乘以 100，得到百分比'), ('p', '例如：1.05 ÷ 1.08 = 0.972；减 1 得 −0.028；乘 100 就是 −2.8%。你比基准多付了约 2.8%。再把单独的手续费加上——公平的比较是**你最终收到的货币金额**，而不是宣传汇率或单项费用。'), ('h', '大致的价格区间'), ('li', '**传统银行：** 国际汇款全包成本常在 2–4%，小额还会另收固定费用'), ('li', '**卡组织：** 汇率里通常已含外汇加价，境外取现还可能有 ATM 或发卡行费用'), ('li', '**在线汇款服务：** 常见为中间市场加 0.3–1.5%，再加一笔小额固定费用，但不同通道差异很大'), ('li', '**现金兑换：** 机场和旅游区网点的点差可能远高于线上，有时达到 5–10% 甚至更多'), ('p', '这些区间只是参考，不是承诺。唯一可靠的方法，是在你真正汇款的当天，按你的确切金额和目的地比较全包成本。'), ('h', '如何使用中间市场汇率'), ('li', '将你获得的汇率与同一货币对的 Fxverter 汇率对比'), ('li', '向服务商询问**以收款人货币计的总成本**，包括所有费用和点差'), ('li', '较小的差异是正常的——服务商需要一些点差——但几个百分点值得货比三家'), ('li', '在你真正汇款的同一天查汇率：上周的报价不是公平的比较'), ('li', '大额汇款要索取有期限的确定报价，并确认有效期'), ('h', '需要了解的局限性'), ('p', '中间市场汇率是参考汇率，通常每日更新一次或几次，而非实时交易价格。任何实际转账的确切汇率会略有不同；中间市场汇率是基准，而非合同。'), ('p', '参考汇率也会滞后于快速变化的市场。在波动剧烈的一天，或欧洲央行不发布汇率的周末，换算器上的数字可能已经过去几个小时。这不代表它错了——它只是一个带时间戳的基准。大额转账前，向服务商索取实际适用的汇率，再与你能找到的最新中间市场汇率比较。'), ('h', '来源与延伸阅读'), ('p', '欧洲央行——[欧元参考汇率](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html)；国际清算银行——[三年期外汇调查](https://www.bis.org/statistics/rpfx22.htm)；Frankfurter——[欧洲央行参考汇率的开放 API](https://frankfurter.dev/)。')]}

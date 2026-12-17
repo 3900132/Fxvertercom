@@ -189,7 +189,7 @@ ARTICLES_B2["LKR"] = {
 ARTICLES_B2["KZT"] = {
     "sections": [
         ("h", "Un poco de historia del tenge kazajo"),
-        ("p", "Kazajistán fue la primera república de Asia Central de la antigua Unión Soviética en lanzar moneda propia, introduciendo el tenge el 15 de noviembre de 1993 para sustituir el rublo ruso. El nombre comparte una raíz túrquica antigua con la propia palabra rusa para dinero — un recordatorio de lo profundas que son las tradiciones comerciales de la región."),
+        ("p", "Kazajistán introdujo el tenge el 15 de noviembre de 1993 para sustituir el rublo ruso. El nombre comparte una antigua raíz túrquica con la palabra rusa para dinero."),
         ("p", "Las dos primeras décadas del tenge coincidieron con un auge del petróleo: Kazajistán creció hasta ser uno de los exportadores de crudo significativos del mundo, el Banco Nacional acumuló reservas y, durante años, el tenge cotizó en rangos gestionados frente al dólar. El desplome del precio del petróleo de 2014–2015 acabó con eso: tras una devaluación, el tenge se dejó flotar en agosto de 2015 y el banco central pasó a fijar objetivos de inflación."),
         ("p", "Los últimos años han sido turbulentos — los disturbios civiles de enero de 2022, la repercusión de la guerra en Ucrania y un repunte inflacionario que obligó al Banco Nacional a subir tipos con agresividad. A pesar de todo, el tenge ha seguido siendo la moneda más líquida de la región, con un mercado funcional y profundas reservas detrás."),
         ("h", "Qué mueve el tipo de cambio del KZT"),
@@ -210,7 +210,7 @@ ARTICLES_B2["KZT"] = {
         ("¿Por qué cayó el tenge con tanta fuerza en 2015?",
          "La caída de los precios del petróleo recortó los ingresos en dólares del país, y defender la antigua paridad se volvió insostenible. Tras una devaluación, el banco central dejó que el mercado fijara el tipo y pasó a fijar objetivos de inflación."),
         ("¿Cuándo se introdujo el tenge?",
-         "El 15 de noviembre de 1993, en sustitución del rublo ruso — Kazajistán fue la primera república exsoviética de Asia Central en emitir moneda propia."),
+         "El 15 de noviembre de 1993, para sustituir el rublo ruso."),
     ],
 }
 

@@ -164,7 +164,7 @@ CONTENT_UI = {
         "guidesEmpty":"Guides bientôt disponibles.",
         "curLangIntro":"Fxverter affiche les taux de référence de 141 devises. Chaque devise a sa page dédiée :",
         "noTrend":"Pas encore de données de tendance pour cette devise — les graphiques couvrent les ~30 devises de la référence BCE.",
-        "curAbout":"{name} est l'une des 141 devises prises en charge par Fxverter, le convertisseur de devises en ligne gratuit. Fxverter affiche les taux de change de référence de {name} et de 140 autres devises, à partir de données publiques de banques centrales.",
+        "curAbout":"{name} — l'une des 141 devises prises en charge par Fxverter, le convertisseur de devises en ligne gratuit. Fxverter affiche les taux de change de référence pour {code} et 140 autres devises, à partir de données publiques de banques centrales.",
  },
  "es": {
         "backHome":"← Fxverter — Conversor",
@@ -191,7 +191,7 @@ CONTENT_UI = {
         "guidesEmpty":"Guías muy pronto.",
         "curLangIntro":"Fxverter muestra tipos de referencia de 141 divisas. Cada divisa tiene su propia página:",
         "noTrend":"Aún sin datos de tendencia para esta divisa — los gráficos cubren las ~30 divisas de la referencia del BCE.",
-        "curAbout":"{name} es una de las 141 divisas que admite Fxverter, el conversor de divisas online gratuito. Fxverter muestra tipos de cambio de referencia de {name} y 140 divisas más, a partir de datos públicos de bancos centrales.",
+        "curAbout":"{name} — una de las 141 divisas que admite Fxverter, el conversor de divisas online gratuito. Fxverter muestra tipos de cambio de referencia para {code} y otras 140 divisas, a partir de datos públicos de bancos centrales.",
  },
  "pt": {
         "backHome":"← Fxverter — Conversor",
@@ -218,7 +218,7 @@ CONTENT_UI = {
         "guidesEmpty":"Guias em breve.",
         "curLangIntro":"O Fxverter mostra taxas de referência de 141 moedas. Cada moeda tem sua própria página:",
         "noTrend":"Ainda sem dados de tendência para esta moeda — os gráficos cobrem as ~30 moedas da referência do BCE.",
-        "curAbout":"{name} é uma das 141 moedas apoiadas pela Fxverter, o conversor de moedas online gratuito. A Fxverter mostra taxas de câmbio de referência de {name} e de outras 140 moedas, com base em dados públicos de bancos centrais.",
+        "curAbout":"{name} — uma das 141 moedas apoiadas pela Fxverter, o conversor de moedas online gratuito. A Fxverter mostra taxas de câmbio de referência para {code} e outras 140 moedas, com base em dados públicos de bancos centrais.",
  },
  "ru": {
         "backHome":"← Fxverter — Конвертер",
@@ -596,7 +596,7 @@ CONTENT_UI = {
         "guidesEmpty":"Gidsen volgen binnenkort.",
         "curLangIntro":"Fxverter toont referentiekoersen van 141 valuta. Elke valuta heeft een eigen pagina:",
         "noTrend":"Nog geen trendgegevens voor deze valuta — trendgrafieken dekken de ~30 valuta's van de ECB-referentiecursen.",
-        "curAbout":"{name} is een van de 141 valuta's die worden ondersteund door Fxverter, de gratis online valutaomrekenaar. Fxverter toont actuele referentiekoersen voor {name} en 140 andere valuta's, op basis van openbare centrale-bankgegevens.",
+        "curAbout":"{name} — een van de 141 valuta's die worden ondersteund door Fxverter, de gratis online valutaomrekenaar. Fxverter toont actuele referentiekoersen voor {code} en 140 andere valuta's, op basis van openbare centrale-bankgegevens.",
  },
  "it": {
         "backHome":"← Fxverter — Convertitore",
@@ -623,7 +623,7 @@ CONTENT_UI = {
         "guidesEmpty":"Guide in arrivo.",
         "curLangIntro":"Fxverter mostra tassi di riferimento per 141 valute. Ogni valuta ha una pagina dedicata:",
         "noTrend":"Nessun dato di tendenza per questa valuta — i grafici coprono le ~30 valute dei tassi di riferimento BCE.",
-        "curAbout":"{name} è una delle 141 valute supportate da Fxverter, il convertitore di valute online gratuito. Fxverter mostra i tassi di cambio di riferimento in tempo reale per {name} e altre 140 valute, basati su dati pubblici delle banche centrali.",
+        "curAbout":"{name} — una delle 141 valute supportate da Fxverter, il convertitore di valute online gratuito. Fxverter mostra i tassi di cambio di riferimento per {code} e altre 140 valute, basati su dati pubblici delle banche centrali.",
  },
  "ro": {
         "backHome":"← Fxverter — Convertor",

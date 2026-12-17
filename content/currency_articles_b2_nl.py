@@ -217,7 +217,7 @@ ARTICLES_B2["KWD"] = {
 ARTICLES_B2["KZT"] = {
     "sections": [
         ("h", "Korte geschiedenis van de Kazachse tenge"),
-        ("p", "Kazachstan was de eerste Centraal-Aziatische republiek van de voormalige Sovjet-Unie die een eigen munt invoerde: de tenge verscheen op 15 november 1993 ter vervanging van de Russische roebel. De naam deelt een eeuwenoude Turkse wortel met het Russische woord voor geld zelf — een herinnering aan hoe diep de handelstradities van de regio zitten."),
+        ("p", "Kazachstan voerde de tenge op 15 november 1993 in ter vervanging van de Russische roebel."),
         ("p", "De eerste twee decennia van de tenge vielen samen met een olieboom: Kazachstan groeide uit tot een van de significante ruwe-olie-exporteurs ter wereld, de Nationale Bank bouwde reserves op, en jarenlang handelde de tenge in beheerde banden tegen de dollar. De olieprijsval van 2014–2015 maakte daar een einde aan: na een devaluatie werd de tenge in augustus 2015 losgelaten en schakelde de centrale bank over op inflatietargeting."),
         ("p", "De laatste jaren waren roerig — de onrust van januari 2022, de overloop van de oorlog in Oekraïne en een inflatiepiek die de Nationale Bank tot forse renteverhogingen dwong. Door alles heen bleef de tenge de meest liquide munt van de regio, met een functionerende markt en stevige reserves erachter."),
         ("h", "Wat beweegt de wisselkoers van de KZT"),
@@ -238,7 +238,7 @@ ARTICLES_B2["KZT"] = {
         ("Waarom daalde de tenge zo scherp in 2015?",
          "Dalende olieprijzen hakten de dollarinkomsten van het land aan, en het verdedigen van de oude koppeling werd onhoudbaar. Na een devaluatie liet de centrale bank de markt de koers bepalen en stapte over op inflatietargeting."),
         ("Wanneer werd de tenge ingevoerd?",
-         "Op 15 november 1993, ter vervanging van de Russische roebel — Kazachstan was de eerste Centraal-Aziatische voormalige Sovjetrepubliek met een eigen munt."),
+         "Op 15 november 1993, ter vervanging van de Russische roebel."),
     ],
 }
 

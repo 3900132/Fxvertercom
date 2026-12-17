@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>USD para MXN — Taxa de câmbio, conversor e tabelas | Fxverter</title>
-<meta name="description" content="Converta dólares americanos em pesos mexicanos com taxas ao vivo: a taxa de câmbio USD/MXN de hoje, uma calculadora gratuita, tabelas de valores e o que move o peso.">
+<meta name="description" content="Converta dólares americanos em pesos mexicanos com taxas de referência: a taxa de câmbio USD/MXN de hoje, uma calculadora gratuita, tabelas de valores e o que move o peso.">
 <link rel="canonical" href="https://fxverter.com/pt/currencies/usd-to-mxn/">
 <link rel="alternate" hreflang="en" href="https://fxverter.com/currencies/usd-to-mxn/">
 <link rel="alternate" hreflang="zh" href="https://fxverter.com/zh/currencies/usd-to-mxn/">
@@ -44,7 +44,7 @@
 <meta property="og:site_name" content="Fxverter">
 <meta property="og:url" content="https://fxverter.com/pt/currencies/usd-to-mxn/">
 <meta property="og:title" content="USD para MXN — Taxa de câmbio, conversor e tabelas">
-<meta property="og:description" content="Converta dólares americanos em pesos mexicanos com taxas ao vivo: a taxa de câmbio USD/MXN de hoje, uma calculadora gratuita, tabelas de valores e o que move o peso.">
+<meta property="og:description" content="Converta dólares americanos em pesos mexicanos com taxas de referência: a taxa de câmbio USD/MXN de hoje, uma calculadora gratuita, tabelas de valores e o que move o peso.">
 <meta property="og:image" content="https://fxverter.com/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
@@ -54,18 +54,17 @@
   "@id": "https://fxverter.com/pt/currencies/usd-to-mxn/#page",
   "url": "https://fxverter.com/pt/currencies/usd-to-mxn/",
   "name": "USD para MXN — Taxa de câmbio, conversor e tabelas",
-  "description": "Converta dólares americanos em pesos mexicanos com taxas ao vivo: a taxa de câmbio USD/MXN de hoje, uma calculadora gratuita, tabelas de valores e o que move o peso.",
+  "description": "Converta dólares americanos em pesos mexicanos com taxas de referência: a taxa de câmbio USD/MXN de hoje, uma calculadora gratuita, tabelas de valores e o que move o peso.",
   "inLanguage": "pt",
-  "dateModified": "2026-11-01",
   "isPartOf": {"@type": "WebSite", "name": "Fxverter", "url": "https://fxverter.com/"},
   "about": [
-    {"@type": "Thing", "name": "US Dollar"},
-    {"@type": "Thing", "name": "Mexican Peso"}
+    {"@type": "Thing", "name": "Dólar americano"},
+    {"@type": "Thing", "name": "Peso mexicano"}
   ]
 }
 </script>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Por que o USD/MXN é tão volátil?", "acceptedAnswer": {"@type": "Answer", "text": "Os juros altos do México atraem dinheiro especulativo de curto prazo que sai rápido nos momentos de estresse; o peso também é o ativo de referência de todo o comércio e das notícias políticas entre EUA e México. A combinação o torna líquido, mas nervoso — movimentos diários grandes são o normal, não defeito."}}, {"@type": "Question", "name": "Qual é o jeito mais barato de enviar dólares para o México?", "acceptedAnswer": {"@type": "Answer", "text": "Serviços especializados em remessas batem consistentemente bancos e lojas de envio em dinheiro nesse corredor. Compare o valor entregue com a taxa média de mercado: numa transferência de 300 dólares, a diferença entre uma cotação justa e uma margem de 5% pode ser um dia inteiro de salário local."}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Por que o USD/MXN é tão volátil?", "acceptedAnswer": {"@type": "Answer", "text": "Os juros altos do México atraem dinheiro especulativo de curto prazo que sai rápido nos momentos de estresse; o peso também é o ativo de referência de todo o comércio e das notícias políticas entre EUA e México. A combinação o torna líquido, mas nervoso — movimentos diários grandes são o normal, não defeito."}}, {"@type": "Question", "name": "Como comparar o custo de enviar dólares para o México?", "acceptedAnswer": {"@type": "Answer", "text": "Os custos variam conforme o provedor e as condições da transferência. Compare o valor que o destinatário recebe, incluindo tarifas e a taxa aplicada, e confira as condições antes de escolher."}}]}
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "← Fxverter — Conversor", "item": "https://fxverter.com/pt/"}, {"@type": "ListItem", "position": 2, "name": "Todas as moedas", "item": "https://fxverter.com/pt/currencies/"}, {"@type": "ListItem", "position": 3, "name": "USD to MXN"}]}
@@ -391,30 +390,30 @@ if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
     <div class="cur-flag" aria-hidden="true">🇺🇸🇲🇽</div>
     <div>
       <h1>USD para MXN — converter dólares americanos em pesos mexicanos</h1>
-      <div class="sub" data-pf="USD" data-pt="MXN">US Dollar (USD) → Mexican Peso (MXN)</div>
+      <div class="sub" data-pf="USD" data-pt="MXN">Dólar americano (USD) → Peso mexicano (MXN)</div>
     </div>
   </div>
-  <h2>Conversor ao vivo</h2>
+  <h2>Conversor pela taxa de referência</h2>
   <div class="ratebox">
     <input type="text" inputmode="decimal" id="amt" placeholder="Valor em USD" oninput="pairCalc(this.value)">
     <div class="out" id="out"></div>
     <div class="status" id="st">Buscando taxas…</div>
   </div>
-  <h2>Taxa de câmbio atual</h2>
-  <p class="updstamp" style="margin:-0.5rem 0 1.2rem">1 USD = 18.9080 MXN · Taxa de referência de 2026-11-01. O conversor ao vivo acima busca sempre a taxa mais recente — as tabelas abaixo são um retrato do momento da geração, apenas para orientação.</p>
+  <h2>Taxa de câmbio de referência</h2>
+  <p class="updstamp" style="margin:-0.5rem 0 1.2rem">1 USD = 19.8562 MXN · Taxa de referência de 2026-12-17. O conversor obtém uma taxa de um fornecedor de dados disponível; as tabelas abaixo são um retrato do momento da geração, apenas para orientação. · <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" rel="noopener">ECB</a> · <a href="https://frankfurter.dev/" rel="noopener">Frankfurter</a></p>
   <h2>Valores comuns: USD para MXN</h2>
-<table aria-label="USD to MXN"><thead><tr><th>USD</th><th class="r">MXN</th></tr></thead><tbody><tr><td>1.00 USD</td><td class="r">18.91 MXN</td></tr><tr><td>5.00 USD</td><td class="r">94.54 MXN</td></tr><tr><td>10.00 USD</td><td class="r">189.08 MXN</td></tr><tr><td>25.00 USD</td><td class="r">472.70 MXN</td></tr><tr><td>50.00 USD</td><td class="r">945.40 MXN</td></tr><tr><td>100.00 USD</td><td class="r">1,891 MXN</td></tr><tr><td>500.00 USD</td><td class="r">9,454 MXN</td></tr><tr><td>1,000 USD</td><td class="r">18,908 MXN</td></tr><tr><td>5,000 USD</td><td class="r">94,540 MXN</td></tr></tbody></table>
+<table aria-label="USD to MXN"><thead><tr><th>USD</th><th class="r">MXN</th></tr></thead><tbody><tr><td>1.00 USD</td><td class="r">19.86 MXN</td></tr><tr><td>5.00 USD</td><td class="r">99.28 MXN</td></tr><tr><td>10.00 USD</td><td class="r">198.56 MXN</td></tr><tr><td>25.00 USD</td><td class="r">496.41 MXN</td></tr><tr><td>50.00 USD</td><td class="r">992.81 MXN</td></tr><tr><td>100.00 USD</td><td class="r">1,986 MXN</td></tr><tr><td>500.00 USD</td><td class="r">9,928 MXN</td></tr><tr><td>1,000 USD</td><td class="r">19,856 MXN</td></tr><tr><td>5,000 USD</td><td class="r">99,281 MXN</td></tr></tbody></table>
 <h2>Valores comuns: MXN para USD</h2>
-<table aria-label="MXN to USD"><thead><tr><th>MXN</th><th class="r">USD</th></tr></thead><tbody><tr><td>1.00 MXN</td><td class="r">0.0529 USD</td></tr><tr><td>5.00 MXN</td><td class="r">0.2644 USD</td></tr><tr><td>10.00 MXN</td><td class="r">0.5289 USD</td></tr><tr><td>25.00 MXN</td><td class="r">1.32 USD</td></tr><tr><td>50.00 MXN</td><td class="r">2.64 USD</td></tr><tr><td>100.00 MXN</td><td class="r">5.29 USD</td></tr><tr><td>500.00 MXN</td><td class="r">26.44 USD</td></tr><tr><td>1,000 MXN</td><td class="r">52.89 USD</td></tr><tr><td>5,000 MXN</td><td class="r">264.44 USD</td></tr></tbody></table>
-  <h2>Sobre a taxa de câmbio de US Dollar para Mexican Peso</h2>
+<table aria-label="MXN to USD"><thead><tr><th>MXN</th><th class="r">USD</th></tr></thead><tbody><tr><td>1.00 MXN</td><td class="r">0.0504 USD</td></tr><tr><td>5.00 MXN</td><td class="r">0.2518 USD</td></tr><tr><td>10.00 MXN</td><td class="r">0.5036 USD</td></tr><tr><td>25.00 MXN</td><td class="r">1.26 USD</td></tr><tr><td>50.00 MXN</td><td class="r">2.52 USD</td></tr><tr><td>100.00 MXN</td><td class="r">5.04 USD</td></tr><tr><td>500.00 MXN</td><td class="r">25.18 USD</td></tr><tr><td>1,000 MXN</td><td class="r">50.36 USD</td></tr><tr><td>5,000 MXN</td><td class="r">251.81 USD</td></tr></tbody></table>
+  <h2>Sobre a taxa de câmbio de Dólar americano para Peso mexicano</h2>
   <section class="cur-article" style="border-top:none;padding-top:0;margin-top:0.4rem">
   <p>USD/MXN é o par emergente mais negociado das Américas e um dos mais líquidos do mundo. O peso negocia tudo o que move a economia americana — política comercial, crescimento, diferença de juros entre o Fed e o Banxico —, além dos preços do petróleo e do enorme corredor de remessas vindo dos Estados Unidos.</p>
-<p>Por ser tão líquido, o par reage rápido ao humor global de risco: é um alvo clássico de carry trade que se fortalece em mercados calmos e dá saltos violentos nos pânicos. Para viajantes e remetentes, margens de 3% a 6% são comuns em aeroportos — a taxa média de mercado abaixo é a referência para comparar.</p>
+<p>Por sua liquidez, o par reage rápido ao sentimento global de risco e pode oscilar bastante em períodos de tensão. Margens e tarifas para viajantes e remetentes variam conforme o provedor e a operação; compare o custo total e o valor recebido.</p>
   </section>
   <section class="cur-article">
   <h2>Perguntas frequentes</h2>
   <details><summary>Por que o USD/MXN é tão volátil?</summary><p>Os juros altos do México atraem dinheiro especulativo de curto prazo que sai rápido nos momentos de estresse; o peso também é o ativo de referência de todo o comércio e das notícias políticas entre EUA e México. A combinação o torna líquido, mas nervoso — movimentos diários grandes são o normal, não defeito.</p></details>
-  <details><summary>Qual é o jeito mais barato de enviar dólares para o México?</summary><p>Serviços especializados em remessas batem consistentemente bancos e lojas de envio em dinheiro nesse corredor. Compare o valor entregue com a taxa média de mercado: numa transferência de 300 dólares, a diferença entre uma cotação justa e uma margem de 5% pode ser um dia inteiro de salário local.</p></details>
+  <details><summary>Como comparar o custo de enviar dólares para o México?</summary><p>Os custos variam conforme o provedor e as condições da transferência. Compare o valor que o destinatário recebe, incluindo tarifas e a taxa aplicada, e confira as condições antes de escolher.</p></details>
   </section>
   <h2>Páginas de moedas</h2>
   <div class="links" aria-label="Currency pages"><a href="../usd/">USD</a> <a href="../mxn/">MXN</a></div>
@@ -425,17 +424,6 @@ if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
 <p class="disc">Taxas referenciais de fontes públicas (BCE via Frankfurter, ExchangeRate-API), atualizadas diariamente — confirme com seu banco antes de transacionar. © 2026 Fxverter · Conversor · <a href="https://fxverter.com/pt/">Fxverter</a></p>
 <script>
 const PF = "USD", PT = "MXN";
-// localize the currency names in the subtitle via the browser's CLDR data —
-// the static English markup stays for crawlers (same policy as currency pages)
-try {
-  var sub = document.querySelector('.sub[data-pf]');
-  if (sub && window.Intl && Intl.DisplayNames) {
-    var DN = new Intl.DisplayNames([document.documentElement.lang || 'en'], {type: 'currency', fallback: 'code'});
-    var qf = sub.getAttribute('data-pf'), qt = sub.getAttribute('data-pt');
-    var fn = DN.of(qf), tn = DN.of(qt);
-    sub.textContent = (fn || qf) + ' (' + qf + ') \u2192 ' + (tn || qt) + ' (' + qt + ')';
-  }
-} catch (e) {}
 const NF = new Intl.NumberFormat(document.documentElement.lang || 'en', {maximumFractionDigits: 4});
 let RATE = null;
 function fmt(v){ try { return NF.format(v); } catch(e){ return String(v); } }
@@ -445,32 +433,38 @@ function pairCalc(v){
   if (!isFinite(a) || !RATE) { out.textContent = ''; return; }
   out.textContent = fmt(a) + ' ' + PF + ' = ' + fmt(a * RATE) + ' ' + PT;
 }
+function pairRateLoaded(v, provider, date){
+  RATE = v;
+  const st = document.getElementById('st');
+  st.textContent = "Taxas de refer\u00eancia carregadas" + ' · ' + provider + (date ? ' · ' + date : '');
+  const inp = document.getElementById('amt');
+  if (inp && inp.value) pairCalc(inp.value);
+}
 async function pairRate(){
   const st = document.getElementById('st');
   try {
     const r = await fetch('https://api.frankfurter.dev/v1/latest?from=' + PF + '&to=' + PT);
     const j = await r.json();
-    if (j && j.rates && j.rates[PT]) { RATE = j.rates[PT]; st.textContent = "Taxas de refer\u00eancia carregadas"; return; }
+    if (j && j.rates && j.rates[PT]) { pairRateLoaded(j.rates[PT], 'Frankfurter', j.date || ''); return; }
     throw 0;
   } catch(e) {
     try {
       const r2 = await fetch('https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/' + PF.toLowerCase() + '.min.json');
       const j2 = await r2.json();
       const v2 = j2 && j2[PF.toLowerCase()] && j2[PF.toLowerCase()][PT.toLowerCase()];
-      if (v2) { RATE = v2; st.textContent = "Taxas de refer\u00eancia carregadas"; return; }
+      if (v2) { pairRateLoaded(v2, 'Currency API', j2.date || ''); return; }
       throw 0;
     } catch(e2) {
       try {
         const r3 = await fetch('https://api.exchangerate-api.com/v4/latest/' + PF);
         const j3 = await r3.json();
         const v3 = j3 && j3.rates && j3.rates[PT];
-        if (v3) { RATE = v3; st.textContent = "Taxas de refer\u00eancia carregadas"; return; }
+        const date3 = j3 && j3.time_last_updated ? new Date(j3.time_last_updated * 1000).toISOString().slice(0, 10) : '';
+        if (v3) { pairRateLoaded(v3, 'ExchangeRate-API', date3); return; }
         throw 0;
       } catch(e3) { st.textContent = "Taxas temporariamente indispon\u00edveis \u2014 mostrando apenas o conversor."; }
     }
   }
-  const inp = document.getElementById('amt');
-  if (inp && inp.value) pairCalc(inp.value);
 }
 pairRate();
 </script>

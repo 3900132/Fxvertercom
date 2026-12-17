@@ -3,9 +3,9 @@
 
 Everything not listed here is still built and served (visitors keep the full
 tool in all languages), but it is marked `noindex, follow` and left out of
-sitemap.xml. Promote a language or currency here only after its content
-passes quality review — thin, noindexed pages can be flipped back with one
-edit to this file.
+sitemap.xml. Promote a language or currency here only after editorial review.
+The generator additionally checks for a specific profile and complete article;
+these structural checks detect missing copy, not editorial quality.
 """
 
 BASE = "https://fxverter.com/"

@@ -1,27 +1,24 @@
 # -*- coding: utf-8 -*-
 """Filipino (tl) currency-pair page copy (flat structure, like the other l10n files)."""
 
-PAIR_UI_L10N = {'pairConvert': 'Live na converter',
- 'pairRateHead': 'Kasalukuyang exchange rate',
- 'pairAsOf': 'Reference rate noong {d}. Laging pinakabagong rate ang kinukuha ng live converter sa '
-             'itaas — ang mga tablea sa ibaba ay snapshot sa oras ng build para sa orientasyon.',
+PAIR_UI_L10N = {'pairConvert': 'Converter batay sa reference rate',
+ 'pairRateHead': 'Reference exchange rate',
+ 'pairAsOf': 'Reference rate noong {d}. Kumukuha ang converter ng rate mula sa available na data provider; snapshot sa oras ng pagbuo ang mga talahanayan sa ibaba para sa gabay lamang.',
  'pairAmounts': 'Mga karaniwang halaga: {f} patungong {t}',
  'pairReverse': 'Mga karaniwang halaga: {t} patungong {f}',
  'pairMore': 'Iba pang conversion ng {f}',
  'pairMorePairs': 'Iba pang currency pair',
  'pairIntroHead': 'Tungkol sa exchange rate ng {f} patungong {t}',
  'pairCurLinks': 'Mga pahina ng currency',
- 'pairMetaTmpl': 'I-convert ang {f} patungong {t} nang may live exchange rates: ang {f}/{t} rate '
-                 'ngayon, libreng kalkulator, mga tablea ng karaniwang halaga at kung ano ang '
-                 'nagpapagalaw sa currency pair na ito.'}
+ 'pairMetaTmpl': 'I-convert ang {f} patungong {t} gamit ang inilathalang reference rate: reference rate ng {f}/{t}, libreng calculator, mga talahanayan ng karaniwang halaga, at mga salik na nakaaapekto sa pares.'}
 
-PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD patungong EUR — exchange rate ngayon, libreng converter at tablea ng '
+PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD patungong EUR — exchange rate ngayon, libreng converter at talahanayan ng '
                       'halaga',
-             'description': 'I-convert ang dolyar ng US sa euro nang may live rates: ang USD/EUR '
-                            'rate ngayon, libreng kalkulator, tablea ng halaga at kung ano ang '
+             'description': 'I-convert ang dolyar ng US sa euro gamit ang rate na gabay: ang USD/EUR '
+                            'rate ngayon, libreng kalkulator, talahanayan ng halaga at kung ano ang '
                             'nagpapagalaw sa pair.',
              'h1': 'USD patungong EUR — i-convert ang dolyar ng US sa euro',
-             'intro': ['Ang USD/EUR ang pinakamalakas nang tinatrabahong currency pair sa mundo — '
+             'intro': ['Ang USD/EUR ang pinakamaraming ikinakalakal na currency pair sa mundo — '
                        'humigit-kumulang isang-kaapat ng buong foreign-exchange turnover — kaya '
                        'ito ang may pinakamakipot na spread at pinakamalalim na merkado sa lahat '
                        'ng conversion. Ang rate ay simpleng presyo ng isang dolyar ng US sa euro, '
@@ -29,10 +26,8 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD patungong EUR — exchange rate n
                        'interest-rate gap sa pagitan ng Federal Reserve at European Central Bank.',
                        'Para sa pang-araw-araw na conversion, ang praktikal na tanong ay kung '
                        'magkano ang margin na binabayaran mo sa itaas ng mid-market rate na '
-                       'ipinapakita rito. Karaniwang nagdaragdag ang mga bangko ng 1–4 porsyento; '
-                       'malawakang nag-iiba ang mga card at transfer service. Ang pag-check ng '
-                       'live rate bago bumili o mag-transfer ay agad nagsasabi kung patas ang '
-                       'quote.'],
+                       'ipinapakita rito. Nag-iiba ang gastos ayon sa provider at uri ng transaksyon. '
+                       'Ihambing ang inaalok na rate, lahat ng bayarin, at kabuuang matatanggap bago pumili.'],
              'faq': [('Paano tinutukoy ang USD papuntang EUR exchange rate?',
                       'Malayang lumulutang ito — ang supply at demand sa dalawang currency ang '
                       'nagtatakda ng presyo sa buong araw, naiimpluwensyahan pangunahin ng '
@@ -47,8 +42,8 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD patungong EUR — exchange rate n
                       'maghintay ng mas magandang araw.')]},
  'USD-GBP': {'title': 'USD patungong GBP — exchange rate ngayon, libreng converter at ang kwento '
                       'ng cable',
-             'description': 'I-convert ang dolyar ng US sa pound sterling nang may live rates: ang '
-                            'USD/GBP rate ngayon, libreng kalkulator, tablea ng halaga at ang '
+             'description': 'I-convert ang dolyar ng US sa pound sterling gamit ang rate na gabay: ang '
+                            'USD/GBP rate ngayon, libreng kalkulator, talahanayan ng halaga at ang '
                             'kwento ng cable.',
              'h1': 'USD patungong GBP — i-convert ang dolyar ng US sa pound sterling',
              'intro': ['Ang rate sa pagitan ng dolyar at pound, pinangalanan ng mga trader na '
@@ -74,13 +69,13 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD patungong EUR — exchange rate n
                       'araw — paalala na may political risk ang sterling na wala sa karamihan ng '
                       'pangunahing currency.')]},
  'USD-JPY': {'title': 'USD patungong JPY — exchange rate ngayon, libreng converter at gabay sa yen',
-             'description': 'I-convert ang dolyar ng US sa yen ng Hapon nang live: ang USD/JPY '
-                            'rate ngayon, libreng kalkulator, tablea ng halaga at kung ano ang '
+             'description': 'I-convert ang dolyar ng US sa yen ng Hapon gamit ang rate na gabay: ang USD/JPY '
+                            'rate ngayon, libreng kalkulator, talahanayan ng halaga at kung ano ang '
                             'nagpapagalaw sa yen.',
              'h1': 'USD patungong JPY — i-convert ang dolyar ng US sa yen ng Hapon',
-             'intro': ['Ang USD/JPY ang pangalawang pinakamalakas nang tinatrabahong currency pair '
+             'intro': ['Ang USD/JPY ang pangalawang pinakamaraming ikinakalakal na currency pair '
                        'sa mundo at klasikong barometro ng interest-rate gap sa pagitan ng Estados '
-                       'Unidos at Hapon. Dahil ilang dekadang halos zero ang mga rate ng Hapon, '
+                       'Unidos at Hapon. Dahil mababa ang mga rate ng Hapon sa ilang nakaraang dekada, '
                        'naging paboritong funding currency ng mundo ang yen — humihina ito kapag '
                        'kumpiyansa ang mga merkado at mabilis na lumalakas kapag iwinawasak ng mga '
                        'krisis ang mga posisyong iyon.',
@@ -91,7 +86,7 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD patungong EUR — exchange rate n
                        'lapad ng retail margin sa JPY.'],
              'faq': [('Bakit minsan bumabagsak nang husto ang yen laban sa dolyar?',
                       'Pangunahin dahil sa interest-rate gap. Kapag mataas ang mga rate ng US at '
-                      'halos zero ang mga rate ng Hapon, nagbebenta ang mga investor ng yen para '
+                      'mababa ang mga rate ng Hapon sa ilang nakaraang dekada, nagbebenta ang mga investor ng yen para '
                       'bumili ng mas mataas na yield na dollar asset — ang carry trade. Maaaring '
                       'lumusot ang yen nang mga buwan, pagkatapos mabilis na tumalon kapag '
                       'iniiwasak ang mga trade na iyon.'),
@@ -103,8 +98,8 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD patungong EUR — exchange rate n
                       'pangmatagalang direksyon na itinatakda ng fundamentals.')]},
  'USD-CNY': {'title': 'USD patungong CNY — exchange rate ngayon, libreng converter at ang managed '
                       'na rate',
-             'description': 'I-convert ang dolyar ng US sa yuan ng Tsina nang may live rates: ang '
-                            'USD/CNY rate ngayon, libreng kalkulator, tablea ng halaga at ang '
+             'description': 'I-convert ang dolyar ng US sa yuan ng Tsina gamit ang rate na gabay: ang '
+                            'USD/CNY rate ngayon, libreng kalkulator, talahanayan ng halaga at ang '
                             'managed na rate nito.',
              'h1': 'USD patungong CNY — i-convert ang dolyar ng US sa yuan ng Tsina',
              'intro': ['Ang rate sa pagitan ng dolyar at yuan ang pinakamalaking currency pair na '
@@ -120,7 +115,7 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD patungong EUR — exchange rate n
                        'Laging ihambing ang mga quote sa reference rate sa ibaba.'],
              'faq': [('Malayang naco-convert ba ang yuan ng Tsina?',
                       'Hindi nang buo. Madali ang trade-related na conversion, ngunit kinokontrol '
-                      'ng mga quota at approval ang mga investment flow sa ibayo ng hangganan. '
+                      'ngunit napapailalim sa mga tuntunin ng capital control ang mga investment flow sa ibayo ng hangganan. '
                       "Kaya't bahagyang magkaiba ang presyo ng offshore na bersyon (CNH) sa "
                       'onshore CNY — ang agwat ay sumasalamin kung magkano ang gastos ng paglipat '
                       'ng pera sa ibayo ng border.'),
@@ -132,13 +127,13 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD patungong EUR — exchange rate n
                       'loob ng mga buwan at taon.')]},
  'USD-INR': {'title': 'USD patungong INR — exchange rate ngayon, libreng converter at gabay sa '
                       'rupee',
-             'description': 'I-convert ang dolyar ng US sa rupee ng India nang live: ang USD/INR '
-                            'rate ngayon, libreng kalkulator, tablea ng halaga at ang galaw ng '
+             'description': 'I-convert ang dolyar ng US sa rupee ng India gamit ang rate na gabay: ang USD/INR '
+                            'rate ngayon, libreng kalkulator, talahanayan ng halaga at ang galaw ng '
                             'rupee.',
              'h1': 'USD patungong INR — i-convert ang dolyar ng US sa rupee ng India',
              'intro': ['Ang USD/INR ay isa sa pinakamahahalagang remittance corridor sa mundo — '
                        'mas maraming remittance ang natatanggap ng India kaysa anumang bansa — at '
-                       'isang mabigat na tinatrabahong emerging-market pair. Pinamamahalaan ng '
+                       'isang aktibong ikinakalakal na emerging-market pair. Pinamamahalaan ng '
                        'Reserve Bank of India ang volatility sa halip na ang antas: pinapakinis '
                        'nito ang mga matalim na galaw gamit ang reserba nito ngunit hinahayaang '
                        'hanapin ng rupee ang pangmatagalang trend nito.',
@@ -156,13 +151,12 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD patungong EUR — exchange rate n
                      ('Paano ako makakakuha ng pinakamagandang rate sa pagpapadala ng pera sa '
                       'India?',
                       'Ihambing ang inalok na rate sa mid-market rate bago magpadala, hindi lang '
-                      'ang mga fee. Karaniwang tatalo ng mga specialised remittance service ang '
-                      'bank wire sa corridor na ito, at makabuluhan ang pagkakaiba na 1 porsyento '
-                      'sa regular na pamilyang transfer sa loob ng isang taon.')]},
+                      'ang mga fee. Nag-iiba ang rate at bayarin ayon sa provider at paraan ng pagpapadala. '
+                      'Ihambing ang kabuuang matatanggap matapos ibawas ang lahat ng bayarin bago pumili.')]},
  'USD-CAD': {'title': 'USD patungong CAD — exchange rate ngayon, libreng converter at ang galaw ng '
                       'loonie',
-             'description': 'I-convert ang dolyar ng US sa dolyar ng Canada nang live: ang USD/CAD '
-                            'rate ngayon, libreng kalkulator, tablea ng halaga at ang galaw ng '
+             'description': 'I-convert ang dolyar ng US sa dolyar ng Canada gamit ang rate na gabay: ang USD/CAD '
+                            'rate ngayon, libreng kalkulator, talahanayan ng halaga at ang galaw ng '
                             'loonie.',
              'h1': 'USD patungong CAD — i-convert ang dolyar ng US sa dolyar ng Canada',
              'intro': ['Ang USD/CAD — ‘loonie’ — ay top-five na global currency pair na nakabatay '
@@ -188,8 +182,8 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD patungong EUR — exchange rate n
                       'market pati na rin sa interest rate ng dalawang bansa.')]},
  'USD-AUD': {'title': 'USD patungong AUD — exchange rate ngayon, libreng converter at ang '
                       'commodity currency',
-             'description': 'I-convert ang dolyar ng US sa dolyar ng Australya nang live: ang '
-                            'USD/AUD rate ngayon, libreng kalkulator, tablea ng halaga at ang '
+             'description': 'I-convert ang dolyar ng US sa dolyar ng Australya gamit ang rate na gabay: ang '
+                            'USD/AUD rate ngayon, libreng kalkulator, talahanayan ng halaga at ang '
                             'commodity currency.',
              'h1': 'USD patungong AUD — i-convert ang dolyar ng US sa dolyar ng Australya',
              'intro': ['Ang dolyar ng Australya ang klasikong commodity currency: nakadikit sa '
@@ -215,8 +209,8 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD patungong EUR — exchange rate n
                       'carry trader at growth watcher dito.')]},
  'USD-CHF': {'title': 'USD patungong CHF — exchange rate ngayon, libreng converter at ang safe '
                       'haven na franko',
-             'description': 'I-convert ang dolyar ng US sa franko ng Suwisa nang live: ang USD/CHF '
-                            'rate ngayon, libreng kalkulator, tablea ng halaga at ang galaw ng '
+             'description': 'I-convert ang dolyar ng US sa franko ng Suwisa gamit ang rate na gabay: ang USD/CHF '
+                            'rate ngayon, libreng kalkulator, talahanayan ng halaga at ang galaw ng '
                             'franko.',
              'h1': 'USD patungong CHF — i-convert ang dolyar ng US sa franko ng Suwisa',
              'intro': ['Ang franko ng Suwisa ang premier safe-haven currency ng mundo: kapag '
@@ -243,20 +237,19 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD patungong EUR — exchange rate n
                       'risk’.')]},
  'USD-MXN': {'title': 'USD patungong MXN — exchange rate ngayon, libreng converter at gabay sa '
                       'peso ng Mexico',
-             'description': 'I-convert ang dolyar ng US sa peso ng Mexico nang live: ang USD/MXN '
-                            'rate ngayon, libreng kalkulator, tablea ng halaga at kung ano ang '
+             'description': 'I-convert ang dolyar ng US sa peso ng Mexico gamit ang rate na gabay: ang USD/MXN '
+                            'rate ngayon, libreng kalkulator, talahanayan ng halaga at kung ano ang '
                             'nagpapagalaw sa peso.',
              'h1': 'USD patungong MXN — i-convert ang dolyar ng US sa peso ng Mexico',
-             'intro': ['Ang USD/MXN ang pinakamalakas nang tinatrabahong emerging-market currency '
+             'intro': ['Ang USD/MXN ang pinakamaraming ikinakalakal na emerging-market currency '
                        'pair sa Americas at isa sa pinakaliquid sa mundo. Sa lahat ng gumagalaw sa '
                        'ekonomiya ng US tumitrado ang peso — trade policy, growth, interest-rate '
                        'gap sa pagitan ng Fed at Banxico — pati na rin ang presyo ng langis at ang '
                        'napakalaking remittance corridor mula sa Estados Unidos.',
                        'Dahil sobrang liquid nito, mabilis gumalaw ang pair sa global risk '
-                       'sentiment: klasikong carry-trade target na lumalakas sa kalmadong merkado '
-                       'at mabilis na bumabagsak sa mga paniko. Para sa mga manlalakbay at '
-                       'remittance sender, karaniwan ang margin na 3–6 porsyento sa mga airport — '
-                       'ang mid-market rate sa ibaba ang benchmark na ihahambing.'],
+                       'sentiment: maaari itong gumalaw nang malaki kapag may tensyon sa merkado. '
+                       'Nag-iiba ang margin at bayad para sa mga manlalakbay at nagpapadala ng pera '
+                       'ayon sa provider at transaksyon; ihambing ang kabuuang gastos at matatanggap.'],
              'faq': [('Bakit napakavolatile ng USD/MXN?',
                       'Inaakit ng mataas na interest rate sa Mexico ang panandaliang carry money '
                       'na mabilis umalis sa stress; ang peso rin ang reference asset ng lahat ng '
@@ -264,15 +257,13 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD patungong EUR — exchange rate n
                       'kombinasyon itong liquid ngunit madaling tumalon — normal ang malalaking '
                       'galaw kada araw, hindi malfunction.'),
                      ('Ano ang pinakamurang paraan ng pagpapadala ng dolyar sa Mexico?',
-                      'Palaging tatalo ng mga specialised remittance service ang mga bangko at '
-                      'cash-transfer storefront sa corridor na ito. Ihambing ang halagang '
-                      'dumarating sa mid-market rate: sa 300-dolyar na transfer, ang pagkakaiba ng '
-                      'patas na quote at 5 porsyentong margin ay maaaring isang buong araw na '
-                      'sahod sa lugar.')]},
+                      'Nag-iiba ang gastos ayon sa provider at mga tuntunin ng transfer. Ihambing '
+                      'ang halagang matatanggap matapos isama ang bayad at ginamit na exchange rate, '
+                      'at suriin ang mga tuntunin bago pumili.')]},
  'USD-PHP': {'title': 'USD patungong PHP — exchange rate ngayon, libreng converter at gabay sa '
                       'remittance ng OFW',
-             'description': 'I-convert ang dolyar ng US sa piso ng Pilipinas nang live: ang '
-                            'USD/PHP rate ngayon, libreng kalkulator, tablea ng halaga at ang '
+             'description': 'I-convert ang dolyar ng US sa piso ng Pilipinas gamit ang rate na gabay: ang '
+                            'USD/PHP rate ngayon, libreng kalkulator, talahanayan ng halaga at ang '
                             'papel ng remittance ng OFW.',
              'h1': 'USD patungong PHP — i-convert ang dolyar ng US sa piso ng Pilipinas',
              'intro': ['Naka-angkla ang piso ng Pilipinas sa isa sa pinakamalalaking remittance '
@@ -297,14 +288,12 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD patungong EUR — exchange rate n
                       'mid-market rate sa halip na maniwala sa pinakamalapit na tindahan.')]},
  'EUR-GBP': {'title': 'EUR patungong GBP — exchange rate ngayon, libreng converter at ang European '
                       'cross',
-             'description': 'I-convert ang euro sa pound sterling nang may live rates: ang EUR/GBP '
-                            'rate ngayon, libreng kalkulator, tablea ng halaga at ang European '
+             'description': 'I-convert ang euro sa pound sterling gamit ang rate na gabay: ang EUR/GBP '
+                            'rate ngayon, libreng kalkulator, talahanayan ng halaga at ang European '
                             'cross.',
              'h1': 'EUR patungong GBP — i-convert ang euro sa pound sterling',
-             'intro': ['Ang EUR/GBP ang klasikong European cross: dalawang ekonomiyang nagpapadala '
-                       "ng mga kalahati ng kalakalan nila sa isa't isa, pinaghihiwalay lang ng "
-                       'isang currency border. Dahil pareho silang developed at mababang-implasyon '
-                       'na currency, mas malayo ang ginagalaw ng pair kaysa mga dollar cross — '
+             'intro': ['Ang EUR/GBP ang klasikong European cross na nag-uugnay sa eurozone at UK. Mahalaga ang ugnayang pangkalakalan nila, pero nag-iiba ang bahagi depende sa panukat. Dahil pareho silang developed at mababang-implasyon '
+                       'na currency, mas maliit ang galaw ng pair kaysa sa mga dollar cross — '
                        'talagang pagtaya sa relatibong kapalaran ng eurozone at UK.',
                        'Karamihan sa trend ay tinutulak ng interest-rate gap sa pagitan ng ECB at '
                        'Bank of England, habang nagbibigay ng mga spike ang UK political at fiscal '
@@ -324,8 +313,8 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD patungong EUR — exchange rate n
                       'negotiation sa trade rules ay gumagalaw pa rin sa pair hanggang ngayon.')]},
  'EUR-CHF': {'title': 'EUR patungong CHF — exchange rate ngayon, libreng converter at ang papel ng '
                       'SNB',
-             'description': 'I-convert ang euro sa franko ng Suwisa nang may live rates: ang '
-                            'EUR/CHF rate ngayon, libreng kalkulator, tablea ng halaga at ang '
+             'description': 'I-convert ang euro sa franko ng Suwisa gamit ang rate na gabay: ang '
+                            'EUR/CHF rate ngayon, libreng kalkulator, talahanayan ng halaga at ang '
                             'papel ng SNB sa pair na ito.',
              'h1': 'EUR patungong CHF — i-convert ang euro sa franko ng Suwisa',
              'intro': ['Ang EUR/CHF ang safe-haven litmus test ng Europa: sa tuwing tumataas ang '
@@ -354,13 +343,12 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD patungong EUR — exchange rate n
                       'ang pair.')]},
  'EUR-PLN': {'title': 'EUR patungong PLN — exchange rate ngayon, libreng converter at ang zloty ng '
                       'Poland',
-             'description': 'I-convert ang euro sa zloty ng Poland nang may live rates: ang '
-                            'EUR/PLN rate ngayon, libreng kalkulator, tablea ng halaga at kung ano '
+             'description': 'I-convert ang euro sa zloty ng Poland gamit ang rate na gabay: ang '
+                            'EUR/PLN rate ngayon, libreng kalkulator, talahanayan ng halaga at kung ano '
                             'ang nagpapagalaw sa zloty.',
              'h1': 'EUR patungong PLN — i-convert ang euro sa zloty ng Poland',
              'intro': ['Ang Poland ang ikaanim na pinakamalaking ekonomiya ng European Union na '
-                       'gumagamit pa rin ng sariling currency, at ang zloty ang pinakamalakas nang '
-                       'tinatrabaho sa mga non-euro currency ng EU. Tumitrado ang EUR/PLN sa '
+                       'gumagamit pa rin ng sariling currency, at ang zloty ang pinakamaraming ikinakalakal sa mga non-euro currency ng EU. Tumitrado ang EUR/PLN sa '
                        'interest-rate gap sa National Bank of Poland, EU fund na umaagos papuntang '
                        'silangan, German factory order para sa Polish industry at regional '
                        'geopolitical risk.',
@@ -383,8 +371,8 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD patungong EUR — exchange rate n
                       'dalawang dekada.')]},
  'GBP-JPY': {'title': 'GBP patungong JPY — exchange rate ngayon, libreng converter at ang volatile '
                       'na pair',
-             'description': 'I-convert ang pound sterling sa yen ng Hapon nang live: ang GBP/JPY '
-                            'rate ngayon, libreng kalkulator, tablea ng halaga at ang volatile na '
+             'description': 'I-convert ang pound sterling sa yen ng Hapon gamit ang rate na gabay: ang GBP/JPY '
+                            'rate ngayon, libreng kalkulator, talahanayan ng halaga at ang volatile na '
                             'pair na ito.',
              'h1': 'GBP patungong JPY — i-convert ang pound sterling sa yen ng Hapon',
              'intro': ['Ang GBP/JPY — tawag ng mga matatandang trader dito ay ‘ang halimaw’ o ‘ang '
@@ -392,28 +380,28 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD patungong EUR — exchange rate n
                        'ito ng dalawang risk engine: ang sensitivity ng sterling sa UK political '
                        'at fiscal news, at ang papel ng yen bilang funding currency ng mundo, '
                        'ginagawa itong mabilis humampas sa bawat liko ng global sentiment.',
-                       'Paborito ng carry trade ang pair: nanghihiram ng halos zero-rate na yen '
+                       'Paborito ng carry trade ang pair: nangihiram ng yen sa mababang Japanese interest rate noon '
                        'para bumili ng mas mataas na yield na pound. Gumagana ito hanggang sapitin '
                        "ng krisis na sabay-sabay silang mag-unwind — kaya't ilang taong "
                        'unti-unting paitaas ang GBP/JPY at mabilis na pagbagsak sa loob ng mga '
                        'linggo. Mas mahalaga rito ang sizing at timing kaysa halos anumang ibang '
                        'pangunahing pair.'],
              'faq': [('Bakit mas volatile ang GBP/JPY kaysa USD/JPY?',
-                      'Dahil dinodoble nito ang dalawang volatility. Nagdaragdag ang sterling ng '
+                      'Maaaring mas volatile ang pair dahil nadaragdag ang UK political at economic risk sa global risk sentiment na gumagalaw na sa USD/JPY. '
                       'UK-specific na political at economic risk sa itaas ng global risk sentiment '
                       'na tumutulak na sa USD/JPY. Walang anchor economy na pareho ang pair, kaya '
                       'halos purong rate gap at sentiment lang ang tinatrado nito — sangkap ng '
                       'malalaking galaw.'),
                      ('Ano ang carry trade sa GBP/JPY?',
-                      'Pamumuhiram ng yen sa halos zero na Japanese rate at pamumuhunan sa pound '
+                      'Pamumuhiram ng yen sa mga rate ng Japan na mababa sa kasaysayan at pamumuhunan sa pound '
                       'sa mas mataas na UK rate, kinikita ang pagkakaiba. Kumikita ito habang '
                       'kalmado ang mga merkado at parusang mabilis kapag hindi: sa risk-off na '
                       'episyode, tumatalon ang yen habang nage-unwind ang mga carry position, '
                       'madalas 10 porsyento o higit pa laban sa pound sa loob ng mga buwan.')]},
  'AUD-JPY': {'title': 'AUD patungong JPY — exchange rate ngayon, libreng converter at ang risk '
                       'barometro',
-             'description': 'I-convert ang dolyar ng Australya sa yen ng Hapon nang live: ang '
-                            'AUD/JPY rate ngayon, libreng kalkulator, tablea ng halaga at ang risk '
+             'description': 'I-convert ang dolyar ng Australya sa yen ng Hapon gamit ang rate na gabay: ang '
+                            'AUD/JPY rate ngayon, libreng kalkulator, talahanayan ng halaga at ang risk '
                             'barometro.',
              'h1': 'AUD patungong JPY — i-convert ang dolyar ng Australya sa yen ng Hapon',
              'intro': ['Ang AUD/JPY ang pinakamalinaw na risk barometro sa currency market. '

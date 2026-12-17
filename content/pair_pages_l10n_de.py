@@ -8,28 +8,27 @@ Version. build-lang-pages.py führt beides in PAIR_UI / PAIR_CONTENT zusammen.
 """
 
 PAIR_UI_L10N = {
-    "pairConvert": "Live-Umrechner",
-    "pairRateHead": "Aktueller Wechselkurs",
-    "pairAsOf": "Referenzkurs vom {d}. Der Live-Umrechner oben ruft stets den neuesten Kurs ab — die Tabellen unten sind eine Momentaufnahme zum Erstellungszeitpunkt zur Orientierung.",
+    "pairConvert": 'Umrechner mit Referenzkurs',
+    "pairRateHead": 'Referenzwechselkurs',
+    "pairAsOf": 'Referenzkurs vom {d}. Der Umrechner ruft einen Kurs von einem verfügbaren Datenanbieter ab; die Tabellen unten sind eine Momentaufnahme zum Erstellungszeitpunkt zur Orientierung.',
     "pairAmounts": "Gängige Beträge: {f} in {t}",
     "pairReverse": "Gängige Beträge: {t} in {f}",
     "pairMore": "Weitere {f}-Umrechnungen",
     "pairMorePairs": "Weitere Währungspaare",
     "pairIntroHead": "Über den {f}/{t}-Wechselkurs",
     "pairCurLinks": "Währungsseiten",
-    "pairMetaTmpl": ("{f} in {t} umrechnen mit Live-Wechselkursen: der heutige {f}/{t}-Kurs, ein kostenloser Rechner, "
-                     "Tabellen gängiger Beträge und was dieses Währungspaar bewegt."),
+    "pairMetaTmpl": ('{f} in {t} mit einem veröffentlichten Referenzkurs umrechnen: Referenzkurs für {f}/{t}, kostenloser Rechner, Tabellen gängiger Beträge und Faktoren, die das Paar beeinflussen.'),
 }
 
 PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → EUR ─────────────────────────
     "USD-EUR": {
         "title": "USD in EUR — Wechselkurs, Umrechner & Tabellen",
-        "description": "US-Dollar in Euro umrechnen mit Live-Kursen: der heutige USD/EUR-Wechselkurs, ein kostenloser Rechner, Tabellen gängiger Beträge und was dieses Paar bewegt.",
+        "description": "US-Dollar in Euro umrechnen mit indikativen Kursen: der heutige USD/EUR-Wechselkurs, ein kostenloser Rechner, Tabellen gängiger Beträge und was dieses Paar bewegt.",
         "h1": "USD in EUR — US-Dollar in Euro umrechnen",
         "intro": [
             "USD/EUR ist das meistgehandelte Währungspaar der Welt — rund ein Viertel des gesamten Devisenumsatzes —, weshalb es die engsten Spreads und den tiefsten Markt aller Umrechnungen hat. Der Kurs ist schlicht der Preis eines US-Dollars in Euro, fortlaufend bestimmt durch globalen Handel, Investitionsströme und den Zinsabstand zwischen Federal Reserve und Europäischer Zentralbank.",
-            "Bei alltäglichen Umrechnungen ist die praktische Frage, welche Marge Sie über den hier gezeigten Mittelkurs zahlen. Banken schlagen typischerweise 1–4 % auf; Karten- und Überweisungsdienste variieren stark. Wer vor einem Kauf oder einer Überweisung den Live-Kurs prüft, erkennt sofort, ob ein Angebot fair ist.",
+            "Bei alltäglichen Umrechnungen ist die praktische Frage, welche Marge und Gebühren Sie über den hier gezeigten Mittelkurs zahlen. Kosten unterscheiden sich je nach Anbieter und Überweisung. Der Live-Mittelkurs dient als Vergleichswert; ob ein Angebot passt, hängt auch von Gebühren, Auszahlungsbetrag und Bedingungen ab.",
         ],
         "faq": [
             ("Wie wird der USD-zu-EUR-Wechselkurs bestimmt?",
@@ -41,7 +40,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → GBP ─────────────────────────
     "USD-GBP": {
         "title": "USD in GBP — Wechselkurs, Umrechner & was das Pfund bewegt",
-        "description": "US-Dollar in britische Pfund umrechnen mit Live-Kursen: der heutige USD/GBP-Wechselkurs, ein kostenloser Rechner, Betragstabellen und was das Pfund bewegt.",
+        "description": "US-Dollar in britische Pfund umrechnen mit indikativen Kursen: der heutige USD/GBP-Wechselkurs, ein kostenloser Rechner, Betragstabellen und was das Pfund bewegt.",
         "h1": "USD in GBP — US-Dollar in britische Pfund umrechnen",
         "intro": [
             "Der Kurs zwischen Dollar und Pfund, unter Händlern „Kabel“ (cable) genannt nach dem transatlantischen Telegrafenkabel, das ihn erstmals in den 1860er-Jahren übertrug, gehört zu den ältesten fortlaufend notierten Wechselkursen der Welt. Heute spiegelt er den Zinsabstand zwischen Federal Reserve und Bank of England, die britische Inflation und den Zustand von Großbritanniens Handel und Staatsfinanzen.",
@@ -57,7 +56,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → JPY ─────────────────────────
     "USD-JPY": {
         "title": "USD in JPY — Wechselkurs, Umrechner & was den Yen bewegt",
-        "description": "US-Dollar in japanische Yen umrechnen mit Live-Kursen: der heutige USD/JPY-Wechselkurs, ein kostenloser Rechner, Betragstabellen und was den Yen bewegt.",
+        "description": "US-Dollar in japanische Yen umrechnen mit indikativen Kursen: der heutige USD/JPY-Wechselkurs, ein kostenloser Rechner, Betragstabellen und was den Yen bewegt.",
         "h1": "USD in JPY — US-Dollar in japanische Yen umrechnen",
         "intro": [
             "USD/JPY ist das zweitmeistgehandelte Währungspaar der Welt und der klassische Gradmesser für den Zinsabstand zwischen den USA und Japan. Da die japanischen Zinsen jahrzehntelang nahe null lagen, wurde der Yen zur beliebtesten Finanzierungswährung der Welt — er schwächelt, wenn die Märkte zuversichtlich sind, und zieht scharf an, wenn Krisen diese Positionen abwickeln.",
@@ -73,7 +72,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → CNY ─────────────────────────
     "USD-CNY": {
         "title": "USD in CNY — Wechselkurs, Umrechner & der gesteuerte Kurs",
-        "description": "US-Dollar in chinesische Yuan umrechnen mit Live-Kursen: der heutige USD/CNY-Wechselkurs, ein kostenloser Rechner, Betragstabellen und wie der gesteuerte Kurs funktioniert.",
+        "description": "US-Dollar in chinesische Yuan umrechnen mit indikativen Kursen: der heutige USD/CNY-Wechselkurs, ein kostenloser Rechner, Betragstabellen und wie der gesteuerte Kurs funktioniert.",
         "h1": "USD in CNY — US-Dollar in chinesische Yuan umrechnen",
         "intro": [
             "Der Kurs zwischen Dollar und Yuan ist das größte Währungspaar, das von einer Zentralbank gesteuert wird. Jeden Morgen setzt die Chinesische Volksbank einen offiziellen Leitkurs fest, und der Onshore-Kurs (CNY) darf sich nur in einer Bandbreite darum bewegen — deshalb bewegt sich USD/CNY von Tag zu Tag weit weniger, als seine wirtschaftliche Bedeutung vermuten ließe.",
@@ -89,7 +88,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → INR ─────────────────────────
     "USD-INR": {
         "title": "USD in INR — Wechselkurs, Umrechner & was die Rupie bewegt",
-        "description": "US-Dollar in indische Rupien umrechnen mit Live-Kursen: der heutige USD/INR-Wechselkurs, ein kostenloser Rechner, Betragstabellen und was die Rupie bewegt.",
+        "description": "US-Dollar in indische Rupien umrechnen mit indikativen Kursen: der heutige USD/INR-Wechselkurs, ein kostenloser Rechner, Betragstabellen und was die Rupie bewegt.",
         "h1": "USD in INR — US-Dollar in indische Rupien umrechnen",
         "intro": [
             "USD/INR ist einer der wichtigsten Überweisungskorridore der Welt — Indien erhält mehr Rücküberweisungen als jedes andere Land — und ein stark gehandeltes Schwellenwährungspaar. Die Reserve Bank of India steuert die Volatilität, nicht das Niveau: Sie glättet scharfe Bewegungen mit ihren Reserven, lässt die Rupie aber ihren langfristigen Trend finden.",
@@ -99,13 +98,13 @@ PAIR_CONTENT_L10N = {
             ("Warum verliert die indische Rupie über Zeit an Wert?",
              "Vor allem wegen der Inflationsunterschiede und des Handelsdefizits: Indien importiert weit mehr, als es exportiert, und die Differenz wird über Kapitalzuflüsse finanziert. Die RBI glättet den Weg, doch über Jahrzehnte ist die Rupie gegenüber dem Dollar stetig schwächer geworden — für eine aufstrebende Wirtschaft ist das normal."),
             ("Wie bekommt man den besten Kurs beim Geldsenden nach Indien?",
-             "Vergleichen Sie vor dem Senden den gebotenen Kurs mit dem Mittelkurs, nicht nur die Gebühren. Spezialisierte Überweisungsdienste schlagen auf diesem Korridor meist die Banküberweisung, und schon 1 % Unterschied macht sich bei regelmäßigen Familienüberweisungen über ein Jahr deutlich bemerkbar."),
+             'Die Kosten hängen von Anbieter, Betrag und Überweisungsart ab. Vergleichen Sie Kurs, Gebühren und Auszahlungsbetrag, bevor Sie wählen.'),
         ],
     },
     # ───────────────────────── USD → CAD ─────────────────────────
     "USD-CAD": {
         "title": "USD in CAD — Wechselkurs, Umrechner & was den Loonie bewegt",
-        "description": "US-Dollar in kanadische Dollar umrechnen mit Live-Kursen: der heutige USD/CAD-Wechselkurs, ein kostenloser Rechner, Betragstabellen und was den Loonie bewegt.",
+        "description": "US-Dollar in kanadische Dollar umrechnen mit indikativen Kursen: der heutige USD/CAD-Wechselkurs, ein kostenloser Rechner, Betragstabellen und was den Loonie bewegt.",
         "h1": "USD in CAD — US-Dollar in kanadische Dollar umrechnen",
         "intro": [
             "USD/CAD — im FX-Jargon „Loonie“ — ist eines der fünf meistgehandelten Paare der Welt und beruht auf einer der größten Handelsbeziehungen der Erde. Kanada schickt rund drei Viertel seiner Exporte in die USA, daher handelt das Paar stark auf US-Wachstum, Energiepreise (Kanada ist ein bedeutender Ölexporteur) und den Zinsabstand zwischen Fed und Bank of Canada.",
@@ -121,11 +120,11 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → AUD ─────────────────────────
     "USD-AUD": {
         "title": "USD in AUD — Wechselkurs, Umrechner & was den Aussie bewegt",
-        "description": "US-Dollar in australische Dollar umrechnen mit Live-Kursen: der heutige USD/AUD-Wechselkurs, ein kostenloser Rechner, Betragstabellen und was den Aussie bewegt.",
+        "description": "US-Dollar in australische Dollar umrechnen mit indikativen Kursen: der heutige USD/AUD-Wechselkurs, ein kostenloser Rechner, Betragstabellen und was den Aussie bewegt.",
         "h1": "USD in AUD — US-Dollar in australische Dollar umrechnen",
         "intro": [
             "Der australische Dollar ist die klassische Rohstoffwährung: Sein Glück hängt an Eisenerz-, Kohle- und Gasexporten und vor allem an der chinesischen Nachfrage danach. USD/AUD ist damit einer der saubersten Echtzeit-Indikatoren für die globale Risikofreude — der Aussie stärkt sich, wenn der Welthandel boomt, und schwächelt in Risikophasen.",
-            "Die Zinspolitik der Reserve Bank of Australia und der Fed treibt die kürzeren Schwankungen. Australiens Working-Holiday- und Studierendenpopulationen machen USD→AUD (und zurück) zu einer häufigen, wiederkehrenden Umrechnung, bei der sich schon eine Kursmarge von 1 % schnell summiert.",
+            'Die Kosten hängen von Anbieter, Betrag und Überweisungsart ab. Vergleichen Sie Kurs, Gebühren und Auszahlungsbetrag, bevor Sie wählen.',
         ],
         "faq": [
             ("Warum reagiert der australische Dollar so empfindlich auf China?",
@@ -137,7 +136,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → CHF ─────────────────────────
     "USD-CHF": {
         "title": "USD in CHF — Wechselkurs, Umrechner & was den Franken bewegt",
-        "description": "US-Dollar in Schweizer Franken umrechnen mit Live-Kursen: der heutige USD/CHF-Wechselkurs, ein kostenloser Rechner, Betragstabellen und was den Franken bewegt.",
+        "description": "US-Dollar in Schweizer Franken umrechnen mit indikativen Kursen: der heutige USD/CHF-Wechselkurs, ein kostenloser Rechner, Betragstabellen und was den Franken bewegt.",
         "h1": "USD in CHF — US-Dollar in Schweizer Franken umrechnen",
         "intro": [
             "Der Schweizer Franken ist der wichtigste sichere Hafen der Welt: Bei Krieg, Bankenstress oder Marktpanik fließt Geld in die Schweiz, und der CHF stärkt sich. USD/CHF fällt daher in globalen Krisen oft, selbst wenn der Dollar selbst Zuflucht ist — der Franken ist schlicht der stärkere Schutzraum.",
@@ -147,33 +146,33 @@ PAIR_CONTENT_L10N = {
             ("Warum gilt der Schweizer Franken als sicherer Hafen?",
              "Ein Jahrhundert Neutralität, niedrige Schulden, ein Leistungsbilanzüberschuss und eine glaubwürdige Zentralbank machen den Franken zur Standardstation für Geld auf der Flucht vor Risiko. Die Schweizer Inflation lag zudem Jahrzehnte weit unter der der USA und der Eurozone und erhielt so die Kaufkraft der Währung."),
             ("Was hat die SNB im Januar 2015 getan?",
-             "Sie gab ihre Obergrenze für die Frankenstärke gegenüber dem Euro abrupt auf. USD/CHF und EUR/CHF brachen binnen Minuten um etwa 20–30 % ein — eine der größten Intraday-Bewegungen, die es bei einem großen Paar je gab, und der Grund, warum Trader den Begriff „SNB-Risiko“ bis heute respektieren."),
+             'Am 15. Januar 2015 gab die SNB die Begrenzung der Frankenstärke gegenüber dem Euro auf. USD/CHF und EUR/CHF bewegten sich intraday außergewöhnlich schnell; das Ereignis wurde als SNB-Risiko bekannt.'),
         ],
     },
     # ───────────────────────── USD → MXN ─────────────────────────
     "USD-MXN": {
         "title": "USD in MXN — Wechselkurs, Umrechner & was den Peso bewegt",
-        "description": "US-Dollar in mexikanische Pesos umrechnen mit Live-Kursen: der heutige USD/MXN-Wechselkurs, ein kostenloser Rechner, Betragstabellen und was den Peso bewegt.",
+        "description": "US-Dollar in mexikanische Pesos umrechnen mit indikativen Kursen: der heutige USD/MXN-Wechselkurs, ein kostenloser Rechner, Betragstabellen und was den Peso bewegt.",
         "h1": "USD in MXN — US-Dollar in mexikanische Pesos umrechnen",
         "intro": [
             "USD/MXN ist das meistgehandelte Schwellenwährungspaar Amerikas und eines der liquidesten der Welt. Der Peso handelt auf allem, was die US-Wirtschaft bewegt — Handelspolitik, Wachstum, der Zinsabstand zwischen Fed und Banxico —, dazu auf Ölpreise und den gewaltigen Überweisungskorridor aus den Vereinigten Staaten.",
-            "Weil er so liquide ist, reagiert das Paar schnell auf die globale Risikostimmung: ein klassisches Carry-Trade-Ziel, das sich in ruhigen Märkten stärkt und in Paniken ruckartig einbricht. Reisende und Überweisungssender finden am Flughafen häufig Margen von 3–6 % — der Mittelkurs unten ist der Maßstab für den Vergleich.",
+            "Weil er so liquide ist, reagiert das Paar schnell auf die globale Risikostimmung: ein klassisches Carry-Trade-Ziel, das sich in ruhigen Märkten stärkt und in Paniken ruckartig einbricht. Die Wechselkosten am Flughafen unterscheiden sich je nach Anbieter und Transaktion. Vergleichen Sie Kurs, Gebühren und den endgültigen Auszahlungsbetrag.",
         ],
         "faq": [
             ("Warum ist USD/MXN so volatil?",
              "Hohe Zinsen in Mexiko locken kurzfristiges Carry-Geld an, das im Stress schnell wieder abzieht; zugleich ist der Peso das Referenzasset für den gesamten Handel und die politischen Nachrichten zwischen den USA und Mexiko. Zusammen macht das ihn liquide, aber sprungfreudig — große Tagesschwankungen sind normal, keine Fehlfunktion."),
-            ("Was ist der günstigste Weg, Dollar nach Mexiko zu senden?",
-             "Spezialisierte Überweisungsdienste schlagen Banken und Bargeldtransfer-Läden auf diesem Korridor regelmäßig. Vergleichen Sie den ankommenden Betrag mit dem Mittelkurs: Bei einer 300-Dollar-Überweisung kann die Differenz zwischen einem fairen Angebot und einer 5-%-Marge einem vollen Tageslohn vor Ort entsprechen."),
+            ('Wie vergleiche ich die Kosten für eine Überweisung von Dollar nach Mexiko?',
+             'Die Kosten hängen von Anbieter, Betrag und Überweisungsart ab. Vergleichen Sie Kurs, Gebühren und Auszahlungsbetrag, bevor Sie wählen.'),
         ],
     },
     # ───────────────────────── USD → PHP ─────────────────────────
     "USD-PHP": {
         "title": "USD in PHP — Wechselkurs, Umrechner & was den Peso bewegt",
-        "description": "US-Dollar in philippinische Pesos umrechnen mit Live-Kursen: der heutige USD/PHP-Wechselkurs, ein kostenloser Rechner, Betragstabellen und was den Peso bewegt.",
+        "description": "US-Dollar in philippinische Pesos umrechnen mit indikativen Kursen: der heutige USD/PHP-Wechselkurs, ein kostenloser Rechner, Betragstabellen und was den Peso bewegt.",
         "h1": "USD in PHP — US-Dollar in philippinische Pesos umrechnen",
         "intro": [
             "Der philippinische Peso stützt sich auf einen der größten Überweisungsströme der Welt: Millionen Filipinos im Ausland schicken Geld nach Hause, und diese Dollarzuflüsse sind eine Säule der Wirtschaft. USD/PHP handelt entsprechend auf der globalen Risikostimmung, den Ölpreisen (die Philippinen sind Nettoimporteur) und der Politik der Bangko Sentral ng Pilipinas.",
-            "Der offizielle Kurs wird mit leichter Hand gesteuert — die Zentralbank erlaubt allmähliche Anpassung und glättet Spitzen. Für OFW-Familien und Reisende sind die Spread-Unterschiede auf diesem Korridor breit, daher ist der Blick auf den Mittelkurs vor dem Senden die einfachste Ersparnis überhaupt.",
+            "Der offizielle Kurs wird mit leichter Hand gesteuert — die Zentralbank erlaubt allmähliche Anpassung und glättet Spitzen. Vergleichen Sie bei einer Überweisung den angebotenen Kurs, alle Gebühren und den tatsächlich ankommenden Betrag; ein Referenzkurs allein zeigt nicht die vollständigen Transaktionskosten.",
         ],
         "faq": [
             ("Wie wirken sich Überweisungen auf den philippinischen Peso aus?",
@@ -185,11 +184,11 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → GBP ────────────────────────
     "EUR-GBP": {
         "title": "EUR in GBP — Wechselkurs, Umrechner & was dieses Paar bewegt",
-        "description": "Euro in britische Pfund umrechnen mit Live-Kursen: der heutige EUR/GBP-Wechselkurs, ein kostenloser Rechner, Betragstabellen und was dieses Paar bewegt.",
+        "description": "Euro in britische Pfund umrechnen mit indikativen Kursen: der heutige EUR/GBP-Wechselkurs, ein kostenloser Rechner, Betragstabellen und was dieses Paar bewegt.",
         "h1": "EUR in GBP — Euro in britische Pfund umrechnen",
         "intro": [
-            "EUR/GBP ist der klassische europäische Kreuzkurs: zwei Volkswirtschaften, die rund die Hälfte ihres Handels miteinander abwickeln, getrennt nur durch eine Währungsgrenze. Da beide entwickelte Niedriginflationswährungen sind, bewegt sich das Paar weit weniger als Dollarkreuze — im Kern ist es eine Wette auf das relative Schicksal von Eurozone und Vereinigtem Königreich.",
-            "Der Zinsabstand zwischen EZB und Bank of England treibt den größten Teil des Trends, während britische politische und fiskalische Nachrichten die Ausschläge liefern. Für Grenzgänger, Rentner und Unternehmen macht die Stabilität des Paares kleine Kursunterschiede noch wichtiger: Eine Marge von 1 % ist ein großer Anteil an der gesamten Jahresbewegung.",
+            "EUR/GBP ist der klassische europäische Kreuzkurs zwischen dem Euroraum und dem Vereinigten Königreich. Die Handelsbeziehungen sind bedeutend, ihr Anteil hängt jedoch vom verwendeten Maßstab ab. Da beide entwickelte Niedriginflationswährungen sind, bewegt sich das Paar weit weniger als Dollarkreuze — im Kern ist es eine Wette auf das relative Schicksal von Eurozone und Vereinigtem Königreich.",
+            'Die Kosten hängen von Anbieter, Betrag und Überweisungsart ab. Vergleichen Sie Kurs, Gebühren und Auszahlungsbetrag, bevor Sie wählen.',
         ],
         "faq": [
             ("Warum ist EUR/GBP ruhiger als EUR/USD?",
@@ -201,11 +200,11 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → CHF ────────────────────────
     "EUR-CHF": {
         "title": "EUR in CHF — Wechselkurs, Umrechner & die Rolle der SNB",
-        "description": "Euro in Schweizer Franken umrechnen mit Live-Kursen: der heutige EUR/CHF-Wechselkurs, ein kostenloser Rechner, Betragstabellen und die Rolle der SNB bei diesem Paar.",
+        "description": "Euro in Schweizer Franken umrechnen mit indikativen Kursen: der heutige EUR/CHF-Wechselkurs, ein kostenloser Rechner, Betragstabellen und die Rolle der SNB bei diesem Paar.",
         "h1": "EUR in CHF — Euro in Schweizer Franken umrechnen",
         "intro": [
             "EUR/CHF ist der Lackmustest für den sicheren Hafen Europa: Sobald der Stress in der Eurozone steigt — die Schuldenkrise 2011, Bankenpaniken, Krieg auf dem Kontinent — fließt Geld über die Schweizer Grenze, und das Paar fällt. Die Schweizerische Nationalbank beobachtet diesen Kurs genauer als jeden anderen und hat wiederholt interveniert, damit der Franken die Schweizer Exporte nicht erstickt.",
-            "Die moderne Geschichte des Paares ist dramatisch: eine Untergrenze bei 1,20 ab 2011, dann das abrupte Aufgeben dieser Grenze im Januar 2015, das einen Flash-Crash von 20–30 % in Minuten produzierte. Seither handelt der Franken als sauberer, wenn mitunter zu starker Zufluchtsort — und die SNB bleibt ein aktiver Teilnehmer an diesem Markt.",
+            'Zur Geschichte des Paares gehören die Untergrenze von 1,20 ab 2011 und das Ende des Regimes im Januar 2015. Änderungen können starke Kursbewegungen auslösen.',
         ],
         "faq": [
             ("Warum interessiert sich die SNB so sehr für EUR/CHF?",
@@ -217,7 +216,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → PLN ────────────────────────
     "EUR-PLN": {
         "title": "EUR in PLN — Wechselkurs, Umrechner & was den Złoty bewegt",
-        "description": "Euro in polnische Złoty umrechnen mit Live-Kursen: der heutige EUR/PLN-Wechselkurs, ein kostenloser Rechner, Betragstabellen und was den Złoty bewegt.",
+        "description": "Euro in polnische Złoty umrechnen mit indikativen Kursen: der heutige EUR/PLN-Wechselkurs, ein kostenloser Rechner, Betragstabellen und was den Złoty bewegt.",
         "h1": "EUR in PLN — Euro in polnische Złoty umrechnen",
         "intro": [
             "Polen ist die sechstgrößte Volkswirtschaft der EU mit einer eigenen Währung, und der Złoty ist die am meisten gehandelte der Nicht-Euro-Währungen der Union. EUR/PLN handelt auf dem Zinsabstand zur Nationalbank Polens, auf EU-Mitteln, die nach Osten fließen, auf deutschen Fabrikaufträgen für die polnische Industrie und auf dem geopolitischen Risiko der Region.",
@@ -233,23 +232,23 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── GBP → JPY ────────────────────────
     "GBP-JPY": {
         "title": "GBP in JPY — Wechselkurs, Umrechner & dieses volatile Paar",
-        "description": "Britische Pfund in japanische Yen umrechnen mit Live-Kursen: der heutige GBP/JPY-Wechselkurs, ein kostenloser Rechner, Betragstabellen und was dieses volatile Paar bewegt.",
+        "description": "Britische Pfund in japanische Yen umrechnen mit indikativen Kursen: der heutige GBP/JPY-Wechselkurs, ein kostenloser Rechner, Betragstabellen und was dieses volatile Paar bewegt.",
         "h1": "GBP in JPY — britische Pfund in japanische Yen umrechnen",
         "intro": [
             "GBP/JPY — alte Trader nannten es „das Biest“ oder „den Drachen“ — ist eines der volatilsten großen Währungspaare. Es stapelt zwei Risikomotoren übereinander: Sterlings Empfindlichkeit für britische Politik- und Fiskalnachrichten und die Rolle des Yen als Finanzierungswährung der Welt, die es bei jeder Kehrtwende der Stimmung heftig ausschlagen lässt.",
-            "Das Paar ist ein Liebling des Carry Trades: nahe null verzinste Yen leihen, um höher verzinsliche Pfund zu kaufen. Das funktioniert, bis eine Krise alle zwingt, gleichzeitig abzuwickeln — deshalb klettert GBP/JPY über Jahre dahin und fällt in Wochen gewaltsam. Positionsgröße und Timing zählen hier mehr als bei fast jedem anderen großen Paar.",
+            "Das Paar wird auch für Carry-Strategien genutzt: Anleger leihen eine Währung mit niedrigerer und investieren in eine mit höherer Verzinsung. Das funktioniert, bis eine Krise alle zwingt, gleichzeitig abzuwickeln — deshalb klettert GBP/JPY über Jahre dahin und fällt in Wochen gewaltsam. Positionsgröße und Timing zählen hier mehr als bei fast jedem anderen großen Paar.",
         ],
         "faq": [
             ("Warum ist GBP/JPY volatiler als USD/JPY?",
-             "Weil es zwei Volatilitäten multipliziert. Sterling legt das britische Politik- und Konjunkturrisiko oben auf die globale Risikostimmung, die ohnehin USD/JPY treibt. Das Paar hat keine gemeinsame Ankerökonomie und handelt daher fast nur auf Zinsabstände und Stimmung — Zutaten für große Bewegungen."),
+             "Das Paar kann volatiler sein, weil britische politische und wirtschaftliche Entwicklungen zur globalen Risikostimmung hinzukommen, die USD/JPY bereits bewegt. Das Paar hat keine gemeinsame Ankerökonomie und handelt daher fast nur auf Zinsabstände und Stimmung — Zutaten für große Bewegungen."),
             ("Was ist der Carry Trade in GBP/JPY?",
-             "Yen zu nahe null japanischen Zinsen leihen und in höher verzinsliche Pfund investieren, um die Differenz einzustreichen. Es rentiert sich, solange die Märkte ruhig sind, und bestraft hart, wenn sie es nicht sind: In Risikophasen springt der Yen, wenn Carry-Positionen abgewickelt werden — oft 10 % und mehr gegenüber dem Pfund in Monaten."),
+             "Bei einer Carry-Strategie wird eine niedriger verzinste Währung geliehen und in eine höher verzinste investiert. Es rentiert sich, solange die Märkte ruhig sind, und bestraft hart, wenn sie es nicht sind: In Risikophasen springt der Yen, wenn Carry-Positionen abgewickelt werden — oft 10 % und mehr gegenüber dem Pfund in Monaten."),
         ],
     },
     # ───────────────────────── AUD → JPY ────────────────────────
     "AUD-JPY": {
         "title": "AUD in JPY — Wechselkurs, Umrechner & Risiko-Barometer",
-        "description": "Australische Dollar in japanische Yen umrechnen mit Live-Kursen: der heutige AUD/JPY-Wechselkurs, ein kostenloser Rechner, Betragstabellen und was dieses Risiko-Barometer bewegt.",
+        "description": "Australische Dollar in japanische Yen umrechnen mit indikativen Kursen: der heutige AUD/JPY-Wechselkurs, ein kostenloser Rechner, Betragstabellen und was dieses Risiko-Barometer bewegt.",
         "h1": "AUD in JPY — australische Dollar in japanische Yen umrechnen",
         "intro": [
             "AUD/JPY ist der reinsten Form nach das Risiko-Barometer im Devisenmarkt. Der australische Dollar steht für globales Wachstum und Rohstoffnachfrage — vor allem chinesische Industrieanfrage —, während der Yen für Sicherheit steht. Läuft die Weltwirtschaft, klettert das Paar; bei Panik fällt es schneller als fast jeder andere große Kreuzkurs.",

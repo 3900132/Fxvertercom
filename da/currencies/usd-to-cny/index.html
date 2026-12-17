@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>USD til CNY — valutakurs, omregner &amp; den styrede kurs | Fxverter</title>
-<meta name="description" content="Omregn amerikanske dollar til kinesiske yuan med live-kurser: dagens USD/CNY-valutakurs, en gratis omregner, beløbstabeller og sådan fungerer den styrede kurs.">
+<meta name="description" content="Omregn amerikanske dollar til kinesiske yuan med vejledende kurser: dagens USD/CNY-valutakurs, en gratis omregner, beløbstabeller og sådan fungerer den styrede kurs.">
 <link rel="canonical" href="https://fxverter.com/da/currencies/usd-to-cny/">
 <link rel="alternate" hreflang="en" href="https://fxverter.com/currencies/usd-to-cny/">
 <link rel="alternate" hreflang="zh" href="https://fxverter.com/zh/currencies/usd-to-cny/">
@@ -44,7 +44,7 @@
 <meta property="og:site_name" content="Fxverter">
 <meta property="og:url" content="https://fxverter.com/da/currencies/usd-to-cny/">
 <meta property="og:title" content="USD til CNY — valutakurs, omregner &amp; den styrede kurs">
-<meta property="og:description" content="Omregn amerikanske dollar til kinesiske yuan med live-kurser: dagens USD/CNY-valutakurs, en gratis omregner, beløbstabeller og sådan fungerer den styrede kurs.">
+<meta property="og:description" content="Omregn amerikanske dollar til kinesiske yuan med vejledende kurser: dagens USD/CNY-valutakurs, en gratis omregner, beløbstabeller og sådan fungerer den styrede kurs.">
 <meta property="og:image" content="https://fxverter.com/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
@@ -54,18 +54,17 @@
   "@id": "https://fxverter.com/da/currencies/usd-to-cny/#page",
   "url": "https://fxverter.com/da/currencies/usd-to-cny/",
   "name": "USD til CNY — valutakurs, omregner &amp; den styrede kurs",
-  "description": "Omregn amerikanske dollar til kinesiske yuan med live-kurser: dagens USD/CNY-valutakurs, en gratis omregner, beløbstabeller og sådan fungerer den styrede kurs.",
+  "description": "Omregn amerikanske dollar til kinesiske yuan med vejledende kurser: dagens USD/CNY-valutakurs, en gratis omregner, beløbstabeller og sådan fungerer den styrede kurs.",
   "inLanguage": "da",
-  "dateModified": "2026-11-01",
   "isPartOf": {"@type": "WebSite", "name": "Fxverter", "url": "https://fxverter.com/"},
   "about": [
-    {"@type": "Thing", "name": "US Dollar"},
-    {"@type": "Thing", "name": "Chinese Yuan"}
+    {"@type": "Thing", "name": "amerikansk dollar"},
+    {"@type": "Thing", "name": "kinesisk yuan"}
   ]
 }
 </script>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Er den kinesiske yuan frit konvertibel?", "acceptedAnswer": {"@type": "Answer", "text": "Ikke fuldt ud. Handelstilknyttet omregning er ukompliceret, men investeringsstrømme over grænsen følger kvoter og godkendelser. Derfor noterer den offshore-registrerede variant (CNH) sig lidt anderledes end den indenlandske CNY – afstanden viser, hvor dyrt det er at flytte penge over grænsen."}}, {"@type": "Question", "name": "Hvorfor bevæger USD/CNY sig så lidt sammenlignet med andre par?", "acceptedAnswer": {"@type": "Answer", "text": "Fordi centralbanken styrer den. Den daglige referencekurs og handelsbåndet holder kursen stabil mod dollaren, i tråd med Kinas præference for forudsigelighed i handelen. Styret betyder ikke frossen: over måneder og år følger kursen stadig fundamentet."}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Er den kinesiske yuan frit konvertibel?", "acceptedAnswer": {"@type": "Answer", "text": "Ikke fuldt ud. Handelstilknyttet omregning er ukompliceret, men investeringsstrømme over grænsen er underlagt kapitalregler og godkendelser. Derfor noterer den offshore-registrerede variant (CNH) sig lidt anderledes end den indenlandske CNY – afstanden viser, hvor dyrt det er at flytte penge over grænsen."}}, {"@type": "Question", "name": "Hvorfor bevæger USD/CNY sig så lidt sammenlignet med andre par?", "acceptedAnswer": {"@type": "Answer", "text": "Fordi centralbanken styrer den. Den daglige referencekurs og handelsbåndet holder kursen stabil mod dollaren, i tråd med Kinas præference for forudsigelighed i handelen. Styret betyder ikke frossen: over måneder og år følger kursen stadig fundamentet."}}]}
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "← Fxverter — Valutaomregner", "item": "https://fxverter.com/da/"}, {"@type": "ListItem", "position": 2, "name": "Alle valutaer", "item": "https://fxverter.com/da/currencies/"}, {"@type": "ListItem", "position": 3, "name": "USD to CNY"}]}
@@ -391,29 +390,29 @@ if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
     <div class="cur-flag" aria-hidden="true">🇺🇸🇨🇳</div>
     <div>
       <h1>USD til CNY — omregn amerikanske dollar til kinesiske yuan</h1>
-      <div class="sub" data-pf="USD" data-pt="CNY">US Dollar (USD) → Chinese Yuan (CNY)</div>
+      <div class="sub" data-pf="USD" data-pt="CNY">amerikansk dollar (USD) → kinesisk yuan (CNY)</div>
     </div>
   </div>
-  <h2>Live-omregner</h2>
+  <h2>Omregner med referencekurs</h2>
   <div class="ratebox">
     <input type="text" inputmode="decimal" id="amt" placeholder="Beløb i USD" oninput="pairCalc(this.value)">
     <div class="out" id="out"></div>
     <div class="status" id="st">Henter valutakurser…</div>
   </div>
-  <h2>Aktuel valutakurs</h2>
-  <p class="updstamp" style="margin:-0.5rem 0 1.2rem">1 USD = 6.6529 CNY · Referencekurs pr. 2026-11-01. Live-omregneren ovenfor henter altid den nyeste kurs – tabellerne nedenfor er et øjebliksbillede fra oprettelsestidspunktet til orientering.</p>
+  <h2>Referencevalutakurs</h2>
+  <p class="updstamp" style="margin:-0.5rem 0 1.2rem">1 USD = 6.7051 CNY · Referencekurs pr. 2026-12-17. Omregneren henter en kurs fra en tilgængelig dataleverandør; tabellerne nedenfor er et øjebliksbillede fra byggetidspunktet til orientering. · <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" rel="noopener">ECB</a> · <a href="https://frankfurter.dev/" rel="noopener">Frankfurter</a></p>
   <h2>Almindelige beløb: USD til CNY</h2>
-<table aria-label="USD to CNY"><thead><tr><th>USD</th><th class="r">CNY</th></tr></thead><tbody><tr><td>1.00 USD</td><td class="r">6.65 CNY</td></tr><tr><td>5.00 USD</td><td class="r">33.26 CNY</td></tr><tr><td>10.00 USD</td><td class="r">66.53 CNY</td></tr><tr><td>25.00 USD</td><td class="r">166.32 CNY</td></tr><tr><td>50.00 USD</td><td class="r">332.64 CNY</td></tr><tr><td>100.00 USD</td><td class="r">665.29 CNY</td></tr><tr><td>500.00 USD</td><td class="r">3,326 CNY</td></tr><tr><td>1,000 USD</td><td class="r">6,653 CNY</td></tr><tr><td>5,000 USD</td><td class="r">33,264 CNY</td></tr></tbody></table>
+<table aria-label="USD to CNY"><thead><tr><th>USD</th><th class="r">CNY</th></tr></thead><tbody><tr><td>1.00 USD</td><td class="r">6.71 CNY</td></tr><tr><td>5.00 USD</td><td class="r">33.53 CNY</td></tr><tr><td>10.00 USD</td><td class="r">67.05 CNY</td></tr><tr><td>25.00 USD</td><td class="r">167.63 CNY</td></tr><tr><td>50.00 USD</td><td class="r">335.25 CNY</td></tr><tr><td>100.00 USD</td><td class="r">670.51 CNY</td></tr><tr><td>500.00 USD</td><td class="r">3,353 CNY</td></tr><tr><td>1,000 USD</td><td class="r">6,705 CNY</td></tr><tr><td>5,000 USD</td><td class="r">33,526 CNY</td></tr></tbody></table>
 <h2>Almindelige beløb: CNY til USD</h2>
-<table aria-label="CNY to USD"><thead><tr><th>CNY</th><th class="r">USD</th></tr></thead><tbody><tr><td>1.00 CNY</td><td class="r">0.1503 USD</td></tr><tr><td>5.00 CNY</td><td class="r">0.7516 USD</td></tr><tr><td>10.00 CNY</td><td class="r">1.50 USD</td></tr><tr><td>25.00 CNY</td><td class="r">3.76 USD</td></tr><tr><td>50.00 CNY</td><td class="r">7.52 USD</td></tr><tr><td>100.00 CNY</td><td class="r">15.03 USD</td></tr><tr><td>500.00 CNY</td><td class="r">75.16 USD</td></tr><tr><td>1,000 CNY</td><td class="r">150.31 USD</td></tr><tr><td>5,000 CNY</td><td class="r">751.55 USD</td></tr></tbody></table>
-  <h2>Om valutakursen fra US Dollar til Chinese Yuan</h2>
+<table aria-label="CNY to USD"><thead><tr><th>CNY</th><th class="r">USD</th></tr></thead><tbody><tr><td>1.00 CNY</td><td class="r">0.1491 USD</td></tr><tr><td>5.00 CNY</td><td class="r">0.7457 USD</td></tr><tr><td>10.00 CNY</td><td class="r">1.49 USD</td></tr><tr><td>25.00 CNY</td><td class="r">3.73 USD</td></tr><tr><td>50.00 CNY</td><td class="r">7.46 USD</td></tr><tr><td>100.00 CNY</td><td class="r">14.91 USD</td></tr><tr><td>500.00 CNY</td><td class="r">74.57 USD</td></tr><tr><td>1,000 CNY</td><td class="r">149.14 USD</td></tr><tr><td>5,000 CNY</td><td class="r">745.70 USD</td></tr></tbody></table>
+  <h2>Om valutakursen fra amerikansk dollar til kinesisk yuan</h2>
   <section class="cur-article" style="border-top:none;padding-top:0;margin-top:0.4rem">
   <p>Kursen mellem dollar og yuan er det største valutapar, en centralbank styrer. Hver morgen fastsætter Kinas Folkebank en officiel referencekurs, og den indenlandske kurs (CNY) må kun bevæge sig inden for et bånd omkring den – derfor bevæger USD/CNY sig fra dag til dag langt mindre, end dets økonomiske vægt kunne tyde på.</p>
 <p>Kinas handelsoverskud, kapitalkontrollerne og politiske mål former alle kursen. Ved omregninger gælder: den indenlandske CNY og den offshore-handlede CNH kan afvige let, og privat valutaomregning i Kina følger kapitalreglerne. Sammenlign altid tilbud med referencekursen nedenfor.</p>
   </section>
   <section class="cur-article">
   <h2>Ofte stillede spørgsmål</h2>
-  <details><summary>Er den kinesiske yuan frit konvertibel?</summary><p>Ikke fuldt ud. Handelstilknyttet omregning er ukompliceret, men investeringsstrømme over grænsen følger kvoter og godkendelser. Derfor noterer den offshore-registrerede variant (CNH) sig lidt anderledes end den indenlandske CNY – afstanden viser, hvor dyrt det er at flytte penge over grænsen.</p></details>
+  <details><summary>Er den kinesiske yuan frit konvertibel?</summary><p>Ikke fuldt ud. Handelstilknyttet omregning er ukompliceret, men investeringsstrømme over grænsen er underlagt kapitalregler og godkendelser. Derfor noterer den offshore-registrerede variant (CNH) sig lidt anderledes end den indenlandske CNY – afstanden viser, hvor dyrt det er at flytte penge over grænsen.</p></details>
   <details><summary>Hvorfor bevæger USD/CNY sig så lidt sammenlignet med andre par?</summary><p>Fordi centralbanken styrer den. Den daglige referencekurs og handelsbåndet holder kursen stabil mod dollaren, i tråd med Kinas præference for forudsigelighed i handelen. Styret betyder ikke frossen: over måneder og år følger kursen stadig fundamentet.</p></details>
   </section>
   <h2>Valutasider</h2>
@@ -425,17 +424,6 @@ if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
 <p class="disc">Kurser er vejledende, opdateres dagligt — bekræft med din bank. © 2026 Fxverter · Valutaomregner · <a href="https://fxverter.com/da/">Fxverter</a></p>
 <script>
 const PF = "USD", PT = "CNY";
-// localize the currency names in the subtitle via the browser's CLDR data —
-// the static English markup stays for crawlers (same policy as currency pages)
-try {
-  var sub = document.querySelector('.sub[data-pf]');
-  if (sub && window.Intl && Intl.DisplayNames) {
-    var DN = new Intl.DisplayNames([document.documentElement.lang || 'en'], {type: 'currency', fallback: 'code'});
-    var qf = sub.getAttribute('data-pf'), qt = sub.getAttribute('data-pt');
-    var fn = DN.of(qf), tn = DN.of(qt);
-    sub.textContent = (fn || qf) + ' (' + qf + ') \u2192 ' + (tn || qt) + ' (' + qt + ')';
-  }
-} catch (e) {}
 const NF = new Intl.NumberFormat(document.documentElement.lang || 'en', {maximumFractionDigits: 4});
 let RATE = null;
 function fmt(v){ try { return NF.format(v); } catch(e){ return String(v); } }
@@ -445,32 +433,38 @@ function pairCalc(v){
   if (!isFinite(a) || !RATE) { out.textContent = ''; return; }
   out.textContent = fmt(a) + ' ' + PF + ' = ' + fmt(a * RATE) + ' ' + PT;
 }
+function pairRateLoaded(v, provider, date){
+  RATE = v;
+  const st = document.getElementById('st');
+  st.textContent = "Referencerekser indl\u00e6st" + ' · ' + provider + (date ? ' · ' + date : '');
+  const inp = document.getElementById('amt');
+  if (inp && inp.value) pairCalc(inp.value);
+}
 async function pairRate(){
   const st = document.getElementById('st');
   try {
     const r = await fetch('https://api.frankfurter.dev/v1/latest?from=' + PF + '&to=' + PT);
     const j = await r.json();
-    if (j && j.rates && j.rates[PT]) { RATE = j.rates[PT]; st.textContent = "Referencerekser indl\u00e6st"; return; }
+    if (j && j.rates && j.rates[PT]) { pairRateLoaded(j.rates[PT], 'Frankfurter', j.date || ''); return; }
     throw 0;
   } catch(e) {
     try {
       const r2 = await fetch('https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/' + PF.toLowerCase() + '.min.json');
       const j2 = await r2.json();
       const v2 = j2 && j2[PF.toLowerCase()] && j2[PF.toLowerCase()][PT.toLowerCase()];
-      if (v2) { RATE = v2; st.textContent = "Referencerekser indl\u00e6st"; return; }
+      if (v2) { pairRateLoaded(v2, 'Currency API', j2.date || ''); return; }
       throw 0;
     } catch(e2) {
       try {
         const r3 = await fetch('https://api.exchangerate-api.com/v4/latest/' + PF);
         const j3 = await r3.json();
         const v3 = j3 && j3.rates && j3.rates[PT];
-        if (v3) { RATE = v3; st.textContent = "Referencerekser indl\u00e6st"; return; }
+        const date3 = j3 && j3.time_last_updated ? new Date(j3.time_last_updated * 1000).toISOString().slice(0, 10) : '';
+        if (v3) { pairRateLoaded(v3, 'ExchangeRate-API', date3); return; }
         throw 0;
       } catch(e3) { st.textContent = "Kurser midlertidigt utilg\u00e6ngelige."; }
     }
   }
-  const inp = document.getElementById('amt');
-  if (inp && inp.value) pairCalc(inp.value);
 }
 pairRate();
 </script>

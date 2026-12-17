@@ -8,28 +8,27 @@ cả hai vào PAIR_UI / PAIR_CONTENT.
 """
 
 PAIR_UI_L10N = {
-    "pairConvert": "Bộ quy đổi trực tuyến",
-    "pairRateHead": "Tỷ giá hiện tại",
-    "pairAsOf": "Tỷ giá tham chiếu tại thời điểm {d}. Bộ quy đổi trực tuyến phía trên luôn lấy tỷ giá mới nhất — các bảng phía dưới là ảnh chụp tại thời điểm dựng trang, chỉ để định hướng.",
+    "pairConvert": 'Bộ quy đổi theo tỷ giá tham chiếu',
+    "pairRateHead": 'Tỷ giá hối đoái tham chiếu',
+    "pairAsOf": 'Tỷ giá tham chiếu tại thời điểm {d}. Bộ quy đổi lấy tỷ giá từ một nhà cung cấp dữ liệu khả dụng; các bảng dưới đây là ảnh chụp lúc dựng trang, chỉ để tham khảo.',
     "pairAmounts": "Các mức tiền thông dụng: {f} sang {t}",
     "pairReverse": "Các mức tiền thông dụng: {t} sang {f}",
     "pairMore": "Thêm các phép quy đổi {f}",
     "pairMorePairs": "Thêm các cặp tiền tệ",
     "pairIntroHead": "Về tỷ giá {f}/{t}",
     "pairCurLinks": "Trang tiền tệ",
-    "pairMetaTmpl": ("Quy đổi {f} sang {t} với tỷ giá trực tuyến: tỷ giá {f}/{t} hôm nay, máy quy đổi miễn phí, "
-                     "bảng các mức tiền thông dụng và điều gì tác động đến cặp tiền tệ này."),
+    "pairMetaTmpl": ('Quy đổi {f} sang {t} bằng tỷ giá tham chiếu được công bố: tỷ giá tham chiếu {f}/{t}, máy quy đổi miễn phí, bảng số tiền phổ biến và các yếu tố ảnh hưởng đến cặp tiền.'),
 }
 
 PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → EUR ─────────────────────────
     "USD-EUR": {
         "title": "USD sang EUR — tỷ giá hôm nay, máy quy đổi miễn phí và bảng số tiền",
-        "description": "Quy đổi đô la Mỹ sang euro với tỷ giá trực tuyến: tỷ giá USD/EUR hôm nay, máy quy đổi miễn phí, bảng mức tiền thông dụng và điều gì tác động đến cặp tiền này.",
+        "description": "Quy đổi đô la Mỹ sang euro với tỷ giá tham khảo: tỷ giá USD/EUR hôm nay, máy quy đổi miễn phí, bảng mức tiền thông dụng và điều gì tác động đến cặp tiền này.",
         "h1": "USD sang EUR — quy đổi đô la Mỹ sang euro",
         "intro": [
             "USD/EUR là cặp tiền tệ được giao dịch nhiều nhất thế giới — khoảng một phần tư tổng doanh số ngoại hối — vì thế nó có spread hẹp nhất và thị trường sâu nhất trong mọi phép quy đổi. Tỷ giá đơn giản là giá của một đô la Mỹ tính bằng euro, được thiết lập liên tục bởi thương mại toàn cầu, dòng đầu tư và khoảng cách lãi suất giữa Fed với Ngân hàng Trung ương châu Âu.",
-            "Với những phép quy đổi thường ngày, câu hỏi thực dụng là bạn đang trả bao nhiêu phần bù so với tỷ giá giữa thị trường hiển thị ở đây. Ngân hàng thường cộng thêm 1–4 phần trăm; dịch vụ thẻ và chuyển tiền thì chênh nhau rất xa. Kiểm tra tỷ giá trực tuyến trước khi mua hay chuyển tiền cho biết ngay một báo giá có công bằng hay không.",
+            "Với những phép quy đổi thường ngày, hãy so sánh tỷ giá áp dụng, các khoản phí và số tiền người nhận thực tế nhận được với tỷ giá tham chiếu ở đây. Chi phí khác nhau tùy nhà cung cấp và giao dịch, nên hãy xem toàn bộ điều kiện trước khi chọn.",
         ],
         "faq": [
             ("Tỷ giá USD sang EUR được xác định như thế nào?",
@@ -41,7 +40,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → GBP ─────────────────────────
     "USD-GBP": {
         "title": "USD sang GBP — tỷ giá hôm nay, máy quy đổi miễn phí và điều gì tác động đến bảng Anh",
-        "description": "Quy đổi đô la Mỹ sang bảng Anh với tỷ giá trực tuyến: tỷ giá USD/GBP hôm nay, máy quy đổi miễn phí, bảng mức tiền thông dụng và điều gì làm bảng Anh nhúc nhích.",
+        "description": "Quy đổi đô la Mỹ sang bảng Anh với tỷ giá tham khảo: tỷ giá USD/GBP hôm nay, máy quy đổi miễn phí, bảng mức tiền thông dụng và điều gì làm bảng Anh nhúc nhích.",
         "h1": "USD sang GBP — quy đổi đô la Mỹ sang bảng Anh",
         "intro": [
             "Tỷ giá đô la–bảng Anh, biệt danh “cable” theo tên cáp điện tín xuyên Đại Tây Dương lần đầu truyền nó trong thập niên 1860, là một trong những tỷ giá được báo giá liên tục lâu đời nhất thế giới. Ngày nay nó phản ánh khoảng cách lãi suất giữa Fed với Ngân hàng Anh, lạm phát Anh Quốc và sức khỏe thương mại cùng tài chính công của Anh.",
@@ -56,8 +55,8 @@ PAIR_CONTENT_L10N = {
     },
     # ───────────────────────── USD → JPY ─────────────────────────
     "USD-JPY": {
-        "title": "USD sang JPY — tỷ giá trực tuyến, máy quy đổi miễn phí và bảng mức tiền thông dụng",
-        "description": "Quy đổi đô la Mỹ sang yên Nhật với tỷ giá trực tuyến: tỷ giá USD/JPY hôm nay, máy quy đổi miễn phí, bảng mức tiền thông dụng và điều gì làm yên chuyển động.",
+        "title": "USD sang JPY — tỷ giá tham khảo, máy quy đổi miễn phí và bảng mức tiền thông dụng",
+        "description": "Quy đổi đô la Mỹ sang yên Nhật với tỷ giá tham khảo: tỷ giá USD/JPY hôm nay, máy quy đổi miễn phí, bảng mức tiền thông dụng và điều gì làm yên chuyển động.",
         "h1": "USD sang JPY — quy đổi đô la Mỹ sang yên Nhật",
         "intro": [
             "USD/JPY là cặp tiền tệ được giao dịch nhiều thứ hai thế giới và chiếc khí áp kế kinh điển cho khoảng cách lãi suất giữa Hoa Kỳ và Nhật Bản. Vì lãi suất Nhật nằm gần bằng không suốt nhiều thập kỷ, yên trở thành đồng tiền huy động vốn được ưa chuộng nhất thế giới — nó yếu đi khi thị trường tự tin và bật mạnh khi khủng hoảng xả những vị thế đó.",
@@ -73,7 +72,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → CNY ─────────────────────────
     "USD-CNY": {
         "title": "USD sang CNY — tỷ giá hôm nay, máy quy đổi miễn phí và cách mức giá được quản lý",
-        "description": "Quy đổi đô la Mỹ sang nhân dân tệ với tỷ giá trực tuyến: tỷ giá USD/CNY hôm nay, máy quy đổi miễn phí, bảng mức tiền thông dụng và cách mức giá được quản lý.",
+        "description": "Quy đổi đô la Mỹ sang nhân dân tệ với tỷ giá tham khảo: tỷ giá USD/CNY hôm nay, máy quy đổi miễn phí, bảng mức tiền thông dụng và cách mức giá được quản lý.",
         "h1": "USD sang CNY — quy đổi đô la Mỹ sang nhân dân tệ",
         "intro": [
             "Tỷ giá đô la–nhân dân tệ là cặp tiền tệ lớn nhất do một ngân hàng trung ương quản lý. Mỗi sáng, Ngân hàng Nhân dân Trung Quốc ấn định một tỷ giá trung tâm hằng ngày, và tỷ giá trong nước (CNY) chỉ được di chuyển trong một biên độ quanh nó — lý do USD/CNY nhúc nhích ít hơn hẳn so với tầm vóc kinh tế của nó.",
@@ -89,7 +88,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → INR ─────────────────────────
     "USD-INR": {
         "title": "USD sang INR — tỷ giá hôm nay, máy quy đổi miễn phí và bí quyết gửi tiền về Ấn Độ",
-        "description": "Quy đổi đô la Mỹ sang rupee Ấn Độ với tỷ giá trực tuyến: tỷ giá USD/INR hôm nay, máy quy đổi miễn phí, bảng mức tiền thông dụng và điều gì tác động đến rupee.",
+        "description": "Quy đổi đô la Mỹ sang rupee Ấn Độ với tỷ giá tham khảo: tỷ giá USD/INR hôm nay, máy quy đổi miễn phí, bảng mức tiền thông dụng và điều gì tác động đến rupee.",
         "h1": "USD sang INR — quy đổi đô la Mỹ sang rupee Ấn Độ",
         "intro": [
             "USD/INR là một trong những hành lang kiều hối quan trọng nhất thế giới — Ấn Độ nhận kiều hối nhiều hơn bất kỳ quốc gia nào — và là một cặp thị trường mới nổi được giao dịch dày đặc. Ngân hàng Dự trữ Ấn Độ quản lý biến động chứ không quản lý mức: ngân hàng làm dịu các cú chuyển động mạnh bằng dự trữ nhưng để rupee tự tìm xu hướng dài hạn.",
@@ -105,7 +104,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → CAD ─────────────────────────
     "USD-CAD": {
         "title": "USD sang CAD — tỷ giá hôm nay, máy quy đổi miễn phí và điều gì tác động đến loonie",
-        "description": "Quy đổi đô la Mỹ sang đô la Canada với tỷ giá trực tuyến: tỷ giá USD/CAD hôm nay, máy quy đổi miễn phí, bảng mức tiền thông dụng và điều gì làm loonie vận động.",
+        "description": "Quy đổi đô la Mỹ sang đô la Canada với tỷ giá tham khảo: tỷ giá USD/CAD hôm nay, máy quy đổi miễn phí, bảng mức tiền thông dụng và điều gì làm loonie vận động.",
         "h1": "USD sang CAD — quy đổi đô la Mỹ sang đô la Canada",
         "intro": [
             "USD/CAD — biệt danh “loonie” — nằm trong nhóm năm cặp được giao dịch nhiều nhất thế giới, xây trên một trong những quan hệ thương mại lớn nhất hành tinh. Canada gửi khoảng ba phần tư xuất khẩu sang Hoa Kỳ, nên cặp tiền giao dịch mạnh theo tăng trưởng Mỹ, giá năng lượng (Canada là nước xuất khẩu dầu lớn) và khoảng cách lãi suất giữa Fed với Ngân hàng Canada.",
@@ -120,8 +119,8 @@ PAIR_CONTENT_L10N = {
     },
     # ───────────────────────── USD → AUD ─────────────────────────
     "USD-AUD": {
-        "title": "USD sang AUD — tỷ giá trực tuyến, máy quy đổi miễn phí và bảng số tiền thông dụng",
-        "description": "Quy đổi đô la Mỹ sang đô la Úc với tỷ giá trực tuyến: tỷ giá USD/AUD hôm nay, máy quy đổi miễn phí, bảng mức tiền thông dụng và điều gì tác động đến Aussie.",
+        "title": "USD sang AUD — tỷ giá tham khảo, máy quy đổi miễn phí và bảng số tiền thông dụng",
+        "description": "Quy đổi đô la Mỹ sang đô la Úc với tỷ giá tham khảo: tỷ giá USD/AUD hôm nay, máy quy đổi miễn phí, bảng mức tiền thông dụng và điều gì tác động đến Aussie.",
         "h1": "USD sang AUD — quy đổi đô la Mỹ sang đô la Úc",
         "intro": [
             "Đô la Úc là đồng tiền hàng hóa kinh điển: số phận của nó bám theo quặng sắt, than đá và khí đốt xuất khẩu, trên hết là cầu của Trung Quốc với những mặt hàng đó. Vì thế USD/AUD là một trong những chỉ báo thời gian thực sạch nhất về khẩu vị rủi ro toàn cầu — đồng Aussie mạnh lên khi thương mại thế giới bùng nổ và yếu đi trong các đợt thoái vốn.",
@@ -137,7 +136,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → CHF ─────────────────────────
     "USD-CHF": {
         "title": "USD sang CHF — tỷ giá hôm nay, máy quy đổi miễn phí và sức nặng của franc Thụy Sĩ",
-        "description": "Quy đổi đô la Mỹ sang franc Thụy Sĩ với tỷ giá trực tuyến: tỷ giá USD/CHF, máy quy đổi miễn phí, bảng mức tiền thông dụng và điều gì làm franc chuyển động.",
+        "description": "Quy đổi đô la Mỹ sang franc Thụy Sĩ với tỷ giá tham khảo: tỷ giá USD/CHF, máy quy đổi miễn phí, bảng mức tiền thông dụng và điều gì làm franc chuyển động.",
         "h1": "USD sang CHF — quy đổi đô la Mỹ sang franc Thụy Sĩ",
         "intro": [
             "Franc Thụy Sĩ là nơi trú ẩn an toàn số một thế giới: khi chiến tranh, căng thẳng ngân hàng hay hoảng loạn thị trường ập đến, tiền chảy vào Thụy Sĩ và CHF mạnh lên. Vì thế USD/CHF có xu hướng giảm trong các cuộc khủng hoảng toàn cầu ngay cả khi chính đô la cũng là nơi nương náu — franc đơn giản là chỗ trú mạnh hơn.",
@@ -153,23 +152,23 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → MXN ─────────────────────────
     "USD-MXN": {
         "title": "USD sang MXN — tỷ giá hôm nay, máy quy đổi miễn phí và điều gì tác động đến peso Mexico",
-        "description": "Quy đổi đô la Mỹ sang peso Mexico với tỷ giá trực tuyến: tỷ giá USD/MXN hôm nay, máy quy đổi miễn phí, bảng mức tiền thông dụng và điều gì làm peso vận động.",
+        "description": "Quy đổi đô la Mỹ sang peso Mexico với tỷ giá tham khảo: tỷ giá USD/MXN hôm nay, máy quy đổi miễn phí, bảng mức tiền thông dụng và điều gì làm peso vận động.",
         "h1": "USD sang MXN — quy đổi đô la Mỹ sang peso Mexico",
         "intro": [
             "USD/MXN là cặp thị trường mới nổi được giao dịch nhiều nhất châu Mỹ và một trong những cặp thanh khoản nhất thế giới. Peso giao dịch theo mọi thứ tác động đến nền kinh tế Mỹ — chính sách thương mại, tăng trưởng, khoảng cách lãi suất giữa Fed với Banxico — cộng thêm giá dầu và hành lang kiều hối khổng lồ từ Hoa Kỳ.",
-            "Vì thanh khoản cao, cặp tiền phản ứng nhanh với tâm lý rủi ro toàn cầu: đây là mục tiêu carry trade kinh điển, mạnh lên ở thị trường êm ả và bật ngược dữ dội trong hoảng loạn. Với du khách và người gửi kiều hối, phần bù 3–6 phần trăm là chuyện thường thấy ở sân bay — tỷ giá giữa thị trường bên dưới là chuẩn để đối chiếu.",
+            "Vì thanh khoản cao, cặp tiền phản ứng nhanh với tâm lý rủi ro toàn cầu và có thể biến động mạnh khi thị trường căng thẳng. Chi phí đổi tiền tại sân bay và khi gửi kiều hối khác nhau tùy nhà cung cấp và giao dịch; hãy so sánh tổng chi phí và số tiền nhận được.",
         ],
         "faq": [
             ("Vì sao USD/MXN biến động mạnh đến vậy?",
              "Lãi suất cao ở Mexico hút dòng tiền carry ngắn hạn rút chạy rất nhanh khi căng thẳng; peso đồng thời là tài sản tham chiếu cho mọi tin thương mại và chính trị giữa Mỹ với Mexico. Sự kết hợp khiến nó thanh khoản nhưng dễ giật — những cú nhảy lớn trong ngày là chuyện bình thường, không phải trục trặc."),
             ("Cách rẻ nhất gửi đô la sang Mexico là gì?",
-             "Các dịch vụ kiều hối chuyên nghiệp gần như luôn thắng ngân hàng và các điểm chuyển tiền mặt trên tuyến này. Hãy so sánh số tiền người nhận thực nhận với tỷ giá giữa thị trường: với một khoản chuyển 300 đô la, khoảng cách giữa một báo giá công bằng và phần bù 5 phần trăm có thể bằng trọn một ngày công tại địa phương."),
+             "Chi phí tùy thuộc vào nhà cung cấp và điều kiện chuyển tiền. Hãy so sánh số tiền người nhận thực nhận sau khi tính cả tỷ giá áp dụng và mọi khoản phí, đồng thời kiểm tra điều kiện trước khi chọn."),
         ],
     },
     # ───────────────────────── USD → PHP ─────────────────────────
     "USD-PHP": {
         "title": "USD sang PHP — tỷ giá hôm nay, máy quy đổi miễn phí và hướng dẫn kiều hối về Philippines",
-        "description": "Quy đổi đô la Mỹ sang peso Philippines với tỷ giá trực tuyến: tỷ giá USD/PHP, máy quy đổi miễn phí, bảng mức tiền thông dụng và điều gì tác động đến peso.",
+        "description": "Quy đổi đô la Mỹ sang peso Philippines với tỷ giá tham khảo: tỷ giá USD/PHP, máy quy đổi miễn phí, bảng mức tiền thông dụng và điều gì tác động đến peso.",
         "h1": "USD sang PHP — quy đổi đô la Mỹ sang peso Philippines",
         "intro": [
             "Peso Philippines được nâng đỡ bởi một trong những dòng kiều hối lớn nhất thế giới: hàng triệu lao động Philippines ở nước ngoài gửi tiền về quê, và những dòng đô la đó là trụ cột của nền kinh tế. USD/PHP vì thế giao dịch theo khẩu vị rủi ro toàn cầu, giá dầu (Philippines là nước nhập khẩu ròng) và chính sách của Bangko Sentral ng Pilipinas.",
@@ -185,10 +184,10 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → GBP ────────────────────────
     "EUR-GBP": {
         "title": "EUR sang GBP — tỷ giá hôm nay, máy quy đổi miễn phí và bảng mức tiền thông dụng",
-        "description": "Quy đổi euro sang bảng Anh với tỷ giá trực tuyến: tỷ giá EUR/GBP hôm nay, máy quy đổi miễn phí, bảng mức tiền thông dụng và điều gì tác động đến cặp tiền này.",
+        "description": "Quy đổi euro sang bảng Anh với tỷ giá tham khảo: tỷ giá EUR/GBP hôm nay, máy quy đổi miễn phí, bảng mức tiền thông dụng và điều gì tác động đến cặp tiền này.",
         "h1": "EUR sang GBP — quy đổi euro sang bảng Anh",
         "intro": [
-            "EUR/GBP là cặp chéo châu Âu kinh điển: hai nền kinh tế trao nhau khoảng một nửa thương mại, ngăn cách chỉ bằng một biên giới tiền tệ. Vì cả hai đều là đồng tiền phát triển, lạm phát thấp, cặp tiền nhúc nhích ít hơn hẳn các cặp chéo đô la — về bản chất là một canh bạc vào vận may tương đối của khu vực đồng euro so với Vương quốc Anh.",
+            "EUR/GBP là cặp chéo châu Âu kinh điển: liên kết thương mại giữa khu vực đồng euro và Vương quốc Anh rất đáng kể, nhưng tỷ trọng thay đổi tùy cách đo. Vì cả hai đều là đồng tiền phát triển, lạm phát thấp, cặp tiền nhúc nhích ít hơn hẳn các cặp chéo đô la — về bản chất là một canh bạc vào vận may tương đối của khu vực đồng euro so với Vương quốc Anh.",
             "Khoảng cách lãi suất giữa ECB với Ngân hàng Anh dẫn dắt phần lớn xu hướng, còn tin chính trị và tài khóa Anh tạo ra các cú bật. Với người lao động xuyên eo biển, người hưu trí và doanh nghiệp, sự ổn định của cặp tiền khiến từng khác biệt nhỏ về tỷ giá càng quan trọng hơn: 1 phần trăm phần bù là một phần lớn của tổng biên độ cả năm.",
         ],
         "faq": [
@@ -201,7 +200,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → CHF ────────────────────────
     "EUR-CHF": {
         "title": "EUR sang CHF — tỷ giá hôm nay, máy quy đổi miễn phí và vai trò của SNB",
-        "description": "Quy đổi euro sang franc Thụy Sĩ với tỷ giá trực tuyến: tỷ giá EUR/CHF hôm nay, máy quy đổi miễn phí, bảng mức tiền thông dụng và vai trò của SNB.",
+        "description": "Quy đổi euro sang franc Thụy Sĩ với tỷ giá tham khảo: tỷ giá EUR/CHF hôm nay, máy quy đổi miễn phí, bảng mức tiền thông dụng và vai trò của SNB.",
         "h1": "EUR sang CHF — quy đổi euro sang franc Thụy Sĩ",
         "intro": [
             "EUR/CHF là phép thử nơi trú ẩn an toàn của châu Âu: mỗi khi căng thẳng khu vực đồng euro tăng — khủng hoảng nợ 2011, nỗi sợ ngân hàng, chiến tranh trên lục địa — tiền tràn qua biên giới Thụy Sĩ và cặp tiền giảm. Ngân hàng Quốc gia Thụy Sĩ dõi cặp tiền này sát hơn mọi tỷ giá khác, và nhiều lần can thiệp để franc không bóp nghẹt xuất khẩu Thụy Sĩ.",
@@ -217,7 +216,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → PLN ────────────────────────
     "EUR-PLN": {
         "title": "EUR sang PLN — tỷ giá hôm nay, máy quy đổi miễn phí và điều gì tác động đến złoty",
-        "description": "Quy đổi euro sang złoty Ba Lan với tỷ giá trực tuyến: tỷ giá EUR/PLN hôm nay, máy quy đổi miễn phí, bảng mức tiền thông dụng và điều gì làm złoty chuyển động.",
+        "description": "Quy đổi euro sang złoty Ba Lan với tỷ giá tham khảo: tỷ giá EUR/PLN hôm nay, máy quy đổi miễn phí, bảng mức tiền thông dụng và điều gì làm złoty chuyển động.",
         "h1": "EUR sang PLN — quy đổi euro sang złoty Ba Lan",
         "intro": [
             "Ba Lan là nền kinh tế lớn thứ sáu của EU vẫn dùng đồng tiền riêng, và złoty là đồng tiền không dùng euro được giao dịch nhiều nhất trong Liên minh. EUR/PLN giao dịch theo khoảng cách lãi suất với Ngân hàng Quốc gia Ba Lan, các quỹ EU chảy về phía đông, đơn hàng nhà máy Đức cho công nghiệp Ba Lan cùng rủi ro địa chính trị khu vực.",
@@ -233,23 +232,23 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── GBP → JPY ────────────────────────
     "GBP-JPY": {
         "title": "GBP sang JPY — tỷ giá hôm nay, máy quy đổi miễn phí và câu chuyện cặp tiền biến động",
-        "description": "Quy đổi bảng Anh sang yên Nhật với tỷ giá trực tuyến: tỷ giá GBP/JPY hôm nay, máy quy đổi miễn phí, bảng mức tiền thông dụng và điều gì làm nó biến động.",
+        "description": "Quy đổi bảng Anh sang yên Nhật với tỷ giá tham khảo: tỷ giá GBP/JPY hôm nay, máy quy đổi miễn phí, bảng mức tiền thông dụng và điều gì làm nó biến động.",
         "h1": "GBP sang JPY — quy đổi bảng Anh sang yên Nhật",
         "intro": [
-            "GBP/JPY — các trader xưa gọi nó là “con quái vật” hay “con rồng” — là một trong những cặp tiền lớn biến động mạnh nhất. Nó chồng hai cỗ máy rủi ro lên nhau: độ nhạy của sterling với tin chính trị và tài khóa Anh, cùng vai trò đồng tiền huy động vốn của cả thế giới đối với yên, thứ làm nó bật dữ dội mỗi khi tâm lý toàn cầu xoay chiều.",
-            "Đây là cặp tiền được lòng carry trade: vay yên lãi gần bằng không để mua bảng sinh lời cao hơn. Trò đó trôi chảy cho đến khi một cuộc khủng hoảng buộc mọi người xả vị thế cùng lúc — lý do GBP/JPY hay bò lên đều đều trong nhiều năm rồi rớt thảm trong vài tuần. Cỡ vị thế và thời điểm quan trọng ở đây hơn ở gần như mọi cặp tiền lớn khác.",
+            "GBP/JPY được ảnh hưởng bởi tin tức chính trị và tài khóa của Anh, vai trò của yên trên thị trường và tâm lý toàn cầu. Các yếu tố này có thể khiến tỷ giá biến động, nhưng mức độ thay đổi tùy từng thời điểm.",
+            "Chiến lược carry trade có thể tận dụng chênh lệch lãi suất giữa các đồng tiền. GBP/JPY chịu ảnh hưởng của tin tức từ Anh, Nhật Bản và tâm lý thị trường toàn cầu; tỷ giá có thể biến động theo cả hai chiều. Kết quả phụ thuộc vào điều kiện thị trường, quy mô vị thế và thời điểm.",
         ],
         "faq": [
             ("Vì sao GBP/JPY biến động hơn USD/JPY?",
-             "Vì nó nhân hai mức biến động. Sterling thêm rủi ro chính trị và kinh tế riêng của Anh lên trên tâm lý rủi ro toàn cầu vốn đã dẫn dắt USD/JPY. Cặp tiền không chung một nền kinh tế mỏ neo, nên nó gần như chỉ giao dịch theo khoảng cách lãi suất và tâm lý — nguyên liệu cho những cú chuyển động lớn."),
+             "GBP/JPY chịu ảnh hưởng của các yếu tố tại Anh và Nhật Bản, cùng tâm lý rủi ro toàn cầu vốn cũng tác động đến USD/JPY. Không có quy luật cố định rằng một cặp luôn biến động mạnh hơn cặp kia; cả hai đều có thể biến động đáng kể tùy điều kiện."),
             ("Carry trade trong GBP/JPY là gì?",
-             "Vay yên với lãi suất Nhật gần bằng không và đầu tư vào bảng với lãi suất Anh cao hơn để hưởng phần chênh lệch. Nó sinh lời khi thị trường êm ả và trừng phạt thậm tệ khi thị trường không êm: trong các đợt thoái vốn, yên bật lên khi các vị thế carry bị xả — thường 10 phần trăm hoặc hơn so với bảng chỉ trong vài tháng."),
+             "Chiến lược carry trade là vay một đồng tiền có lãi suất thấp hơn để đầu tư vào đồng tiền có lãi suất cao hơn. Lãi suất và tỷ giá có thể thay đổi, vì vậy chiến lược này cũng có thể gây thua lỗ."),
         ],
     },
     # ───────────────────────── AUD → JPY ────────────────────────
     "AUD-JPY": {
         "title": "AUD sang JPY — tỷ giá hôm nay, máy quy đổi miễn phí và thước đo rủi ro toàn cầu",
-        "description": "Quy đổi đô la Úc sang yên Nhật với tỷ giá trực tuyến: tỷ giá AUD/JPY, máy quy đổi miễn phí, bảng mức tiền thông dụng và điều gì tác động đến thanh kế rủi ro.",
+        "description": "Quy đổi đô la Úc sang yên Nhật với tỷ giá tham khảo: tỷ giá AUD/JPY, máy quy đổi miễn phí, bảng mức tiền thông dụng và điều gì tác động đến thanh kế rủi ro.",
         "h1": "AUD sang JPY — quy đổi đô la Úc sang yên Nhật",
         "intro": [
             "AUD/JPY là thanh kế rủi ro thuần khiết nhất của thị trường tiền tệ. Đô la Úc đại diện cho tăng trưởng toàn cầu và cầu hàng hóa — trên hết là cầu công nghiệp Trung Quốc — trong khi yên đại diện cho sự an toàn. Khi nền kinh tế thế giới mở rộng, cặp tiền leo; khi hoảng loạn ập đến, nó rớt nhanh hơn gần như mọi cặp chéo lớn khác.",

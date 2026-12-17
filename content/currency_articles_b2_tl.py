@@ -217,7 +217,7 @@ ARTICLES_B2["KWD"] = {
 ARTICLES_B2["KZT"] = {
     "sections": [
         ("h", "Maikling kasaysayan ng tenge ng Kazakhstan"),
-        ("p", "Unang Central Asian republic ng dating Soviet Union ang Kazakhstan na naglunsad ng sariling currency, ipinakilala ang tenge noong 15 Nobyembre 1993 para pumalit sa ruble ng Russia. Nagbabahagi ang pangalan ng sinaunang Turkic root sa mismong salitang Russian para sa pera — paalala kung gaano kalalim ang mga trading tradition ng rehiyon."),
+        ("p", "Ipinakilala ng Kazakhstan ang tenge noong 15 Nobyembre 1993 bilang pamalit sa ruble ng Russia."),
         ("p", "Kasabay ng oil boom ang unang dalawang dekada ng tenge: lumago ang Kazakhstan bilang isa sa mga makabuluhang crude exporter sa mundo, naiipon ng National Bank ang reserba, at sa loob ng maraming taon, na-trade ang tenge sa managed range laban sa dolyar. Tinapos iyan ng pagbagsak ng presyo ng langis noong 2014–2015: matapos ang devaluation, ni-float ang tenge noong Agosto 2015 at lumipat ang bangko sentral sa inflation targeting."),
         ("p", "Magulo ang mga nakaraang taon — civil unrest noong Enero 2022, spillover mula sa digmaan sa Ukraine, at inflation spike na pumilit sa National Bank na agresibong magtaas. Sa kabuuan, nanatiling pinakaliquid na currency ng rehiyon ang tenge, may gumaganang merkado at malalim na reserba sa likod nito."),
         ("h", "Ano ang nagpapagalaw sa exchange rate ng KZT"),
@@ -238,7 +238,7 @@ ARTICLES_B2["KZT"] = {
         ("Bakit bumagsak nang mabilis ang tenge noong 2015?",
          "Pinutol ng pagbaba ng presyo ng langis ang dollar income ng bansa, at naging unsustainable ang pagtatanggol sa lumang peg. Matapos ang devaluation, hinayaan ng bangko sentral na itakda ng merkado ang rate at lumipat sa inflation targeting."),
         ("Kailan ipinakilala ang tenge?",
-         "Noong 15 Nobyembre 1993, pumalit sa ruble ng Russia — unang Central Asian na dating Soviet republic ang Kazakhstan na naglabas ng sariling currency."),
+         "Noong 15 Nobyembre 1993, bilang pamalit sa ruble ng Russia."),
     ],
 }
 

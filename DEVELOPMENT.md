@@ -1,16 +1,14 @@
 # Fxverter — 开发与内容维护指南
 
-> **当前状态（2026-11 第五/六轮：29 语全收录）**：收录语言 13 → **29**（tr/id/ms/tl/nl/pl/uk/sv/lo/vi/el/bn/fa/cs/ro/da 逐季补齐全内容包后全部转正——每种语言 56 篇深度文章 + 15 配对页 + 13 指南 + 57 币种介绍 + 辅币词表 + 支持页文案）；币种档案 141 全量、UAH 英文源事实错误修正、全站隐私注记（广告披露）覆盖 29 语、货币对页 3120 条 404 修复、ar/fa RTL 补全。
-> **上线前修复（2026-11）**：根页 hreflang 补齐至 29 语 + x-default（此前漏 22 语）；`TRUST_OVERRIDES["curFaq"]` 补 16 语，16 语 × 71 页的 FAQ 标题英文残留清零；el 信任页"七种语言"→29 与 browser 借词；tl 统一 "bangko sentral"（29 处）；30 个 .pyc 与 `_refresh_root_uistr.py` 移出 git 追踪（.gitignore 补 `_tmp_*`/`_refresh_*`）。sw v10。
-> **此前轮次**：收录币种 40 → **56**（新增 UAH/QAR/KWD/MAD/BDT/LKR/KZT/GEL/AZN/ETB/GHS/KES/TZS/XOF/XAF，全部有深度文章）、
-> 新增 **15 个货币对页面**（/currencies/usd-to-eur/ 等，13 种收录语言，含构建时 ECB 快照汇率表）、指南 9 → **13 篇**（新增 PayPal/Wise/银行对比、留学汇学费、
-> 历史汇率查询、恶性通胀解读，全部翻译到 13 种收录语言）、全站页面补 **BreadcrumbList 结构化数据**、sitemap **lastmod 按源文件真实修改时间生成**、
-> noscript 提示语 29 语言本地化、修复 22 种非收录语言指南页**漏加 noindex** 的问题、sw v9。
-> **第四轮：收录语言 7 → 13**（新增 ko/ru/hi/ar/it/th）——每种语言补齐完整内容包（56 篇币种文章 + 15 配对页 + 13 篇指南全翻译）后加入 INDEXED_LANGS 转正，sitemap 651 → 1209 URL。
-> **下一步**：① git push 部署 → ② 跑一次 submit-indexnow.py 推送全量 sitemap → ③ 观察抓取/收录 → ④ AdSense 过审后加广告代码。
-> ⚠️ 大改动记得把 `sw.js` 缓存版本号 +1。改任何源文件后跑 `python build-lang-pages.py`。
+> **当前状态（2026-12：29 语内容审校与索引收口）**：收录语言保持 **29**；141 个币种档案完整，56 个币种进入收录清单，15 个货币对页面和 13 篇指南按语言完整度生成。非英语 BGN 页面在 2026 年欧元过渡文案完成持续复核前保持 `noindex`；`bn/fa/lo/th/tl` 的 About / Privacy / Terms / Contact 信任页保持可访问但 `noindex`，并排除 sitemap 与 hreflang。
+> **本轮人工审校（2026-12）**：修正 BGN 采用欧元后的正文、FAQ 和历史换算口径；28 个语言配对模块完成英文残句、FAQ 错配、费用数字、无依据保证和参考汇率表述审校；配对页统一使用“参考汇率 + 数据源日期/构建快照”说明；隐私、条款、来源和索引策略按实际代码行为复核。
+> **最终构建快照**：隔离构建生成 435 个配对页、29 语言 × 5 个信任页、4089 个币种页、13 篇指南及本地化版本，sitemap 含 2510 条 URL。源文件 AST、配对结构/占位符、sitemap 文件存在性/canonical/noindex 一致性均已验证。
+> **上线前修复（2026-11）**：根页 hreflang 补齐至 29 语 + x-default（此前漏 22 语）；`TRUST_OVERRIDES["curFaq"]` 补 16 语，16 语 × 71 页的 FAQ 标题英文残留清零；el 信任页"七种语言"→29 与 browser 借词；tl 统一 "bangko sentral"（29 处）；30 个 .pyc 与 `_refresh_root_uistr.py` 移出 git 追踪（.gitignore 补 `_tmp_*`/`_refresh_*`）。sw v12。
+> **此前轮次**：收录币种 40 → **56**（新增 UAH/QAR/KWD/MAD/BDT/LKR/KZT/GEL/AZN/ETB/GHS/KES/TZS/XOF/XAF，全部有深度文章）、新增 **15 个货币对页面**（含构建时 ECB 快照汇率表）、指南 9 → **13 篇**、全站页面补 **BreadcrumbList 结构化数据**、sitemap `lastmod` 按源文件真实修改时间生成、noscript 提示语 29 语言本地化。
+> **下一步**：部署后提交 sitemap，观察抓取与收录，再根据 Search Console 的实际反馈继续审校；广告代码应在内容和隐私披露稳定后再启用。
+> ⚠️ 大改动记得把 `sw.js` 缓存版本号 +1。改任何源文件后，先在隔离副本运行 `python build-lang-pages.py`，确认生成结果后再同步受影响的 HTML 和 sitemap；不要直接在有大量既有改动的工作树覆盖生成。
 
-Fxverter 是一个纯静态多语言换汇工具站：首页（29 语言页，全部收录进搜索引擎）+ 141 个币种页（56 个收录，56 个有深度文章 × 29 语言）+ 15 个货币对页 × 29 语言 + 13 篇指南 × 29 语言 + 信任页（关于/隐私/条款/联系/反馈 × 29 语言）+ 支持页（29 语言），共 5100+ 个页面（sitemap 2697 URL）。**你日常只编辑 10 个源文件，其余页面全部由构建脚本自动生成。**
+Fxverter 是一个纯静态多语言换汇工具站：首页（29 语言页）+ 141 个币种页（56 个收录，BGN 非英语页在完成 2026 欧元过渡复核前暂不索引）+ 15 个货币对页 × 29 语言 + 13 篇指南按完整度生成 + 信任页（关于/隐私/条款/联系/反馈 × 29 语言；其中 5 种语言待法律与隐私文案复核）+ 支持页，共约 5162 个生成页面。**你日常只编辑源文件，其余页面全部由构建脚本自动生成。**
 
 ---
 
@@ -33,7 +31,9 @@ guides/*.md             ─┘                 sitemap.xml（只含收录页）
 python build-lang-pages.py
 ```
 
-改完任何源文件后跑一次，然后提交/推送全部文件。大改动（新页面类型/新语言/内容大改）记得把 `sw.js` 里的缓存版本号 +1。没有服务器端代码——Python 只在你电脑上跑，GitHub Pages 只托管生成的 HTML。
+改完源文件后，不要直接在有大量既有改动的主工作树运行会重写整站的构建。先复制到临时隔离副本运行 `python build-lang-pages.py`，检查生成数量、sitemap、robots、canonical 和 hreflang，再只同步本轮受影响的 HTML 与 `sitemap.xml`；确认工作树差异后再提交/推送。大改动（新页面类型/新语言/内容大改）记得把 `sw.js` 里的缓存版本号 +1。没有服务器端代码——Python 只在你电脑上跑，GitHub Pages 只托管生成的 HTML。
+
+**索引完整性门槛**：`build-lang-pages.py` 只把有专属币种介绍和完整长文的币种页、有至少两段专属介绍和两组 FAQ 的配对页、以及完整翻译的指南页标为可索引并加入 sitemap。缺内容的页面仍可供访客使用，但会 `noindex`。这些结构检查只防止缺稿和回退文案误入索引，不代替人工事实核查与语言质量审阅。
 
 ---
 
@@ -69,6 +69,8 @@ About/FAQ 区块的翻译（h2 标题、两段简介、FAQ 问答、免责声明
         "about": "一两句介绍……"},
 ```
 
+非英语页面的币种名/国家名不再靠运行时 JS 替换，而是构建时从 `content/currency_names.py` 读取 CLDR 数据（28 语言 × 141 币种 + 地区名；多国货币在 `COUNTRY_OVERRIDES` 里手写）。新增币种后如果 CLDR 里没有该代码，构建会回退到英文名；要补全就重新生成该文件。币种文章底部的“来源与延伸阅读”来自 `content/currency_sources.py`（央行 + ECB + BIS），改链接只动这一个文件。
+
 ### 5. `guides/*.md` — 汇率指南文章
 
 **写文章就看这里**。每篇文章一个 Markdown 文件，格式：
@@ -91,7 +93,7 @@ description: 一句话摘要             ← meta description
 
 ### 6. `content/site_config.py` — 收录策略（谁进搜索引擎）
 
-控制哪些页面允许被搜索引擎收录：`INDEXED_LANGS`（收录语言，当前全部 29 种）、`INDEXED_CURRENCIES`（收录币种，当前 56 个）、`ECB_SET`（有趋势图数据的币种）、`TRUST_PAGES`（信任页）。**不在清单里的页面照常生成、照常可访问，但会被加上 `noindex, follow` 并且不进 sitemap.xml。** 过审后扩语言/转正币种，只需往这两个清单里加代码再重新构建；hreflang、robots meta、sitemap 全部自动跟着变。改配置后构建脚本会校验币种代码是否存在，写错会直接报错退出。
+`INDEXED_LANGS` 当前包含 29 个语言首页及可审校的内容页；`INDEXED_CURRENCIES` 当前包含 56 个收录币种，`ECB_SET` 控制趋势图数据，`TRUST_PAGES` 控制 About / Privacy / Terms / Contact / Feedback 页面，信任页实际收录语言由单独的 `TRUST_INDEXED_LANGS` 控制。`bn/fa/lo/th/tl` 的 About / Privacy / Terms / Contact 页面保留访问，但必须同时满足 `noindex, follow`、不输出 hreflang、不进 sitemap；其中仅 `feedback` 表单页按既有规则排除。非英语 BGN 页面也继续 noindex，英文 BGN 历史介绍可索引。待相关语言通过人工法律/隐私审校后，再更新 `TRUST_REVIEW_PENDING_LANGS`，重新隔离构建并逐项验证 robots、canonical、hreflang 和 sitemap。完整度检查只拦截缺稿和回退文案，不代替人工事实核查与语言质量审阅。
 
 ### 7. `content/trust_l10n.py` — 信任页内容（About/隐私/条款/联系）
 
@@ -112,13 +114,13 @@ description: 一句话摘要             ← meta description
 - `PAIRS`：15 组配对列表（USD→EUR/GBP/JPY/CNY/INR/CAD/AUD/CHF/MXN/PHP、EUR→GBP/CHF/PLN、GBP→JPY、AUD→JPY），每对每种有翻译的语言各生成一页，URL `/currencies/usd-to-eur/`（语言版 `/zh/currencies/usd-to-eur/`）
 - `PAIR_UI`：每语言一组脚手架文案（换算器标签、快照说明、金额表头等）
 - `PAIR_CONTENT`：每语言 × 每配对的 title/description/h1/intro×2 段/FAQ×2；翻译按语言放 `content/pair_pages_l10n_<lang>.py`（字典 `PAIR_CONTENT_L10N` + `PAIR_UI_L10N`），没有翻译的语言自动不生成该语言版本，币种页上的配对链接也自动不出现
-- 构建时脚本会向 Frankfurter（ECB）请求一次快照汇率，生成"常见金额对照表"和"1 X = ? Y"参考行（带"参考汇率截至 {日期}"标注）；换算器本身始终拉实时汇率。构建机器离线时页面自动退化为纯实时换算，不会报错
+- `build-lang-pages.py` 构建时抓取可用参考汇率数据源生成日期标记快照表；页面换算器从可用服务商请求汇率，成功时显示数据源/日期，回退源按代码顺序尝试，失败则显示加载失败。任何用户可见文字应称为“参考汇率/指示性汇率”，不得保证实时、最新或可成交。完整度检查能拦截缺稿和回退内容，但不能代替事实核查、语言审校或专业法律审查。
 
 页面上已带 WebPage + FAQPage + BreadcrumbList 结构化数据；币种页的"Popular conversions"链接区会自动挂上本币种参与的所有配对页链接（内部互链）。**扩配对**：往 `PAIRS` 加一组 (from, to)，再在 `PAIR_CONTENT` 补各收录语言的文案即可（全部 29 语）（注意 from/to 必须都在 ECB_SET 里，否则没有快照数据）。
 
 保存 → 跑 `python build-lang-pages.py` → 文章自动出现在 /guides/ 索引和 sitemap。删除 .md 文件即删除文章（记得重跑构建并删除已生成的对应目录，或直接留着也无害，但建议删干净）。
 
-**写作建议**：每篇瞄准一个搜索意图（一个问题），600–900 词，面向"想弄懂换汇的人"而不是金融从业者；结尾自然带回主工具页的链接（生成模板已自动带）。
+**写作建议**：围绕一个明确搜索意图，先完整回答读者的问题；600–900 词只是可选参考，不是收录门槛，也不要为达到字数重复扩写。内容应有可核实的来源、例子和可操作步骤；结尾自然带回主工具页的链接（生成模板已自动带）。
 
 ---
 
@@ -134,7 +136,7 @@ description: 一句话摘要             ← meta description
 | 上线捐赠档位 | 构建脚本顶部 `SUPPORT_TIERS` 填 Creem 的 checkout 链接 | 重跑构建 |
 | 添加致谢名单 | `content/supporters.py` 加一条 | 重跑构建 |
 | 换反馈渠道 | 全局搜索 `splitforms.com` 替换 | 重跑构建 |
-| 强制用户刷新缓存 | `sw.js` 里缓存版本号 +1（当前 `fxcc-v10`） | 推送即可 |
+| 强制用户刷新缓存 | `sw.js` 里缓存版本号 +1（当前 `fxcc-v12`） | 推送即可 |
 
 ---
 

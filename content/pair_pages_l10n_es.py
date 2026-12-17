@@ -8,40 +8,39 @@ inglesa. build-lang-pages.py fusiona ambos en PAIR_UI / PAIR_CONTENT.
 """
 
 PAIR_UI_L10N = {
-    "pairConvert": "Conversor en vivo",
-    "pairRateHead": "Tipo de cambio actual",
-    "pairAsOf": "Tipo de referencia del {d}. El conversor en vivo de arriba consulta siempre el tipo más reciente — las tablas de abajo son una instantánea del momento de generación, solo como orientación.",
+    "pairConvert": 'Conversor con tipo de referencia',
+    "pairRateHead": 'Tipo de cambio de referencia',
+    "pairAsOf": 'Tipo de referencia del {d}. El conversor consulta un tipo de un proveedor de datos disponible; las tablas de abajo son una instantánea del momento de generación, solo como orientación.',
     "pairAmounts": "Importes habituales: {f} a {t}",
     "pairReverse": "Importes habituales: {t} a {f}",
     "pairMore": "Más conversiones de {f}",
     "pairMorePairs": "Más pares de divisas",
     "pairIntroHead": "Sobre el tipo de cambio {f} a {t}",
     "pairCurLinks": "Páginas de divisas",
-    "pairMetaTmpl": ("Convierte {f} a {t} con tipos de cambio en vivo: el tipo {f}/{t} de hoy, una calculadora gratuita, "
-                     "tablas de importes habituales y qué mueve este par de divisas."),
+    "pairMetaTmpl": ('Convierte {f} a {t} con un tipo de referencia publicado: tipo de referencia {f}/{t}, calculadora gratuita, tablas de importes habituales y factores que afectan al par.'),
 }
 
 PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → EUR ─────────────────────────
     "USD-EUR": {
         "title": "USD a EUR — Tipo de cambio, conversor y tablas",
-        "description": "Convierte dólares estadounidenses a euros con tipos en vivo: el tipo de cambio USD/EUR de hoy, una calculadora gratuita, tablas de importes y qué mueve el par.",
+        "description": "Convierte dólares estadounidenses a euros con tipos de referencia: el tipo de cambio USD/EUR de hoy, una calculadora gratuita, tablas de importes y qué mueve el par.",
         "h1": "USD a EUR — convertir dólares estadounidenses a euros",
         "intro": [
             "USD/EUR es el par de divisas más operado del mundo — cerca de un cuarto de todo el volumen de divisa —, y por eso tiene los diferenciales más estrechos y el mercado más profundo de cualquier conversión. El tipo es, sencillamente, el precio de un dólar estadounidense en euros, fijado de forma continua por el comercio global, los flujos de inversión y la brecha de tipos de interés entre la Reserva Federal y el Banco Central Europeo.",
-            "Para las conversiones cotidianas, la pregunta práctica es cuánto margen pagas sobre el tipo medio del mercado que se muestra aquí. Los bancos suelen añadir entre un 1 % y un 4 %; las tarjetas y los servicios de transferencia varían mucho. Consultar el tipo en vivo antes de una compra o una transferencia te dice al instante si una oferta es justa.",
+            "Para las conversiones cotidianas, compara el margen y las comisiones con el tipo de referencia que se muestra aquí. Los costes varían según el proveedor y la transferencia. El tipo medio sirve como referencia; para valorar una oferta también hay que tener en cuenta las comisiones, el importe recibido y las condiciones.",
         ],
         "faq": [
             ("¿Cómo se determina el tipo de cambio de USD a EUR?",
              "Flota libremente — la oferta y la demanda de las dos monedas fijan el precio las 24 horas, influidas sobre todo por la política de tipos de la Fed y el BCE, la inflación a ambos lados del Atlántico y el sentimiento global de riesgo. No existe un objetivo fijo ni gestionado."),
             ("¿Cuándo es el mejor momento para convertir USD a EUR?",
-             "La liquidez es más profunda y los diferenciales más estrechos durante el solape de las horas de negociación europea y estadounidense (aproximadamente de 13:00 a 17:00 UTC). Nadie puede predecir con fiabilidad la dirección a corto plazo, así que con importes grandes es más seguro convertir en partes que esperar un día mejor."),
+             "La liquidez suele ser mayor y los diferenciales más estrechos cuando coinciden las sesiones europea y estadounidense (aproximadamente de 13:00 a 17:00 UTC), aunque esto no garantiza un mejor tipo para cada operación. Nadie puede predecir con fiabilidad la dirección a corto plazo; para importes grandes, la decisión de convertir de una vez o en varias operaciones depende de tus necesidades y condiciones."),
         ],
     },
     # ───────────────────────── USD → GBP ─────────────────────────
     "USD-GBP": {
         "title": "USD a GBP — Tipo de cambio, conversor y tablas",
-        "description": "Convierte dólares estadounidenses a libras esterlinas con tipos en vivo: el tipo de cambio USD/GBP de hoy, una calculadora gratuita y tablas de importes habituales.",
+        "description": "Convierte dólares estadounidenses a libras esterlinas con tipos de referencia: el tipo de cambio USD/GBP de hoy, una calculadora gratuita y tablas de importes habituales.",
         "h1": "USD a GBP — convertir dólares estadounidenses a libras esterlinas",
         "intro": [
             "El tipo entre el dólar y la libra, apodado «cable» por el cable telegráfico transatlántico que lo transmitió por primera vez en la década de 1860, es una de las cotizaciones de cambio más antiguas del mundo que se siguen publicando sin interrupción. Hoy refleja la brecha de tipos entre la Reserva Federal y el Banco de Inglaterra, la inflación británica y la salud del comercio y las finanzas públicas del Reino Unido.",
@@ -57,7 +56,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → JPY ─────────────────────────
     "USD-JPY": {
         "title": "USD a JPY — Tipo de cambio, conversor y tablas",
-        "description": "Convierte dólares estadounidenses a yenes japoneses con tipos en vivo: el tipo de cambio USD/JPY de hoy, una calculadora gratuita y qué mueve al yen.",
+        "description": "Convierte dólares estadounidenses a yenes japoneses con tipos de referencia: el tipo de cambio USD/JPY de hoy, una calculadora gratuita y qué mueve al yen.",
         "h1": "USD a JPY — convertir dólares estadounidenses a yenes japoneses",
         "intro": [
             "USD/JPY es el segundo par de divisas más operado del mundo y el barómetro clásico de la brecha de tipos de interés entre Estados Unidos y Japón. Como los tipos japoneses rondaron cero durante décadas, el yen se convirtió en la moneda de financiación favorita del mundo — se debilita cuando los mercados están confiados y se fortalece con fuerza cuando las crisis deshacen esas posiciones.",
@@ -65,7 +64,7 @@ PAIR_CONTENT_L10N = {
         ],
         "faq": [
             ("¿Por qué el yen a veces cae tanto frente al dólar?",
-             "Sobre todo por la brecha de tipos de interés. Cuando los tipos estadounidenses son altos y los japoneses siguen cerca de cero, los inversores venden yenes para comprar activos en dólares de mayor rentabilidad — el carry trade. El yen puede deslizarse durante meses y luego saltar con violencia cuando esas posiciones se deshacen."),
+             "Sobre todo por la brecha de tipos de interés. En periodos en que los tipos estadounidenses superan a los japoneses, algunos inversores venden yenes para comprar activos en dólares de mayor rendimiento — una estrategia de carry trade. Su rentabilidad y los movimientos del yen varían con los tipos y las condiciones del mercado."),
             ("¿Puede el gobierno japonés cambiar el tipo USD/JPY?",
              "Puede ir contra el mercado, no invertirlo. Japón ha intervenido comprando o vendiendo yenes cuando los movimientos se volvían desordenados, a veces con decenas de miles de millones de dólares en un solo episodio. La intervención suaviza el camino; rara vez cambia la dirección de largo plazo que marcan los fundamentos."),
         ],
@@ -73,7 +72,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → CNY ─────────────────────────
     "USD-CNY": {
         "title": "USD a CNY — Tipo de cambio, conversor y tablas",
-        "description": "Convierte dólares estadounidenses a yuanes chinos con tipos en vivo: el tipo de cambio USD/CNY de hoy, una calculadora gratuita y cómo funciona el tipo gestionado.",
+        "description": "Convierte dólares estadounidenses a yuanes chinos con tipos de referencia: el tipo de cambio USD/CNY de hoy, una calculadora gratuita y cómo funciona el tipo gestionado.",
         "h1": "USD a CNY — convertir dólares estadounidenses a yuanes chinos",
         "intro": [
             "El tipo entre el dólar y el yuan es el mayor par de divisas gestionado por un banco central. Cada mañana el Banco Popular de China fija un tipo central diario, y el tipo onshore (CNY) solo puede moverse dentro de una banda alrededor de él — por eso USD/CNY se mueve mucho menos de un día para otro de lo que sugiere su importancia económica.",
@@ -81,7 +80,7 @@ PAIR_CONTENT_L10N = {
         ],
         "faq": [
             ("¿Es convertible libremente el yuan chino?",
-             "No del todo. La conversión ligada al comercio es fácil, pero los flujos de inversión a través de la frontera están controlados por cupos y aprobaciones. Por eso la versión offshore (CNH) cotiza a un precio ligeramente distinto del CNY onshore — la brecha refleja lo caro que resulta mover dinero a través de la frontera."),
+             "No del todo. La conversión ligada al comercio está más abierta, mientras que ciertos flujos de inversión transfronterizos están sujetos a controles y requisitos regulatorios. Por eso la versión offshore (CNH) puede cotizar a un precio algo distinto del CNY onshore."),
             ("¿Por qué USD/CNY apenas se mueve comparado con otros pares?",
              "Porque lo gestiona el banco central. El tipo central diario y la banda de negociación mantienen el tipo estable frente al dólar, en línea con la preferencia de China por la previsibilidad en el comercio. Gestionado no significa fijo: con los meses y los años, el tipo sigue la tendencia de los fundamentos."),
         ],
@@ -89,7 +88,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → INR ─────────────────────────
     "USD-INR": {
         "title": "USD a INR — Tipo de cambio, conversor y tablas",
-        "description": "Convierte dólares estadounidenses a rupias indias con tipos en vivo: el tipo de cambio USD/INR de hoy, una calculadora gratuita y qué mueve a la rupia.",
+        "description": "Convierte dólares estadounidenses a rupias indias con tipos de referencia: el tipo de cambio USD/INR de hoy, una calculadora gratuita y qué mueve a la rupia.",
         "h1": "USD a INR — convertir dólares estadounidenses a rupias indias",
         "intro": [
             "USD/INR es uno de los corredores de remesas más importantes del mundo — India recibe más remesas que ningún otro país — y un par emergente muy operado. El Banco de la Reserva de India gestiona la volatilidad, no el nivel: suaviza los movimientos bruscos con sus reservas pero deja que la rupia encuentre su tendencia de largo plazo.",
@@ -99,13 +98,13 @@ PAIR_CONTENT_L10N = {
             ("¿Por qué la rupia india se deprecia con el tiempo?",
              "Sobre todo por los diferenciales de inflación y el déficit comercial: India importa mucho más de lo que exporta, y la diferencia se financia con entradas de capital. El RBI suaviza el camino, pero durante décadas la rupia se ha debilitado de forma constante frente al dólar — algo normal en una economía en desarrollo."),
             ("¿Cómo consigo el mejor tipo al enviar dinero a India?",
-             "Compara el tipo ofrecido con el tipo medio del mercado antes de enviar, y no solo las comisiones. Los servicios especializados en remesas suelen batir a las transferencias bancarias en este corredor, y una diferencia de incluso el 1 % es significativa en transferencias familiares regulares a lo largo de un año."),
+             "Los costes dependen del proveedor y del método de envío. Compara el importe total que recibirá el destinatario después de aplicar el tipo de cambio y todas las comisiones."),
         ],
     },
     # ───────────────────────── USD → CAD ─────────────────────────
     "USD-CAD": {
         "title": "USD a CAD — Tipo de cambio, conversor y tablas",
-        "description": "Convierte dólares estadounidenses a dólares canadienses con tipos en vivo: el tipo de cambio USD/CAD de hoy, una calculadora gratuita y qué mueve al loonie.",
+        "description": "Convierte dólares estadounidenses a dólares canadienses con tipos de referencia: el tipo de cambio USD/CAD de hoy, una calculadora gratuita y qué mueve al loonie.",
         "h1": "USD a CAD — convertir dólares estadounidenses a dólares canadienses",
         "intro": [
             "USD/CAD — el «loonie» — es un par de divisas del top cinco mundial construido sobre una de las mayores relaciones comerciales del planeta. Canadá envía en torno a tres cuartas partes de sus exportaciones a Estados Unidos, así que el par se negocia al compás del crecimiento estadounidense, de los precios de la energía (Canadá es un gran exportador de petróleo) y de la brecha de tipos entre la Fed y el Banco de Canadá.",
@@ -121,11 +120,11 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → AUD ─────────────────────────
     "USD-AUD": {
         "title": "USD a AUD — Tipo de cambio, conversor y tablas",
-        "description": "Convierte dólares estadounidenses a dólares australianos con tipos en vivo: el tipo de cambio USD/AUD de hoy, una calculadora gratuita y qué mueve al aussie.",
+        "description": "Convierte dólares estadounidenses a dólares australianos con tipos de referencia: el tipo de cambio USD/AUD de hoy, una calculadora gratuita y qué mueve al aussie.",
         "h1": "USD a AUD — convertir dólares estadounidenses a dólares australianos",
         "intro": [
             "El dólar australiano es la moneda de materias primas por excelencia: su suerte sigue al mineral de hierro, al carbón y al gas, y sobre todo a la demanda china de los tres. USD/AUD es por eso uno de los indicadores en tiempo real más limpios del apetito global por el riesgo — el aussie se fortalece cuando el comercio mundial bulle y se debilita en los episodios de huida del riesgo.",
-            "La política de tipos del Banco de la Reserva de Australia y de la Fed gobierna los vaivenes a corto plazo. Las poblaciones de estudiantes y de visas working holiday hacen de USD→AUD (y de vuelta) una conversión recurrente habitual, donde incluso un margen del 1 % se acumula con rapidez.",
+            'Los costes varían según el proveedor, el importe y el tipo de transferencia. Compara el tipo ofrecido, las comisiones y el importe que recibirá la otra persona antes de elegir.',
         ],
         "faq": [
             ("¿Por qué el dólar australiano es tan sensible a China?",
@@ -137,7 +136,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → CHF ─────────────────────────
     "USD-CHF": {
         "title": "USD a CHF — Tipo de cambio, conversor y tablas",
-        "description": "Convierte dólares estadounidenses a francos suizos con tipos en vivo: el tipo de cambio USD/CHF de hoy, una calculadora gratuita y qué mueve al franco.",
+        "description": "Convierte dólares estadounidenses a francos suizos con tipos de referencia: el tipo de cambio USD/CHF de hoy, una calculadora gratuita y qué mueve al franco.",
         "h1": "USD a CHF — convertir dólares estadounidenses a francos suizos",
         "intro": [
             "El franco suizo es la moneda refugio por antonomasia: cuando estalla una guerra, una tensión bancaria o un pánico de mercado, el dinero fluye hacia Suiza y el CHF se fortalece. USD/CHF tiende por eso a caer en las crisis globales incluso cuando el propio dólar es un refugio — el franco es simplemente el refugio más fuerte.",
@@ -153,23 +152,23 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → MXN ─────────────────────────
     "USD-MXN": {
         "title": "USD a MXN — Tipo de cambio, conversor y tablas",
-        "description": "Convierte dólares estadounidenses a pesos mexicanos con tipos en vivo: el tipo de cambio USD/MXN de hoy, una calculadora gratuita y qué mueve al peso.",
+        "description": "Convierte dólares estadounidenses a pesos mexicanos con tipos de referencia: el tipo de cambio USD/MXN de hoy, una calculadora gratuita y qué mueve al peso.",
         "h1": "USD a MXN — convertir dólares estadounidenses a pesos mexicanos",
         "intro": [
             "USD/MXN es el par emergente más operado de América y uno de los más líquidos del mundo. El peso se negocia con todo lo que mueve a la economía estadounidense — política comercial, crecimiento, brechas de tipos entre la Fed y Banxico —, más los precios del petróleo y el enorme corredor de remesas desde Estados Unidos.",
-            "Por lo líquido que es, el par reacciona con velocidad al sentimiento global de riesgo: es un objetivo clásico del carry trade que se fortalece en los mercados tranquilos y da saltos violentos en los pánicos. Para viajeros y remitentes, márgenes del 3 % al 6 % son habituales en los aeropuertos — el tipo medio del mercado de abajo es la referencia con la que comparar.",
+            "Por su liquidez, el par reacciona con rapidez al sentimiento global de riesgo y puede moverse con fuerza en periodos de tensión. Para viajeros y remitentes, los márgenes y comisiones varían según el proveedor y la operación; compara el coste total y el importe recibido.",
         ],
         "faq": [
             ("¿Por qué USD/MXN es tan volátil?",
              "Los tipos de interés altos de México atraen dinero especulativo a corto plazo que se va con la misma rapidez en las tensiones; el peso es además el activo de referencia de todo el comercio y las noticias políticas entre EE. UU. y México. La combinación lo hace líquido pero nervioso — los movimientos diarios grandes son lo normal, no un fallo."),
             ("¿Cuál es la forma más barata de enviar dólares a México?",
-             "Los servicios especializados en remesas baten de forma consistente a bancos y locales de envío de efectivo en este corredor. Compara el importe entregado con el tipo medio del mercado: en una transferencia de 300 dólares, la diferencia entre una oferta justa y un margen del 5 % puede equivaler al salario local de un día entero."),
+             "Los costes varían según el proveedor y las condiciones del envío. Compara el importe que recibirá el destinatario, incluidas las comisiones y el tipo aplicado, y revisa las condiciones antes de elegir."),
         ],
     },
     # ───────────────────────── USD → PHP ─────────────────────────
     "USD-PHP": {
         "title": "USD a PHP — Tipo de cambio, conversor y tablas",
-        "description": "Convierte dólares estadounidenses a pesos filipinos con tipos en vivo: el tipo de cambio USD/PHP de hoy, una calculadora gratuita y qué mueve al peso.",
+        "description": "Convierte dólares estadounidenses a pesos filipinos con tipos de referencia: el tipo de cambio USD/PHP de hoy, una calculadora gratuita y qué mueve al peso.",
         "h1": "USD a PHP — convertir dólares estadounidenses a pesos filipinos",
         "intro": [
             "El peso filipino se ancla en uno de los mayores flujos de remesas del mundo: millones de trabajadores filipinos en el extranjero envían dinero a casa, y esas entradas de dólares son un pilar de la economía. USD/PHP se negocia, en consecuencia, según el apetito global por el riesgo, los precios del petróleo (Filipinas es importador neto) y la política del Bangko Sentral ng Pilipinas.",
@@ -185,11 +184,11 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → GBP ────────────────────────
     "EUR-GBP": {
         "title": "EUR a GBP — Tipo de cambio, conversor y tablas",
-        "description": "Convierte euros a libras esterlinas con tipos en vivo: el tipo de cambio EUR/GBP de hoy, una calculadora gratuita, tablas de importes y qué mueve este par.",
+        "description": "Convierte euros a libras esterlinas con tipos de referencia: el tipo de cambio EUR/GBP de hoy, una calculadora gratuita, tablas de importes y qué mueve este par.",
         "h1": "EUR a GBP — convertir euros a libras esterlinas",
         "intro": [
-            "EUR/GBP es el cruce europeo clásico: dos economías que se envían en torno a la mitad de su comercio, separadas por una sola frontera de divisa. Como ambas son monedas desarrolladas y de baja inflación, el par se mueve mucho menos que los cruces con el dólar — en el fondo es una apuesta a las fortunas relativas de la eurozona y el Reino Unido.",
-            "La brecha de tipos entre el BCE y el Banco de Inglaterra gobierna la mayor parte de la tendencia, mientras que las noticias políticas y fiscales británicas provocan los picos. Para trabajadores transfronterizos, pensionistas y empresas, la estabilidad del par hace que las diferencias pequeñas de tipo importen aún más: un margen del 1 % es una buena parte del movimiento anual total.",
+            "EUR/GBP es el cruce europeo clásico que conecta la eurozona y el Reino Unido. Sus vínculos comerciales son importantes, pero la proporción depende de la medida utilizada. Como ambas son monedas desarrolladas y de baja inflación, el par se mueve mucho menos que los cruces con el dólar — en el fondo es una apuesta a las fortunas relativas de la eurozona y el Reino Unido.",
+            'Los costes varían según el proveedor, el importe y el tipo de transferencia. Compara el tipo ofrecido, las comisiones y el importe que recibirá la otra persona antes de elegir.',
         ],
         "faq": [
             ("¿Por qué EUR/GBP es más tranquilo que EUR/USD?",
@@ -201,11 +200,11 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → CHF ────────────────────────
     "EUR-CHF": {
         "title": "EUR a CHF — Tipo de cambio, conversor y tablas",
-        "description": "Convierte euros a francos suizos con tipos en vivo: el tipo de cambio EUR/CHF de hoy, una calculadora gratuita y el papel del Banco Nacional Suizo en el par.",
+        "description": "Convierte euros a francos suizos con tipos de referencia: el tipo de cambio EUR/CHF de hoy, una calculadora gratuita y el papel del Banco Nacional Suizo en el par.",
         "h1": "EUR a CHF — convertir euros a francos suizos",
         "intro": [
             "EUR/CHF es el test de fuego refugio de Europa: cada vez que sube la tensión en la eurozona — la crisis de deuda de 2011, los sustos bancarios, la guerra en el continente — el dinero cruza la frontera suiza y el par cae. El Banco Nacional Suizo lo vigila más que a ningún otro tipo y ha intervenido repetidamente para evitar que el franco asfixie las exportaciones suizas.",
-            "La historia moderna del par es dramática: un suelo en 1,20 desde 2011 y luego el desanclaje de enero de 2015, que produjo un flash crash del 20–30 % en minutos. Desde entonces el franco se negocia como un refugio limpio, aunque a veces demasiado fuerte — y el BNS sigue siendo un participante activo en este mercado.",
+            "La historia reciente del par incluye el suelo de 1,20 frente al euro vigente entre 2011 y enero de 2015. El abandono de ese régimen mostró que un cambio de política puede provocar movimientos bruscos del tipo de cambio.",
         ],
         "faq": [
             ("¿Por qué le importa tanto el EUR/CHF al Banco Nacional Suizo?",
@@ -217,7 +216,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → PLN ────────────────────────
     "EUR-PLN": {
         "title": "EUR a PLN — Tipo de cambio, conversor y tablas",
-        "description": "Convierte euros a eslotis polacos con tipos en vivo: el tipo de cambio EUR/PLN de hoy, una calculadora gratuita y qué mueve al esloti.",
+        "description": "Convierte euros a eslotis polacos con tipos de referencia: el tipo de cambio EUR/PLN de hoy, una calculadora gratuita y qué mueve al esloti.",
         "h1": "EUR a PLN — convertir euros a eslotis polacos",
         "intro": [
             "Polonia es la sexta economía de la Unión Europea que aún usa moneda propia, y el esloti es la más operada de las monedas de la UE fuera del euro. EUR/PLN se negocia según la brecha de tipos con el Banco Nacional de Polonia, los fondos de la UE que fluyen hacia el este, los pedidos de la industria alemana a la polaca y el riesgo geopolítico regional.",
@@ -233,23 +232,23 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── GBP → JPY ────────────────────────
     "GBP-JPY": {
         "title": "GBP a JPY — Tipo de cambio, conversor y tablas",
-        "description": "Convierte libras esterlinas a yenes japoneses con tipos en vivo: el tipo de cambio GBP/JPY de hoy, una calculadora gratuita y qué mueve a este par volátil.",
+        "description": "Convierte libras esterlinas a yenes japoneses con tipos de referencia: el tipo de cambio GBP/JPY de hoy, una calculadora gratuita y qué mueve a este par volátil.",
         "h1": "GBP a JPY — convertir libras esterlinas a yenes japoneses",
         "intro": [
             "GBP/JPY — los veteranos lo llamaban «la bestia» o «el dragón» — es uno de los pares principales más volátiles. Apila dos motores de riesgo: la sensibilidad de la esterlina a las noticias políticas y fiscales británicas, y el papel del yen como moneda de financiación mundial, que lo hace oscilar con fuerza cada vez que el sentimiento global gira.",
-            "El par es el favorito del carry trade: pedir prestados yenes a tipos casi nulos para comprar libras de mayor rendimiento. Funciona hasta que una crisis obliga a todos a deshacer posiciones a la vez, y por eso GBP/JPY tiende a subir a fuego lento durante años y a caer con violencia en semanas. Aquí el tamaño y el momento importan más que en casi cualquier otro par principal.",
+            "El par es el favorito del carry trade: pedir prestados yenes a tipos históricamente bajos para comprar libras de mayor rendimiento. Funciona hasta que una crisis obliga a todos a deshacer posiciones a la vez, y por eso GBP/JPY tiende a subir a fuego lento durante años y a caer con violencia en semanas. Aquí el tamaño y el momento importan más que en casi cualquier otro par principal.",
         ],
         "faq": [
             ("¿Por qué GBP/JPY es más volátil que USD/JPY?",
-             "Porque multiplica dos volatilidades. La esterlina añade el riesgo político y económico británico por encima del sentimiento global que ya mueve al USD/JPY. El par no comparte economía ancla alguna, así que se negocia casi por puro diferencial de tipos y sentimiento — los ingredientes perfectos para movimientos grandes."),
+             "La volatilidad puede ser mayor porque el riesgo político y económico británico se suma al sentimiento global que ya mueve el USD/JPY. El par no comparte economía ancla alguna, así que se negocia casi por puro diferencial de tipos y sentimiento — los ingredientes perfectos para movimientos grandes."),
             ("¿Qué es el carry trade en GBP/JPY?",
-             "Pedir prestados yenes a tipos japoneses casi nulos e invertirlos en libras a tipos británicos más altos, embolsándose la diferencia. Da beneficios mientras los mercados están tranquilos y castiga cuando no lo están: en los episodios de huida del riesgo el yen se dispara al deshacerse las posiciones de carry, con frecuencia un 10 % o más frente a la libra en cuestión de meses."),
+             "Pedir prestados yenes a tipos japoneses históricamente bajos e invertirlos en libras a tipos británicos más altos, embolsándose la diferencia. Da beneficios mientras los mercados están tranquilos y castiga cuando no lo están: en los episodios de huida del riesgo el yen se dispara al deshacerse las posiciones de carry, con frecuencia un 10 % o más frente a la libra en cuestión de meses."),
         ],
     },
     # ───────────────────────── AUD → JPY ────────────────────────
     "AUD-JPY": {
         "title": "AUD a JPY — Tipo de cambio, conversor y tablas",
-        "description": "Convierte dólares australianos a yenes japoneses con tipos en vivo: el tipo de cambio AUD/JPY de hoy, una calculadora gratuita y qué mueve a este barómetro de riesgo.",
+        "description": "Convierte dólares australianos a yenes japoneses con tipos de referencia: el tipo de cambio AUD/JPY de hoy, una calculadora gratuita y qué mueve a este barómetro de riesgo.",
         "h1": "AUD a JPY — convertir dólares australianos a yenes japoneses",
         "intro": [
             "AUD/JPY es el barómetro de riesgo más puro del mercado de divisas. El dólar australiano representa el crecimiento global y la demanda de materias primas —ante todo la demanda industrial china—, mientras que el yen representa la seguridad. Cuando la economía mundial se expande, el par sube; cuando llega el pánico, cae más rápido que casi cualquier otro cruce importante.",

@@ -217,7 +217,7 @@ ARTICLES_B2["KWD"] = {
 ARTICLES_B2["KZT"] = {
     "sections": [
         ("h", "Sejarah ringkas tenge Kazakhstan"),
-        ("p", "Kazakhstan ialah republik Asia Tengah pertama daripada bekas Kesatuan Soviet yang melancarkan mata wangnya sendiri, memperkenalkan tenge pada 15 November 1993 untuk menggantikan rubel Rusia. Nama ini berkongsi akar Turkik purba dengan perkataan Rusia bagi wang itu sendiri — peringatan betapa dalamnya tradisi perdagangan rantau ini."),
+        ("p", "Kazakhstan memperkenalkan tenge pada 15 November 1993 untuk menggantikan rubel Rusia."),
         ("p", "Dua dekad pertama tenge bertepatan dengan ledakan minyak: Kazakhstan membesar menjadi antara pengeksport minyak mentah penting dunia, Bank Nasional mengumpul rizab, dan bertahun-tahun tenge berdagang dalam julat terkawal terhadap dolar. Kejatuhan harga minyak 2014–2015 menamatkan itu: selepas penurunan nilai, tenge dilepaskan terapung pada Ogos 2015 dan bank pusat beralih kepada sasaran inflasi."),
         ("p", "Tahun-tahun kebelakangan bergolak — pergolakan awam Januari 2022, limpahan daripada perang di Ukraine, dan lonjakan inflasi yang memaksa Bank Nasional menaikkan kadar secara agresif. Sepanjang semuanya, tenge kekal sebagai mata wang paling likuid rantau ini, dengan pasaran yang berfungsi dan rizab yang dalam di sebaliknya."),
         ("h", "Apa yang menggerakkan kadar pertukaran KZT"),
@@ -238,7 +238,7 @@ ARTICLES_B2["KZT"] = {
         ("Mengapa tenge jatuh begitu tajam pada 2015?",
          "Harga minyak yang menurun memotong pendapatan dolar negara, dan mempertahankan tambatan lama menjadi tidak mampu. Selepas penurunan nilai, bank pusat membiarkan pasaran menetapkan kadar dan beralih kepada sasaran inflasi."),
         ("Bilakah tenge diperkenalkan?",
-         "Pada 15 November 1993, menggantikan rubel Rusia — Kazakhstan ialah republik bekas Soviet Asia Tengah pertama yang mengeluarkan mata wangnya sendiri."),
+         "Pada 15 November 1993, untuk menggantikan rubel Rusia."),
     ],
 }
 

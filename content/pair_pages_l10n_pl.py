@@ -8,28 +8,27 @@ build-lang-pages.py scala oba słowniki z PAIR_UI / PAIR_CONTENT.
 """
 
 PAIR_UI_L10N = {
-    "pairConvert": "Przelicznik na żywo",
-    "pairRateHead": "Aktualny kurs wymiany",
-    "pairAsOf": "Kurs referencyjny na {d}. Przelicznik na żywo powyżej zawsze pobiera najświeższy kurs — tabele poniżej to migawka z momentu budowy strony, służąca orientacji.",
+    "pairConvert": 'Przelicznik kursu referencyjnego',
+    "pairRateHead": 'Referencyjny kurs wymiany',
+    "pairAsOf": 'Kurs referencyjny z {d}. Przelicznik pobiera kurs od dostępnego dostawcy danych; poniższe tabele są migawką z momentu budowy strony i służą orientacji.',
     "pairAmounts": "Popularne kwoty: {f} na {t}",
     "pairReverse": "Popularne kwoty: {t} na {f}",
     "pairMore": "Więcej konwersji {f}",
     "pairMorePairs": "Więcej par walutowych",
     "pairIntroHead": "O kursie {f}/{t}",
     "pairCurLinks": "Strony walut",
-    "pairMetaTmpl": ("Przelicz {f} na {t} według kursów na żywo: dzisiejszy kurs {f}/{t}, darmowy kalkulator, "
-                     "tabele popularnych kwot i czynniki, które poruszają tą parą walutową."),
+    "pairMetaTmpl": ('Przelicz {f} na {t} według opublikowanego kursu referencyjnego: kurs referencyjny {f}/{t}, darmowy kalkulator, tabele typowych kwot i czynniki wpływające na tę parę.'),
 }
 
 PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → EUR ─────────────────────────
     "USD-EUR": {
         "title": "USD na EUR — dzisiejszy kurs, darmowy przelicznik i tabele kwot",
-        "description": "Przelicz dolary amerykańskie na euro według kursów na żywo: dzisiejszy kurs USD/EUR, darmowy kalkulator, tabele popularnych kwot i co porusza tą parą.",
+        "description": "Przelicz dolary amerykańskie na euro według kursów orientacyjnych: dzisiejszy kurs USD/EUR, darmowy kalkulator, tabele popularnych kwot i co porusza tą parą.",
         "h1": "USD na EUR — przelicz dolary amerykańskie na euro",
         "intro": [
             "USD/EUR to najczęściej handlowana para walutowa świata — około jednej czwartej całego obrotu walutowego — dzięki czemu ma najwęższe spready i najgłębszy rynek ze wszystkich konwersji. Kurs to po prostu cena jednego dolara amerykańskiego w euro, wyznaczana w sposób ciągły przez handel światowy, przepływy inwestycyjne i lukę stóp procentowych między Fed a Europejskim Bankiem Centralnym.",
-            "Przy codziennych przewalutowaniach praktyczne pytanie brzmi, jaką marżę płacisz ponad kurs średni pokazany tutaj. Banki typowo doliczają 1–4 procent; usługi kartowe i transferowe różnią się bardzo. Sprawdzenie kursu na żywo przed zakupem lub przelewem mówi natychmiast, czy oferta jest uczciwa.",
+            "Przy codziennych przewalutowaniach porównuj kurs zastosowany przez dostawcę, opłaty i kwotę otrzymaną przez odbiorcę z pokazanym tutaj kursem referencyjnym. Koszty zależą od dostawcy i transakcji, więc przed wyborem sprawdź wszystkie warunki.",
         ],
         "faq": [
             ("Jak wyznaczany jest kurs USD na EUR?",
@@ -41,7 +40,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → GBP ─────────────────────────
     "USD-GBP": {
         "title": "USD na GBP — kurs dolara do funta, przelicznik i tabele kwot",
-        "description": "Przelicz dolary amerykańskie na funty brytyjskie według kursów na żywo: dzisiejszy kurs USD/GBP, darmowy kalkulator, tabele kwot i co porusza funtem.",
+        "description": "Przelicz dolary amerykańskie na funty brytyjskie według kursów orientacyjnych: dzisiejszy kurs USD/GBP, darmowy kalkulator, tabele kwot i co porusza funtem.",
         "h1": "USD na GBP — przelicz dolary amerykańskie na funty brytyjskie",
         "intro": [
             "Kurs dolara do funta, noszący przydomek „cable” od transatlantyckiego kabla telegraficznego, który po raz pierwszy przeniósł go w latach 60. XIX wieku, należy do najstarszych nieprzerwanie notowanych kursów wymiany na świecie. Dziś odzwierciedla lukę stóp między Fed a Bankiem Anglii, brytyjską inflację oraz stan handlu i finansów publicznych Wielkiej Brytanii.",
@@ -57,7 +56,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → JPY ─────────────────────────
     "USD-JPY": {
         "title": "USD na JPY — dzisiejszy kurs dolara i jena, darmowy przelicznik i tabele",
-        "description": "Przelicz dolary amerykańskie na jeny według kursów na żywo: dzisiejszy kurs USD/JPY, darmowy kalkulator, tabele kwot i co porusza jenem.",
+        "description": "Przelicz dolary amerykańskie na jeny według kursów orientacyjnych: dzisiejszy kurs USD/JPY, darmowy kalkulator, tabele kwot i co porusza jenem.",
         "h1": "USD na JPY — przelicz dolary amerykańskie na jeny japońskie",
         "intro": [
             "USD/JPY to druga najczęściej handlowana para świata i klasyczny barometr luki stóp procentowych między Stanami Zjednoczonymi a Japonią. Ponieważ japońskie stopy przez dekady siedziały blisko zera, jen stał się ulubioną walutą finansowania świata — słabnie, gdy rynki są pewne siebie, i gwałtownie mocnieje, gdy kryzysy domykają te pozycje.",
@@ -73,7 +72,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → CNY ─────────────────────────
     "USD-CNY": {
         "title": "USD na CNY — kurs dolara do juana, przelicznik online i tabele kwot",
-        "description": "Przelicz dolary amerykańskie na juany według kursów na żywo: dzisiejszy kurs USD/CNY, darmowy kalkulator, tabele kwot i jak działa zarządzany kurs.",
+        "description": "Przelicz dolary amerykańskie na juany według kursów orientacyjnych: dzisiejszy kurs USD/CNY, darmowy kalkulator, tabele kwot i jak działa zarządzany kurs.",
         "h1": "USD na CNY — przelicz dolary amerykańskie na juany chińskie",
         "intro": [
             "Kurs dolara do juana to największa para walutowa zarządzana przez bank centralny. Każdego ranka Ludowy Bank Chin ustala dzienny kurs centralny (fixing), a kurs krajowy (CNY) może poruszać się tylko w pasie wokół niego — dlatego USD/CNY porusza się z dnia na dzień znacznie mniej, niż sugerowałaby jego waga gospodarcza.",
@@ -89,7 +88,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → INR ─────────────────────────
     "USD-INR": {
         "title": "USD na INR — dzisiejszy kurs, darmowy przelicznik i tabele przekazów",
-        "description": "Przelicz dolary amerykańskie na rupie indyjskie według kursów na żywo: dzisiejszy kurs USD/INR, darmowy kalkulator, tabele kwot i co porusza rupią.",
+        "description": "Przelicz dolary amerykańskie na rupie indyjskie według kursów orientacyjnych: dzisiejszy kurs USD/INR, darmowy kalkulator, tabele kwot i co porusza rupią.",
         "h1": "USD na INR — przelicz dolary amerykańskie na rupie indyjskie",
         "intro": [
             "USD/INR to jeden z najważniejszych korytarzy przekazowych świata — Indie otrzymują więcej przekazów niż jakikolwiek inny kraj — i mocno handlowana para rynku wschodzącego. Bank Rezerw Indii zarządza zmiennością, nie poziomem: wygładza ostre ruchy rezerwami, ale pozwala rupii znaleźć długoterminowy trend.",
@@ -105,7 +104,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → CAD ─────────────────────────
     "USD-CAD": {
         "title": "USD na CAD — kurs dolara do loonie, przelicznik i tabele kwot",
-        "description": "Przelicz dolary amerykańskie na dolary kanadyjskie według kursów na żywo: dzisiejszy kurs USD/CAD, kalkulator, tabele kwot i co porusza loonie.",
+        "description": "Przelicz dolary amerykańskie na dolary kanadyjskie według kursów orientacyjnych: dzisiejszy kurs USD/CAD, kalkulator, tabele kwot i co porusza loonie.",
         "h1": "USD na CAD — przelicz dolary amerykańskie na dolary kanadyjskie",
         "intro": [
             "USD/CAD — „loonie” — to para z czołowej piątki świata, oparta na jednej z największych relacji handlowych na Ziemi. Kanada wysyła około trzech czwartych eksportu do Stanów Zjednoczonych, więc para handluje mocno na amerykańskim wzroście, cenach energii (Kanada to ważny eksporter ropy) i luce stóp między Fed a Bankiem Kanady.",
@@ -121,7 +120,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → AUD ─────────────────────────
     "USD-AUD": {
         "title": "USD na AUD — kurs dolara australijskiego dziś, przelicznik i tabele kwot",
-        "description": "Przelicz dolary amerykańskie na dolary australijskie według kursów na żywo: dzisiejszy kurs USD/AUD, kalkulator, tabele kwot i co porusza Aussie.",
+        "description": "Przelicz dolary amerykańskie na dolary australijskie według kursów orientacyjnych: dzisiejszy kurs USD/AUD, kalkulator, tabele kwot i co porusza Aussie.",
         "h1": "USD na AUD — przelicz dolary amerykańskie na dolary australijskie",
         "intro": [
             "Dolar australijski to klasyczna waluta surowcowa: jego losy śledzą eksport rudy żelaza, węgla i gazu, a przede wszystkim chiński popyt na te towary. USD/AUD jest dlatego jednym z najczystszych wskaźników czasu rzeczywistego globalnego apetytu na ryzyko — Aussie mocnieje, gdy światowy handel pędzi, i słabnie w epizodach ucieczki od ryzyka.",
@@ -137,7 +136,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → CHF ─────────────────────────
     "USD-CHF": {
         "title": "USD na CHF — kurs dolara do franka, darmowy przelicznik i tabele",
-        "description": "Przelicz dolary amerykańskie na franki szwajcarskie według kursów na żywo: dzisiejszy kurs USD/CHF, kalkulator, tabele kwot i co porusza frankiem.",
+        "description": "Przelicz dolary amerykańskie na franki szwajcarskie według kursów orientacyjnych: dzisiejszy kurs USD/CHF, kalkulator, tabele kwot i co porusza frankiem.",
         "h1": "USD na CHF — przelicz dolary amerykańskie na franki szwajcarskie",
         "intro": [
             "Frank szwajcarski to najlepsza bezpieczna przystań świata: gdy wybucha wojna, stres bankowy albo panika rynkowa, pieniądze płyną do Szwajcarii, a CHF mocnieje. USD/CHF dlatego zwykle spada w globalnych kryzysach, nawet gdy sam dolar jest schronieniem — frank jest po prostu silniejszą osłoną.",
@@ -153,23 +152,23 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → MXN ─────────────────────────
     "USD-MXN": {
         "title": "USD na MXN — dzisiejszy kurs peso, darmowy przelicznik i tabele kwot",
-        "description": "Przelicz dolary amerykańskie na peso meksykańskie według kursów na żywo: dzisiejszy kurs USD/MXN, kalkulator, tabele kwot i co porusza peso.",
+        "description": "Przelicz dolary amerykańskie na peso meksykańskie według kursów orientacyjnych: dzisiejszy kurs USD/MXN, kalkulator, tabele kwot i co porusza peso.",
         "h1": "USD na MXN — przelicz dolary amerykańskie na peso meksykańskie",
         "intro": [
             "USD/MXN to najbardziej handlowana para rynku wschodzącego w obu Amerykach i jedna z najbardziej płynnych na świecie. Peso reaguje na wszystko, co porusza gospodarką USA — politykę handlową, wzrost, lukę stóp między Fed a Banxico — do tego ceny ropy i ogromny korytarz przekazowy ze Stanów Zjednoczonych.",
-            "Ponieważ para jest tak płynna, szybko reaguje na globalne nastroje ryzyka: to klasyczny cel carry trade, który mocnieje na spokojnych rynkach i raptownie spada w panikach. Dla podróżnych i nadawców przekazów marże 3–6 procent są częste na lotniskach — kurs średni poniżej to punkt odniesienia do porównań.",
+            "Ponieważ para jest tak płynna, szybko reaguje na globalne nastroje ryzyka i może mocno się poruszać w okresach napięcia. Koszty wymiany na lotnisku i przekazów zależą od dostawcy oraz transakcji; porównuj łączny koszt i kwotę otrzymaną przez odbiorcę.",
         ],
         "faq": [
             ("Dlaczego USD/MXN jest tak zmienny?",
              "Wysokie stopy w Meksyku przyciągają krótkoterminowy pieniądz carry, który w stresie szybko ucieka; peso to też aktywo referencyjne całego handlu i politycznych wieści między USA a Meksykiem. Razem to czyni je płynnym, ale nerwowym — duże ruchy dzienne są normą, nie usterką."),
-            ("Jaki jest najtańszy sposób przesłania dolarów do Meksyku?",
-             "Wyspecjalizowane usługi przekazowe regularnie biją banki i punkty transferów gotówkowych na tym korytarzu. Porównuj dostarczoną kwotę z kursem średnim: przy przekazie 300 dolarów różnica między uczciwą ofertą a marżą 5 procent może równać się całemu dziennemu zarobkowi na miejscu."),
+            ('Jak porównać koszt wysłania dolarów do Meksyku?',
+             "Koszty zależą od dostawcy i warunków przekazu. Porównuj kwotę otrzymaną przez odbiorcę, uwzględniając opłaty i zastosowany kurs, a przed wyborem sprawdź wszystkie warunki."),
         ],
     },
     # ───────────────────────── USD → PHP ─────────────────────────
     "USD-PHP": {
         "title": "USD na PHP — kurs dolara do peso filipińskiego, przelicznik i tabele",
-        "description": "Przelicz dolary amerykańskie na peso filipińskie według kursów na żywo: dzisiejszy kurs USD/PHP, kalkulator, tabele kwot i co porusza peso.",
+        "description": "Przelicz dolary amerykańskie na peso filipińskie według kursów orientacyjnych: dzisiejszy kurs USD/PHP, kalkulator, tabele kwot i co porusza peso.",
         "h1": "USD na PHP — przelicz dolary amerykańskie na peso filipińskie",
         "intro": [
             "Peso filipińskie trzymają jeden z największych strumieni przekazów na świecie: miliony Filipińczyków pracujących za granicą wysyłają pieniądze do domu, a te napływy dolarów to filar gospodarki. USD/PHP handluje odpowiednio na globalnym apetycie na ryzyko, cenach ropy (Filipiny to netto importer) i polityce Bangko Sentral ng Pilipinas.",
@@ -185,10 +184,10 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → GBP ────────────────────────
     "EUR-GBP": {
         "title": "EUR na GBP — dzisiejszy kurs euro do funta, darmowy przelicznik i tabele",
-        "description": "Przelicz euro na funty brytyjskie według kursów na żywo: dzisiejszy kurs EUR/GBP, darmowy kalkulator, tabele kwot i co porusza tą parą.",
+        "description": "Przelicz euro na funty brytyjskie według kursów orientacyjnych: dzisiejszy kurs EUR/GBP, darmowy kalkulator, tabele kwot i co porusza tą parą.",
         "h1": "EUR na GBP — przelicz euro na funty brytyjskie",
         "intro": [
-            "EUR/GBP to klasyczny kros europejski: dwie gospodarki, które wysyłają do siebie około połowy handlu, rozdzielone tylko granicą walutową. Ponieważ obie to rozwinięte, niskoinflacyjne waluty, para porusza się znacznie mniej niż krosy dolarowe — to naprawdę zakład na względne losy strefy euro i Wielkiej Brytanii.",
+            "EUR/GBP to klasyczny kros europejski łączący strefę euro i Wielką Brytanię. Ich powiązania handlowe są istotne, ale udział zależy od przyjętej miary. Ponieważ obie to rozwinięte, niskoinflacyjne waluty, para porusza się znacznie mniej niż krosy dolarowe — to naprawdę zakład na względne losy strefy euro i Wielkiej Brytanii.",
             "Luka stóp między EBC a Bankiem Anglii napędza większość trendu, a brytyjskie wieści polityczne i fiskalne dają skoki. Dla pracowników za kanałem, emerytów i firm stabilność pary sprawia, że drobne różnice kursowe znaczą jeszcze więcej: marża 1 procent to duża część całego rocznego ruchu.",
         ],
         "faq": [
@@ -201,7 +200,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → CHF ────────────────────────
     "EUR-CHF": {
         "title": "EUR na CHF — kurs euro do franka szwajcarskiego, przelicznik i tabele",
-        "description": "Przelicz euro na franki szwajcarskie według kursów na żywo: dzisiejszy kurs EUR/CHF, darmowy kalkulator, tabele kwot i rola SNB przy tej parze.",
+        "description": "Przelicz euro na franki szwajcarskie według kursów orientacyjnych: dzisiejszy kurs EUR/CHF, darmowy kalkulator, tabele kwot i rola SNB przy tej parze.",
         "h1": "EUR na CHF — przelicz euro na franki szwajcarskie",
         "intro": [
             "EUR/CHF to europejski papier lakmusowy bezpiecznej przystani: gdy rośnie stres w strefie euro — kryzys zadłużeniowy 2011 roku, strach bankowy, wojna na kontynencie — pieniądze płyną przez szwajcarską granicę, a para spada. Szwajcarski Bank Narodowy patrzy na ten kurs uważniej niż na żaden inny i wielokrotnie interweniował, by frank nie zdusił szwajcarskiego eksportu.",
@@ -217,7 +216,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → PLN ────────────────────────
     "EUR-PLN": {
         "title": "EUR na PLN — dzisiejszy kurs euro do złotego, darmowy przelicznik i tabele",
-        "description": "Przelicz euro na złote według kursów na żywo: dzisiejszy kurs EUR/PLN, darmowy kalkulator, tabele popularnych kwot i co porusza złotym.",
+        "description": "Przelicz euro na złote według kursów orientacyjnych: dzisiejszy kurs EUR/PLN, darmowy kalkulator, tabele popularnych kwot i co porusza złotym.",
         "h1": "EUR na PLN — przelicz euro na złote polskie",
         "intro": [
             "Polska to szósta gospodarka UE, która wciąż używa własnej waluty, a złoty jest najbardziej handlowaną spośród walut unijnych spoza strefy euro. EUR/PLN handluje na luce stóp z Narodowym Bankiem Polskim, na funduszach UE płynących na wschód, na niemieckich zamówieniach dla polskiego przemysłu i na geopolitycznym ryzyku regionu.",
@@ -233,7 +232,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── GBP → JPY ────────────────────────
     "GBP-JPY": {
         "title": "GBP na JPY — kurs funta do jena, darmowy przelicznik i tabele kwot",
-        "description": "Przelicz funty brytyjskie na jeny według kursów na żywo: dzisiejszy kurs GBP/JPY, darmowy kalkulator, tabele kwot i co porusza tą zmienną parą.",
+        "description": "Przelicz funty brytyjskie na jeny według kursów orientacyjnych: dzisiejszy kurs GBP/JPY, darmowy kalkulator, tabele kwot i co porusza tą zmienną parą.",
         "h1": "GBP na JPY — przelicz funty brytyjskie na jeny japońskie",
         "intro": [
             "GBP/JPY — dawni traderzy nazywali go „bestią” albo „smokiem” — to jedna z najbardziej zmiennych głównych par. Nakłada na siebie dwa silniki ryzyka: wrażliwość sterlinga na brytyjskie wieści polityczne i fiskalne oraz rolę jena jako waluty finansowania świata, która sprawia, że para ostro buja przy każdej odmianie nastrojów.",
@@ -249,7 +248,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── AUD → JPY ────────────────────────
     "AUD-JPY": {
         "title": "AUD na JPY — kurs dolara australijskiego do jena, przelicznik i tabele",
-        "description": "Przelicz dolary australijskie na jeny według kursów na żywo: dzisiejszy kurs AUD/JPY, kalkulator, tabele kwot i co porusza tym barometrem ryzyka.",
+        "description": "Przelicz dolary australijskie na jeny według kursów orientacyjnych: dzisiejszy kurs AUD/JPY, kalkulator, tabele kwot i co porusza tym barometrem ryzyka.",
         "h1": "AUD na JPY — przelicz dolary australijskie na jeny japońskie",
         "intro": [
             "AUD/JPY to najczystszy barometr ryzyka na rynku walutowym. Dolar australijski reprezentuje globalny wzrost i popyt surowcowy — przede wszystkim chiński popyt przemysłowy — podczas gdy jen reprezentuje bezpieczeństwo. Gdy światowa gospodarka się rozpędza, para wspina się; gdy przychodzi panika, spada szybciej niż niemal każdy inny główny kros.",

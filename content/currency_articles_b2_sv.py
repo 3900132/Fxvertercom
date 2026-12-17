@@ -216,7 +216,7 @@ ARTICLES_B2["KWD"] = {
 ARTICLES_B2["KZT"] = {
     "sections": [
         ("h", "En kort historia om den kazakiska tengen"),
-        ("p", "Kazakstan var den första centralasiatiska sovjetrepubliken att lansera en egen valuta, med tengen den 15 november 1993 som ersättning för den ryska rubeln. Namnet delar en uråldrig turkisk rot med det ryska ordet för pengar självt — en påminnelse om hur djupa regionens handelstraditioner är."),
+        ("p", "Kazakstan införde tengen den 15 november 1993 för att ersätta den ryska rubeln."),
         ("p", "Tengens första två decennier sammanföll med en oljeboom: Kazakstan växte till en av världens betydande råoljeexportörer, nationalbanken samlade reserver, och i flera år handlades tengen i styrda intervall mot dollarn. Oljepriskraschen 2014–2015 satte punkt för det: efter en devalvering släpptes tengen flytande i augusti 2015 och centralbanken gick över till inflationsmål."),
         ("p", "De senaste åren har varit oroliga — oroligheterna i januari 2022, spillovereffekterna av kriget i Ukraina och en inflationschock som tvingade nationalbanken att höja kraftfullt. Genom allt detta har tengen förblivit regionens mest likvida valuta, med en fungerande marknad och djupa reserver bakom sig."),
         ("h", "Vad påverkar KZT:s växelkurs"),
@@ -237,7 +237,7 @@ ARTICLES_B2["KZT"] = {
         ("Varför föll tengen så kraftigt 2015?",
          "Fallande oljepriser skar av landets dollarintäkter, och att försvara den gamla kopplingen blev ohållbart. Efter en devalvering lät centralbanken marknaden sätta kursen och gick över till inflationsmål."),
         ("När infördes tengen?",
-         "Den 15 november 1993, som ersättning för den ryska rubeln — Kazakstan var den första centralasiatiska forna sovjetrepubliken att ge ut en egen valuta."),
+         "Den 15 november 1993, som ersättning för den ryska rubeln."),
     ],
 }
 

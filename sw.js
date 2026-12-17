@@ -5,7 +5,7 @@
      falls back to the last cached response so the last known rates stay
      available offline
 */
-const CACHE = 'fxcc-v10';
+const CACHE = 'fxcc-v12';
 const CORE = [
   './',
   './manifest.webmanifest',

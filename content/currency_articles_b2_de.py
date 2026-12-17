@@ -189,7 +189,7 @@ ARTICLES_B2["LKR"] = {
 ARTICLES_B2["KZT"] = {
     "sections": [
         ("h", "Eine kurze Geschichte des kasachischen Tenge"),
-        ("p", "Kasachstan war die erste zentralasiatische Republik der ehemaligen Sowjetunion, die eine eigene Währung einführte: den Tenge am 15. November 1993, als Ersatz für den russischen Rubel. Der Name teilt eine alte turksprachige Wurzel mit dem russischen Wort für Geld selbst — ein Hinweis darauf, wie tief die Handelstraditionen der Region reichen."),
+        ("p", "Kasachstan führte am 15. November 1993 den Tenge ein, um den russischen Rubel zu ersetzen. Der Name geht auf eine alte türkische Wurzel zurück, die mit Begriffen für Geld und Gewicht verbunden ist."),
         ("p", "Die ersten zwei Jahrzehnte des Tenge fielen in den Ölboom: Kasachstan wuchs zu einem der bedeutenden Rohölexporteure der Welt, die Nationalbank häufte Reserven, und jahrelang handelte der Tenge in gesteuerten Bändern gegenüber dem Dollar. Der Ölpreiseinbruch 2014–2015 beendete das: Nach einer Abwertung wurde der Tenge im August 2015 freigegeben, und die Zentralbank wechselte zur Inflationssteuerung."),
         ("p", "Die letzten Jahre waren turbulent — die zivilen Unruhen im Januar 2022, das Überschwappen des Kriegs in der Ukraine und ein Inflationsschub, der die Nationalbank zu kräftigen Zinserhöhungen zwang. Durch all das blieb der Tenge die liquideste Währung der Region, mit einem funktionierenden Markt und tiefen Reserven dahinter."),
         ("h", "Was den KZT-Wechselkurs bewegt"),
@@ -210,7 +210,7 @@ ARTICLES_B2["KZT"] = {
         ("Warum ist der Tenge 2015 so stark gefallen?",
          "Fallende Ölpreise verringerten die Dollarerlöse des Landes, und die Verteidigung der alten Kopplung wurde unhaltbar. Nach einer Abwertung ließ die Zentralbank den Markt den Kurs setzen und wechselte zur Inflationssteuerung."),
         ("Wann wurde der Tenge eingeführt?",
-         "Am 15. November 1993 als Ersatz für den russischen Rubel — Kasachstan war die erste zentralasiatische Ex-Sowjetrepublik mit einer eigenen Währung."),
+         "Am 15. November 1993 als Ersatz für den russischen Rubel."),
     ],
 }
 

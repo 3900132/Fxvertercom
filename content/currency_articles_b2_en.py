@@ -24,7 +24,7 @@ ARTICLES_B2["UAH"] = {
         ("li", "IMF programs and reserves: international financing and the level of foreign reserves underpin confidence in the hryvnia"),
         ("li", "Trade and remittances: exports of grain, metals and food offset imports of fuel and energy, while transfers from Ukrainian workers — especially in the EU — supply hard currency"),
         ("h", "The Ukrainian Hryvnia in practice"),
-        ("p", "Inside Ukraine, cards and phone payments are common even at small merchants, and ATMs work reliably in cities, though networks can fail during power outages — cash is the backup everyone keeps. Bring dollars or euros in clean notes to exchange at licensed desks if needed, and always pay in hryvnia: a merchant quoting dollars is doing you no favors."),
+        ("p", "Inside Ukraine, card and phone payments are common in cities, though networks can be disrupted during power outages and cash may be useful as a backup. Travelers should check current National Bank of Ukraine guidance and local payment conditions before departure. If exchanging cash, use licensed providers and compare the quoted rate and fees."),
         ("p", "The hryvnia is a practically closed currency abroad. Outside Ukraine and a handful of neighboring exchange markets, few desks will quote it, so plan to spend or convert your cash before leaving the country. Check current National Bank rules before traveling, because limits on importing and exporting cash have changed repeatedly since 2022."),
         ("p", "For remittances, Ukraine has been one of Europe's largest recipients in recent years, with families receiving money from workers in Poland, Germany, the Czech Republic and beyond. Licensed transfer systems and banks dominate; compare the hryvnia amount received end to end, because fees and exchange margins differ widely. Businesses face National Bank settlement rules for trade payments, so export and import contracts need current regulatory advice rather than old templates."),
         ("h", "Popular Ukrainian Hryvnia conversions"),
@@ -84,7 +84,7 @@ ARTICLES_B2["KWD"] = {
         ("li", "Expat labor and outflows: most of the population are foreign workers, so wage repatriation is a constant outflow that the peg must absorb"),
         ("h", "The Kuwaiti Dinar in practice"),
         ("p", "Kuwait is a card-first country with a high cost of living, and cash still helps at markets and small eateries. For visitors the practical trick is the same as anywhere pegged: there is no favorable day to convert dollars, so focus on minimizing fees rather than timing the market."),
-        ("p", "The dinar is nearly impossible to exchange outside Kuwait — even regional desks stock it reluctantly — so convert your cash before departure. For the millions of expatriates working in Kuwait, the country is one of the world's largest remittance senders relative to its size: corridors to India, the Philippines, Egypt and Bangladesh are enormous, and the difference between providers' KWD margins is genuinely significant on a monthly salary."),
+        ("p", "The dinar's availability outside Kuwait depends on the destination and provider; some desks may handle it, while others do not quote or stock it. Check with banks or licensed exchange providers where you plan to travel, and ask about buy-back terms before converting a large amount. Kuwait has substantial expatriate communities and remittance activity; corridors to India, the Philippines, Egypt and Bangladesh are important, but rankings and provider pricing vary by source, period, amount and payment method."),
         ("h", "Popular Kuwaiti Dinar conversions"),
         ("p", "USD/KWD is the reference pair even though the peg runs through a basket, and it is the rate every expat salary is mentally divided by. INR/KWD is the single largest remittance corridor, with PHP/KWD, EGP/KWD and BDT/KWD close behind. GBP/KWD and EUR/KWD matter for Western expatriates and businesses."),
     ],
@@ -94,7 +94,7 @@ ARTICLES_B2["KWD"] = {
         ("Is the Kuwaiti Dinar pegged to the US dollar?",
          "Not directly anymore. It was dollar-pegged from 2003 to 2007, then moved to an undisclosed currency basket. The composition is secret, but most analysts assume the dollar dominates it."),
         ("Can I exchange Kuwaiti dinars abroad?",
-         "Very difficult. Few currency desks outside Kuwait stock dinars. Exchange leftover cash at a Kuwaiti bank or exchange house before you leave the country."),
+         "Availability varies by destination and provider. Check with a bank or licensed exchange provider before relying on an exchange abroad, and ask about fees and buy-back terms. You can also ask local providers in Kuwait about converting leftover cash before departure."),
     ],
 }
 
@@ -189,7 +189,7 @@ ARTICLES_B2["LKR"] = {
 ARTICLES_B2["KZT"] = {
     "sections": [
         ("h", "A short history of the Kazakhstani Tenge"),
-        ("p", "Kazakhstan was the first Central Asian republic of the former Soviet Union to launch its own currency, introducing the tenge on 15 November 1993 to replace the Russian ruble. The name shares an ancient Turkic root with the Russian word for money itself — a reminder of how deep the region's trading traditions run."),
+        ("p", "Kazakhstan introduced the tenge on 15 November 1993, replacing the Russian ruble after independence. The Kyrgyz som had already been introduced earlier that year, so the tenge was not the first national currency issued by a Central Asian former Soviet republic. The name shares an ancient Turkic root with the Russian word for money itself — a reminder of how deep the region's trading traditions run."),
         ("p", "The tenge's first two decades coincided with an oil boom: Kazakhstan grew into one of the world's significant crude exporters, the National Bank accumulated reserves, and for years the tenge traded in managed ranges against the dollar. The 2014–2015 oil-price collapse ended that: after a devaluation, the tenge was floated in August 2015 and the central bank moved to inflation targeting."),
         ("p", "Recent years have been turbulent — the January 2022 civil unrest, the spillover from the war in Ukraine, and an inflation spike that forced the National Bank to hike aggressively. Through it all, the tenge has remained the region's most liquid currency, with a functioning market and deep reserves behind it."),
         ("h", "What moves the KZT exchange rate"),
@@ -210,7 +210,7 @@ ARTICLES_B2["KZT"] = {
         ("Why did the tenge fall so sharply in 2015?",
          "Falling oil prices cut the country's dollar income, and defending the old peg became unsustainable. After a devaluation the central bank let the market set the rate and switched to inflation targeting."),
         ("When was the tenge introduced?",
-         "On 15 November 1993, replacing the Russian ruble — Kazakhstan was the first Central Asian former Soviet republic to issue its own currency."),
+         "On 15 November 1993, replacing the Russian ruble. The Kyrgyz som was introduced earlier in 1993."),
     ],
 }
 

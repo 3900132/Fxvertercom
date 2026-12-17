@@ -189,7 +189,7 @@ ARTICLES_B2["LKR"] = {
 ARTICLES_B2["KZT"] = {
     "sections": [
         ("h", "Uma breve história do tenge do Cazaquistão"),
-        ("p", "O Cazaquistão foi a primeira república da Ásia Central da antiga União Soviética a lançar moeda própria, introduzindo o tenge em 15 de novembro de 1993 para substituir o rublo russo. O nome compartilha uma raiz túrquica antiga com a própria palavra russa para dinheiro — um lembrete de quão profundas são as tradições comerciais da região."),
+        ("p", "O Cazaquistão introduziu o tenge em 15 de novembro de 1993 para substituir o rublo russo."),
         ("p", "As duas primeiras décadas do tenge coincidiram com um boom do petróleo: o Cazaquistão cresceu até se tornar um dos exportadores de cru relevantes do mundo, o Banco Nacional acumulou reservas, e por anos o tenge negociou em faixas administradas contra o dólar. O desabamento do preço do petróleo em 2014–2015 acabou com isso: após uma desvalorização, o tenge foi flutuado em agosto de 2015, e o banco central migrou para o regime de metas de inflação."),
         ("p", "Os anos recentes foram turbulentos — os distúrbios civis de janeiro de 2022, o transbordamento da guerra na Ucrânia e um pico de inflação que forçou o Banco Nacional a elevar os juros com agressividade. Atravessando tudo isso, o tenge permaneceu a moeda mais líquida da região, com um mercado funcional e reservas profundas por trás."),
         ("h", "O que move a taxa de câmbio do KZT"),
@@ -210,7 +210,7 @@ ARTICLES_B2["KZT"] = {
         ("Por que o tenge caiu tão forte em 2015?",
          "A queda do preço do petróleo cortou a renda em dólares do país, e defender a antiga paridade virou insustentável. Depois de uma desvalorização, o banco central deixou o mercado definir a taxa e migrou para as metas de inflação."),
         ("Quando o tenge foi introduzido?",
-         "Em 15 de novembro de 1993, substituindo o rublo russo — o Cazaquistão foi a primeira ex-república soviética da Ásia Central a emitir moeda própria."),
+         "Em 15 de novembro de 1993, para substituir o rublo russo."),
     ],
 }
 

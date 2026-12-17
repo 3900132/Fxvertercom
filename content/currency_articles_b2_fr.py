@@ -189,7 +189,7 @@ ARTICLES_B2["LKR"] = {
 ARTICLES_B2["KZT"] = {
     "sections": [
         ("h", "Petite histoire du tenge kazakh"),
-        ("p", "Le Kazakhstan a été la première république d'Asie centrale de l'ex-URSS à lancer sa propre monnaie, en introduisant le tenge le 15 novembre 1993 pour remplacer le rouble russe. Le nom partage une racine turque ancienne avec le mot russe désignant l'argent lui-même — un rappel de la profondeur des traditions commerciales de la région."),
+        ("p", "Le Kazakhstan a introduit le tenge le 15 novembre 1993 pour remplacer le rouble russe. Son nom remonte à une ancienne racine turcique associée à l'argent et au poids."),
         ("p", "Les deux premières décennies du tenge ont coïncidé avec un boom pétrolier : le Kazakhstan est devenu l'un des exportateurs de brut significatifs de la planète, la Banque nationale a accumulé des réserves, et pendant des années le tenge a évolué dans des fourchettes administrées face au dollar. L'effondrement des prix du pétrole de 2014–2015 y a mis fin : après une dévaluation, le tenge a flotté en août 2015 et la banque centrale est passée au ciblage d'inflation."),
         ("p", "Les années récentes ont été turbulentes — les troubles civils de janvier 2022, les retombées de la guerre en Ukraine et un pic d'inflation qui a forcé la Banque nationale à relever agressivement ses taux. À travers tout cela, le tenge est resté la monnaie la plus liquide de la région, avec un marché qui fonctionne et de profondes réserves derrière lui."),
         ("h", "Ce qui fait bouger le taux de change du KZT"),
@@ -210,7 +210,7 @@ ARTICLES_B2["KZT"] = {
         ("Pourquoi le tenge a-t-il autant chuté en 2015 ?",
          "La chute des prix du pétrole a réduit les revenus en dollars du pays, et la défense de l'ancrage est devenue insoutenable. Après une dévaluation, la banque centrale a laissé le marché fixer le taux et est passée au ciblage d'inflation."),
         ("Quand le tenge a-t-il été introduit ?",
-         "Le 15 novembre 1993, en remplacement du rouble russe — le Kazakhstan était la première république d'Asie centrale ex-soviétique à émettre sa propre monnaie."),
+         "Le 15 novembre 1993, pour remplacer le rouble russe."),
     ],
 }
 

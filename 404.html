@@ -18,8 +18,6 @@ body{background:var(--bg);color:var(--text);min-height:100vh;display:flex;align-
 a.btn{display:inline-block;background:var(--teal);border:none;border-radius:12px;padding:0.65rem 1.4rem;color:#fff;font-weight:700;text-decoration:none;font-size:0.9rem}
 a.home{display:block;margin-top:1rem;color:var(--muted);font-size:0.78rem;text-decoration:none}
 a.home:hover{color:var(--muted2)}
-.spin{display:inline-block;margin-right:0.4rem;animation:sp 1.1s linear infinite}
-@keyframes sp{to{transform:rotate(360deg)}}
 </style>
 <script>
 // Theme preference follows the rest of the site
@@ -31,61 +29,99 @@ a.home:hover{color:var(--muted2)}
 <body>
 <main class="card">
   <div class="code">404</div>
-  <p class="msg" id="msg">This page doesn't exist. Taking you to the converter…</p>
+  <p class="msg" id="msg">This page doesn't exist.</p>
   <a class="btn" id="btn" href="/">Open Fxverter</a>
   <a class="home" id="home" href="/">fxverter.com</a>
 </main>
 <script>
-// Localized one-liner + immediate redirect to the visitor's language home.
-// Any dead link (old bookmarks, search results, removed pages) lands here
-// instead of a broken placeholder page.
+// Unknown paths show a short notice, then return to the visitor's language home.
 (function () {
   var MSG = {
-    en:"This page doesn't exist. Taking you to the converter…",
-    tr:"Bu sayfa mevcut değil. Dönüştürücüye yönlendiriliyorsunuz…",
-    de:"Diese Seite existiert nicht. Sie werden zum Umrechner weitergeleitet…",
-    fr:"Cette page n'existe pas. Redirection vers le convertisseur…",
-    es:"Esta página no existe. Te llevamos al conversor…",
-    pt:"Esta página não existe. A levá-lo ao conversor…",
-    ru:"Такой страницы нет. Перенаправляем в конвертер…",
-    zh:"页面不存在，正在带你前往换算器…",
-    ja:"このページは存在しません。換算ツールへ移動します…",
-    ko:"페이지가 존재하지 않습니다. 환산기로 이동합니다…",
-    ar:"هذه الصفحة غير موجودة. جارٍ نقلك إلى المحوّل…",
-    hi:"यह पेज मौजूद नहीं है। आपको कन्वर्टर पर ले जाया जा रहा है…",
-    id:"Halaman ini tidak ada. Mengarahkan Anda ke konverter…",
-    ms:"Halaman ini tidak wujud. Mengarahkan anda ke penukar…",
-    tl:"Walang ganitong page. Dinadala ka na sa converter…",
-    it:"Questa pagina non esiste. Ti portiamo al convertitore…",
-    nl:"Deze pagina bestaat niet. Je wordt naar de omrekenner gebracht…",
-    pl:"Ta strona nie istnieje. Przenosimy Cię do przelicznika…",
-    uk:"Такої сторінки немає. Перенаправляємо у конвертер…",
-    sv:"Sidan finns inte. Du förs vidare till omvandlaren…",
-    th:"ไม่มีหน้านี้ในเว็บ กำลังพาคุณไปที่ตัวแปลงสกุลเงิน…",
-    lo:"ໜ້ານີ້ບໍ່ມີໃນເວັບ ກຳລັງພາທ່ານໄປຫາຕົວແປງສະກຸນເງິນ…",
-    vi:"Trang này không tồn tại. Đang đưa bạn đến công cụ quy đổi…",
-    el:"Η σελίδα δεν υπάρχει. Σας μεταφέρουμε στον μετατροπέα…",
-    bn:"পৃষ্ঠাটি নেই। আপনাকে কনভার্টারে নিয়ে যাওয়া হচ্ছে…",
-    fa:"این صفحه وجود ندارد. در حال انتقال به مبدل ارز…",
-    cs:"Tato stránka neexistuje. Přesměrováváme vás do převodníku…",
-    ro:"Pagina nu există. Vă ducem la convertor…",
-    da:"Siden findes ikke. Du føres videre til omregneren…"
+    en:"This page doesn't exist.",
+    tr:"Bu sayfa mevcut değil.",
+    de:"Diese Seite existiert nicht.",
+    fr:"Cette page n'existe pas.",
+    es:"Esta página no existe.",
+    pt:"Esta página não existe.",
+    ru:"Такой страницы нет.",
+    zh:"页面不存在。",
+    ja:"このページは存在しません。",
+    ko:"페이지가 존재하지 않습니다.",
+    ar:"هذه الصفحة غير موجودة.",
+    hi:"यह पेज मौजूद नहीं है।",
+    id:"Halaman ini tidak ada.",
+    ms:"Halaman ini tidak wujud.",
+    tl:"Walang ganitong page.",
+    it:"Questa pagina non esiste.",
+    nl:"Deze pagina bestaat niet.",
+    pl:"Ta strona nie istnieje.",
+    uk:"Такої сторінки немає.",
+    sv:"Sidan finns inte.",
+    th:"ไม่มีหน้านี้ในเว็บ",
+    lo:"ໜ້ານີ້ບໍ່ມີໃນເວັບ",
+    vi:"Trang này không tồn tại.",
+    el:"Η σελίδα δεν υπάρχει.",
+    bn:"পৃষ্ঠাটি নেই।",
+    fa:"این صفحه وجود ندارد.",
+    cs:"Tato stránka neexistuje.",
+    ro:"Pagina nu există.",
+    da:"Siden findes ikke."
   };
-  var raw = (navigator.language || 'en').split('-')[0].toLowerCase();
-  var code = raw === 'fil' ? 'tl' : raw;
+  var REDIRECT = {
+    en:"Returning to the homepage in 3 seconds…",
+    tr:"3 saniye içinde ana sayfaya dönülüyor…",
+    de:"Weiterleitung zur Startseite in 3 Sekunden…",
+    fr:"Retour à l’accueil dans 3 secondes…",
+    es:"Volverás al inicio en 3 segundos…",
+    pt:"A voltar à página inicial em 3 segundos…",
+    ru:"Через 3 секунды вы вернётесь на главную…",
+    zh:"3 秒后将返回首页…",
+    ja:"3秒後にホームページへ戻ります…",
+    ko:"3초 후 홈으로 이동합니다…",
+    ar:"ستعود إلى الصفحة الرئيسية خلال 3 ثوانٍ…",
+    hi:"3 सेकंड में होमपेज पर लौट रहे हैं…",
+    id:"Kembali ke beranda dalam 3 detik…",
+    ms:"Kembali ke laman utama dalam 3 saat…",
+    tl:"Babalik sa homepage sa loob ng 3 segundo…",
+    it:"Ritorno alla home tra 3 secondi…",
+    nl:"Over 3 seconden ga je terug naar de homepage…",
+    pl:"Za 3 sekundy nastąpi powrót na stronę główną…",
+    uk:"За 3 секунди ви повернетеся на головну…",
+    sv:"Du kommer tillbaka till startsidan om 3 sekunder…",
+    th:"กำลังกลับไปหน้าแรกใน 3 วินาที…",
+    lo:"ຈະກັບໄປໜ້າຫຼັກໃນ 3 ວິນາທີ…",
+    vi:"Bạn sẽ trở về trang chủ sau 3 giây…",
+    el:"Επιστροφή στην αρχική σελίδα σε 3 δευτερόλεπτα…",
+    bn:"৩ সেকেন্ডের মধ্যে হোমপেজে ফিরে যাবেন…",
+    fa:"تا ۳ ثانیه دیگر به صفحه اصلی بازمی‌گردید…",
+    cs:"Za 3 sekundy se vrátíte na hlavní stránku…",
+    ro:"Vei reveni la pagina principală în 3 secunde…",
+    da:"Du kommer tilbage til forsiden om 3 sekunder…"
+  };
+  var supported = 'en zh de fr es pt ja ko ru hi ar it th tr id ms tl nl pl uk sv vi el lo bn fa cs ro da'.split(' ');
+  var pathCode = location.pathname.split('/')[1].toLowerCase();
+  var code = supported.indexOf(pathCode) > -1 ? pathCode : '';
+  if (!code) {
+    try {
+      var saved = sessionStorage.getItem('fxLangUI');
+      if (saved && supported.indexOf(saved) > -1) code = saved;
+      else if (sessionStorage.getItem('fxLangDir')) code = 'en';
+    } catch (e) {}
+  }
+  if (!code) {
+    var raw = (navigator.language || 'en').split('-')[0].toLowerCase();
+    code = raw === 'fil' ? 'tl' : raw;
+  }
   var lang = MSG[code] ? code : 'en';
   document.documentElement.lang = lang;
   if (lang === 'ar' || lang === 'fa') document.documentElement.dir = 'rtl';
   var msg = document.getElementById('msg');
-  msg.textContent = MSG[lang];
-  // spin dot before the message
-  var s = document.createElement('span'); s.className = 'spin'; s.textContent = '💱';
-  msg.insertBefore(s, msg.firstChild);
+  msg.textContent = MSG[lang] + ' ' + REDIRECT[lang];
   var target = lang === 'en' ? '/' : '/' + lang + '/';
   document.getElementById('btn').href = target;
   document.getElementById('home').href = target;
   if (location.protocol.indexOf('http') === 0) {
-    setTimeout(function () { location.replace(location.origin + target); }, 300);
+    setTimeout(function () { location.replace(location.origin + target); }, 3000);
   }
 })();
 </script>

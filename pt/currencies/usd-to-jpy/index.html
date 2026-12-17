@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>USD para JPY — Taxa de câmbio, conversor e tabelas | Fxverter</title>
-<meta name="description" content="Converta dólares americanos em ienes japoneses com taxas ao vivo: a taxa de câmbio USD/JPY de hoje, uma calculadora gratuita, tabelas de valores e o que move o iene.">
+<meta name="description" content="Converta dólares americanos em ienes japoneses com taxas de referência: a taxa de câmbio USD/JPY de hoje, uma calculadora gratuita, tabelas de valores e o que move o iene.">
 <link rel="canonical" href="https://fxverter.com/pt/currencies/usd-to-jpy/">
 <link rel="alternate" hreflang="en" href="https://fxverter.com/currencies/usd-to-jpy/">
 <link rel="alternate" hreflang="zh" href="https://fxverter.com/zh/currencies/usd-to-jpy/">
@@ -44,7 +44,7 @@
 <meta property="og:site_name" content="Fxverter">
 <meta property="og:url" content="https://fxverter.com/pt/currencies/usd-to-jpy/">
 <meta property="og:title" content="USD para JPY — Taxa de câmbio, conversor e tabelas">
-<meta property="og:description" content="Converta dólares americanos em ienes japoneses com taxas ao vivo: a taxa de câmbio USD/JPY de hoje, uma calculadora gratuita, tabelas de valores e o que move o iene.">
+<meta property="og:description" content="Converta dólares americanos em ienes japoneses com taxas de referência: a taxa de câmbio USD/JPY de hoje, uma calculadora gratuita, tabelas de valores e o que move o iene.">
 <meta property="og:image" content="https://fxverter.com/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
@@ -54,18 +54,17 @@
   "@id": "https://fxverter.com/pt/currencies/usd-to-jpy/#page",
   "url": "https://fxverter.com/pt/currencies/usd-to-jpy/",
   "name": "USD para JPY — Taxa de câmbio, conversor e tabelas",
-  "description": "Converta dólares americanos em ienes japoneses com taxas ao vivo: a taxa de câmbio USD/JPY de hoje, uma calculadora gratuita, tabelas de valores e o que move o iene.",
+  "description": "Converta dólares americanos em ienes japoneses com taxas de referência: a taxa de câmbio USD/JPY de hoje, uma calculadora gratuita, tabelas de valores e o que move o iene.",
   "inLanguage": "pt",
-  "dateModified": "2026-11-01",
   "isPartOf": {"@type": "WebSite", "name": "Fxverter", "url": "https://fxverter.com/"},
   "about": [
-    {"@type": "Thing", "name": "US Dollar"},
-    {"@type": "Thing", "name": "Japanese Yen"}
+    {"@type": "Thing", "name": "Dólar americano"},
+    {"@type": "Thing", "name": "Iene japonês"}
   ]
 }
 </script>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Por que o iene às vezes cai tanto contra o dólar?", "acceptedAnswer": {"@type": "Answer", "text": "Principalmente por causa da diferença de juros. Quando os juros americanos estão altos e os japoneses seguem perto de zero, investidores vendem ienes para comprar ativos em dólares mais rentáveis — o carry trade. O iene pode deslizar por meses e depois saltar violentamente quando essas posições se desfazem."}}, {"@type": "Question", "name": "O governo japonês pode mudar a taxa USD/JPY?", "acceptedAnswer": {"@type": "Answer", "text": "Ele pode ir contra o mercado, não invertê-lo. O Japão já interveio comprando ou vendendo ienes quando os movimentos ficavam desordenados, às vezes com dezenas de bilhões de dólares em um único episódio. A intervenção suaviza o caminho; raramente muda a direção de longo prazo definida pelos fundamentos."}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Por que o iene às vezes cai tanto contra o dólar?", "acceptedAnswer": {"@type": "Answer", "text": "Principalmente por causa da diferença de juros. Em períodos em que os juros americanos superam os japoneses, alguns investidores vendem ienes para comprar ativos em dólares de maior rendimento — uma estratégia de carry trade. A rentabilidade e os movimentos do iene variam conforme os juros e as condições do mercado."}}, {"@type": "Question", "name": "O governo japonês pode mudar a taxa USD/JPY?", "acceptedAnswer": {"@type": "Answer", "text": "Ele pode ir contra o mercado, não invertê-lo. O Japão já interveio comprando ou vendendo ienes quando os movimentos ficavam desordenados, às vezes com dezenas de bilhões de dólares em um único episódio. A intervenção suaviza o caminho; raramente muda a direção de longo prazo definida pelos fundamentos."}}]}
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "← Fxverter — Conversor", "item": "https://fxverter.com/pt/"}, {"@type": "ListItem", "position": 2, "name": "Todas as moedas", "item": "https://fxverter.com/pt/currencies/"}, {"@type": "ListItem", "position": 3, "name": "USD to JPY"}]}
@@ -391,29 +390,29 @@ if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
     <div class="cur-flag" aria-hidden="true">🇺🇸🇯🇵</div>
     <div>
       <h1>USD para JPY — converter dólares americanos em ienes japoneses</h1>
-      <div class="sub" data-pf="USD" data-pt="JPY">US Dollar (USD) → Japanese Yen (JPY)</div>
+      <div class="sub" data-pf="USD" data-pt="JPY">Dólar americano (USD) → Iene japonês (JPY)</div>
     </div>
   </div>
-  <h2>Conversor ao vivo</h2>
+  <h2>Conversor pela taxa de referência</h2>
   <div class="ratebox">
     <input type="text" inputmode="decimal" id="amt" placeholder="Valor em USD" oninput="pairCalc(this.value)">
     <div class="out" id="out"></div>
     <div class="status" id="st">Buscando taxas…</div>
   </div>
-  <h2>Taxa de câmbio atual</h2>
-  <p class="updstamp" style="margin:-0.5rem 0 1.2rem">1 USD = 157.25 JPY · Taxa de referência de 2026-11-01. O conversor ao vivo acima busca sempre a taxa mais recente — as tabelas abaixo são um retrato do momento da geração, apenas para orientação.</p>
+  <h2>Taxa de câmbio de referência</h2>
+  <p class="updstamp" style="margin:-0.5rem 0 1.2rem">1 USD = 161.19 JPY · Taxa de referência de 2026-12-17. O conversor obtém uma taxa de um fornecedor de dados disponível; as tabelas abaixo são um retrato do momento da geração, apenas para orientação. · <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" rel="noopener">ECB</a> · <a href="https://frankfurter.dev/" rel="noopener">Frankfurter</a></p>
   <h2>Valores comuns: USD para JPY</h2>
-<table aria-label="USD to JPY"><thead><tr><th>USD</th><th class="r">JPY</th></tr></thead><tbody><tr><td>1.00 USD</td><td class="r">157.25 JPY</td></tr><tr><td>5.00 USD</td><td class="r">786.25 JPY</td></tr><tr><td>10.00 USD</td><td class="r">1,572 JPY</td></tr><tr><td>25.00 USD</td><td class="r">3,931 JPY</td></tr><tr><td>50.00 USD</td><td class="r">7,862 JPY</td></tr><tr><td>100.00 USD</td><td class="r">15,725 JPY</td></tr><tr><td>500.00 USD</td><td class="r">78,625 JPY</td></tr><tr><td>1,000 USD</td><td class="r">157,250 JPY</td></tr><tr><td>5,000 USD</td><td class="r">786,250 JPY</td></tr></tbody></table>
+<table aria-label="USD to JPY"><thead><tr><th>USD</th><th class="r">JPY</th></tr></thead><tbody><tr><td>1.00 USD</td><td class="r">161.19 JPY</td></tr><tr><td>5.00 USD</td><td class="r">805.95 JPY</td></tr><tr><td>10.00 USD</td><td class="r">1,612 JPY</td></tr><tr><td>25.00 USD</td><td class="r">4,030 JPY</td></tr><tr><td>50.00 USD</td><td class="r">8,060 JPY</td></tr><tr><td>100.00 USD</td><td class="r">16,119 JPY</td></tr><tr><td>500.00 USD</td><td class="r">80,595 JPY</td></tr><tr><td>1,000 USD</td><td class="r">161,190 JPY</td></tr><tr><td>5,000 USD</td><td class="r">805,950 JPY</td></tr></tbody></table>
 <h2>Valores comuns: JPY para USD</h2>
-<table aria-label="JPY to USD"><thead><tr><th>JPY</th><th class="r">USD</th></tr></thead><tbody><tr><td>1.00 JPY</td><td class="r">0.0064 USD</td></tr><tr><td>5.00 JPY</td><td class="r">0.0318 USD</td></tr><tr><td>10.00 JPY</td><td class="r">0.0636 USD</td></tr><tr><td>25.00 JPY</td><td class="r">0.1590 USD</td></tr><tr><td>50.00 JPY</td><td class="r">0.3180 USD</td></tr><tr><td>100.00 JPY</td><td class="r">0.6359 USD</td></tr><tr><td>500.00 JPY</td><td class="r">3.18 USD</td></tr><tr><td>1,000 JPY</td><td class="r">6.36 USD</td></tr><tr><td>5,000 JPY</td><td class="r">31.80 USD</td></tr></tbody></table>
-  <h2>Sobre a taxa de câmbio de US Dollar para Japanese Yen</h2>
+<table aria-label="JPY to USD"><thead><tr><th>JPY</th><th class="r">USD</th></tr></thead><tbody><tr><td>1.00 JPY</td><td class="r">0.0062 USD</td></tr><tr><td>5.00 JPY</td><td class="r">0.0310 USD</td></tr><tr><td>10.00 JPY</td><td class="r">0.0620 USD</td></tr><tr><td>25.00 JPY</td><td class="r">0.1551 USD</td></tr><tr><td>50.00 JPY</td><td class="r">0.3102 USD</td></tr><tr><td>100.00 JPY</td><td class="r">0.6204 USD</td></tr><tr><td>500.00 JPY</td><td class="r">3.10 USD</td></tr><tr><td>1,000 JPY</td><td class="r">6.20 USD</td></tr><tr><td>5,000 JPY</td><td class="r">31.02 USD</td></tr></tbody></table>
+  <h2>Sobre a taxa de câmbio de Dólar americano para Iene japonês</h2>
   <section class="cur-article" style="border-top:none;padding-top:0;margin-top:0.4rem">
   <p>USD/JPY é o segundo par de moedas mais negociado do mundo e o barômetro clássico da diferença de juros entre Estados Unidos e Japão. Como os juros japoneses ficaram perto de zero por décadas, o iene virou a moeda de financiamento favorita do mundo — ele se enfraquece quando os mercados estão confiantes e se fortalece com força quando as crises desmancham essas posições.</p>
 <p>O par também é observado de perto por causa das intervenções oficiais do Japão: o Ministério das Finanças já comprou ienes repetidamente quando ele caía demais, rápido demais. Conversões grandes valem ser conferidas contra a taxa média de mercado, porque as margens de varejo no JPY podem ser enganosamente largas.</p>
   </section>
   <section class="cur-article">
   <h2>Perguntas frequentes</h2>
-  <details><summary>Por que o iene às vezes cai tanto contra o dólar?</summary><p>Principalmente por causa da diferença de juros. Quando os juros americanos estão altos e os japoneses seguem perto de zero, investidores vendem ienes para comprar ativos em dólares mais rentáveis — o carry trade. O iene pode deslizar por meses e depois saltar violentamente quando essas posições se desfazem.</p></details>
+  <details><summary>Por que o iene às vezes cai tanto contra o dólar?</summary><p>Principalmente por causa da diferença de juros. Em períodos em que os juros americanos superam os japoneses, alguns investidores vendem ienes para comprar ativos em dólares de maior rendimento — uma estratégia de carry trade. A rentabilidade e os movimentos do iene variam conforme os juros e as condições do mercado.</p></details>
   <details><summary>O governo japonês pode mudar a taxa USD/JPY?</summary><p>Ele pode ir contra o mercado, não invertê-lo. O Japão já interveio comprando ou vendendo ienes quando os movimentos ficavam desordenados, às vezes com dezenas de bilhões de dólares em um único episódio. A intervenção suaviza o caminho; raramente muda a direção de longo prazo definida pelos fundamentos.</p></details>
   </section>
   <h2>Páginas de moedas</h2>
@@ -425,17 +424,6 @@ if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
 <p class="disc">Taxas referenciais de fontes públicas (BCE via Frankfurter, ExchangeRate-API), atualizadas diariamente — confirme com seu banco antes de transacionar. © 2026 Fxverter · Conversor · <a href="https://fxverter.com/pt/">Fxverter</a></p>
 <script>
 const PF = "USD", PT = "JPY";
-// localize the currency names in the subtitle via the browser's CLDR data —
-// the static English markup stays for crawlers (same policy as currency pages)
-try {
-  var sub = document.querySelector('.sub[data-pf]');
-  if (sub && window.Intl && Intl.DisplayNames) {
-    var DN = new Intl.DisplayNames([document.documentElement.lang || 'en'], {type: 'currency', fallback: 'code'});
-    var qf = sub.getAttribute('data-pf'), qt = sub.getAttribute('data-pt');
-    var fn = DN.of(qf), tn = DN.of(qt);
-    sub.textContent = (fn || qf) + ' (' + qf + ') \u2192 ' + (tn || qt) + ' (' + qt + ')';
-  }
-} catch (e) {}
 const NF = new Intl.NumberFormat(document.documentElement.lang || 'en', {maximumFractionDigits: 4});
 let RATE = null;
 function fmt(v){ try { return NF.format(v); } catch(e){ return String(v); } }
@@ -445,32 +433,38 @@ function pairCalc(v){
   if (!isFinite(a) || !RATE) { out.textContent = ''; return; }
   out.textContent = fmt(a) + ' ' + PF + ' = ' + fmt(a * RATE) + ' ' + PT;
 }
+function pairRateLoaded(v, provider, date){
+  RATE = v;
+  const st = document.getElementById('st');
+  st.textContent = "Taxas de refer\u00eancia carregadas" + ' · ' + provider + (date ? ' · ' + date : '');
+  const inp = document.getElementById('amt');
+  if (inp && inp.value) pairCalc(inp.value);
+}
 async function pairRate(){
   const st = document.getElementById('st');
   try {
     const r = await fetch('https://api.frankfurter.dev/v1/latest?from=' + PF + '&to=' + PT);
     const j = await r.json();
-    if (j && j.rates && j.rates[PT]) { RATE = j.rates[PT]; st.textContent = "Taxas de refer\u00eancia carregadas"; return; }
+    if (j && j.rates && j.rates[PT]) { pairRateLoaded(j.rates[PT], 'Frankfurter', j.date || ''); return; }
     throw 0;
   } catch(e) {
     try {
       const r2 = await fetch('https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/' + PF.toLowerCase() + '.min.json');
       const j2 = await r2.json();
       const v2 = j2 && j2[PF.toLowerCase()] && j2[PF.toLowerCase()][PT.toLowerCase()];
-      if (v2) { RATE = v2; st.textContent = "Taxas de refer\u00eancia carregadas"; return; }
+      if (v2) { pairRateLoaded(v2, 'Currency API', j2.date || ''); return; }
       throw 0;
     } catch(e2) {
       try {
         const r3 = await fetch('https://api.exchangerate-api.com/v4/latest/' + PF);
         const j3 = await r3.json();
         const v3 = j3 && j3.rates && j3.rates[PT];
-        if (v3) { RATE = v3; st.textContent = "Taxas de refer\u00eancia carregadas"; return; }
+        const date3 = j3 && j3.time_last_updated ? new Date(j3.time_last_updated * 1000).toISOString().slice(0, 10) : '';
+        if (v3) { pairRateLoaded(v3, 'ExchangeRate-API', date3); return; }
         throw 0;
       } catch(e3) { st.textContent = "Taxas temporariamente indispon\u00edveis \u2014 mostrando apenas o conversor."; }
     }
   }
-  const inp = document.getElementById('amt');
-  if (inp && inp.value) pairCalc(inp.value);
 }
 pairRate();
 </script>

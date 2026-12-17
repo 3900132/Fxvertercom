@@ -217,7 +217,7 @@ ARTICLES_B2["KWD"] = {
 ARTICLES_B2["KZT"] = {
     "sections": [
         ("h", "Krótka historia tenge kazachskiego"),
-        ("p", "Kazachstan był pierwszą republiką Azji Środkowej byłego ZSRR, która uruchomiła własną walutę, wprowadzając tenge 15 listopada 1993 roku w miejsce rubla rosyjskiego. Nazwa dzieli dawnego tureckiego rdzenia z rosyjskim słowem oznaczającym same pieniądze — przypominka, jak głębokie są tutejsze tradycje handlowe."),
+        ("p", "Kazachstan wprowadził tenge 15 listopada 1993 roku, zastępując nim rubla rosyjskiego."),
         ("p", "Pierwsze dwie dekady tenge zbiegły się z boomem naftowym: Kazachstan wyrosł na jednego ze znaczących światowych eksporterów ropy, Bank Narodowy gromadził rezerwy, a przez lata tenge handlowano w zarządzanych przedziałach wobec dolara. Koniec z tym przyniosło załamanie cen ropy w latach 2014–2015: po dewaluacji tenge uwolniono w sierpniu 2015 roku, a bank centralny przeszedł do targetowania inflacji."),
         ("p", "Ostatnie lata były burzliwe — zamieszki styczniowe 2022 roku, przelot skutków wojny w Ukrainie i skok inflacji, który zmusił Bank Narodowy do agresywnych podwyżek stóp. Przez wszystko tenge pozostaje najpłynniejszą walutą regionu, z działającym rynkiem i głębokimi rezerwami w tle."),
         ("h", "Co wpływa na kurs walutowy KZT"),
@@ -238,7 +238,7 @@ ARTICLES_B2["KZT"] = {
         ("Dlaczego tenge tak mocno spadło w 2015 roku?",
          "Spadające ceny ropy przecięły dolarowe dochody kraju, a obrona starego powiązania stała się nie do utrzymania. Po dewaluacji bank centralny pozwolił rynkowi wyznaczać kurs i przeszedł do targetowania inflacji."),
         ("Kiedy wprowadzono tenge?",
-         "15 listopada 1993 roku, w miejsce rubla rosyjskiego — Kazachstan był pierwszą byłą republiką radziecką w Azji Środkowej, która wydała własną walutę."),
+         "15 listopada 1993 roku, w miejsce rubla rosyjskiego."),
     ],
 }
 

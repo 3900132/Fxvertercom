@@ -216,7 +216,7 @@ ARTICLES_B2["KWD"] = {
 ARTICLES_B2["KZT"] = {
     "sections": [
         ("h", "Lược sử đồng tenge Kazakhstan"),
-        ("p", "Kazakhstan là nước cộng hòa Trung Á đầu tiên của Liên Xô cũ phát hành đồng tiền riêng, giới thiệu tenge ngày 15 tháng 11 năm 1993 để thay thế rúp Nga. Tên của nó chia sẻ một gốc Turkic cổ với chính từ chỉ tiền của tiếng Nga — một lời nhắc về độ sâu của truyền thống thương mại trong khu vực."),
+        ("p", "Kazakhstan đưa tenge vào lưu hành ngày 15 tháng 11 năm 1993 để thay thế đồng rúp Nga."),
         ("p", "Hai thập kỷ đầu của tenge trùng với làn sóng bùng nổ dầu mỏ: Kazakhstan lớn lên thành một trong những nước xuất khẩu dầu thô đáng kể của thế giới, Ngân hàng Quốc gia tích dự trữ, và nhiều năm liền tenge giao dịch trong các dải có quản lý so với đô la. Cú rớt giá dầu 2014–2015 chấm dứt điều đó: sau một lần phá giá, tenge được thả nổi tháng 8 năm 2015 và ngân hàng trung ương chuyển sang nhắm mục tiêu lạm phát."),
         ("p", "Những năm gần đây đầy biến động — bất ổn dân sự tháng 1 năm 2022, tác động lan tỏa từ cuộc chiến ở Ukraine, và cú bật lạm phát buộc Ngân hàng Quốc gia tăng lãi suất mạnh tay. Xuyên suốt, tenge vẫn là đồng tiền thanh khoản nhất khu vực, với một thị trường vận hành và dự trữ sâu đứng sau."),
         ("h", "Điều gì làm biến động tỷ giá KZT"),
@@ -237,7 +237,7 @@ ARTICLES_B2["KZT"] = {
         ("Vì sao tenge rớt mạnh năm 2015?",
          "Giá dầu giảm cắt nguồn thu đô la của đất nước, và việc bảo vệ mức neo cũ trở nên bất khả thi. Sau một lần phá giá, ngân hàng trung ương để thị trường quyết định tỷ giá và chuyển sang nhắm mục tiêu lạm phát."),
         ("Tenge được giới thiệu khi nào?",
-         "Ngày 15 tháng 11 năm 1993, thay thế rúp Nga — Kazakhstan là nước cộng hòa Xô viết cũ Trung Á đầu tiên phát hành đồng tiền riêng."),
+         "Ngày 15 tháng 11 năm 1993, để thay thế đồng rúp Nga."),
     ],
 }
 

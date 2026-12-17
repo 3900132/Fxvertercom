@@ -8,28 +8,27 @@ build-lang-pages.py obojí sloučí do PAIR_UI / PAIR_CONTENT.
 """
 
 PAIR_UI_L10N = {
-    "pairConvert": "Živý převodník",
-    "pairRateHead": "Aktuální směnný kurz",
-    "pairAsOf": "Referenční kurz ke dni {d}. Živý převodník výše vždy načítá nejnovější kurz – tabulky níže jsou snímkem z okamžiku sestavení stránky pro orientaci.",
+    "pairConvert": 'Převodník referenčního kurzu',
+    "pairRateHead": 'Referenční směnný kurz',
+    "pairAsOf": 'Referenční kurz k {d}. Převodník načítá kurz od dostupného poskytovatele dat; tabulky níže jsou snímkem při sestavení stránky pro orientaci.',
     "pairAmounts": "Běžné částky: {f} na {t}",
     "pairReverse": "Běžné částky: {t} na {f}",
     "pairMore": "Další převody {f}",
     "pairMorePairs": "Další měnové páry",
     "pairIntroHead": "O směnném kurzu {f}/{t}",
     "pairCurLinks": "Stránky měn",
-    "pairMetaTmpl": ("Převod {f} na {t} s živými kurzy: dnešní kurz {f}/{t}, bezplatná kalkulačka, "
-                     "tabulky běžných částek a co hýbe tímto měnovým párem."),
+    "pairMetaTmpl": ('Převeďte {f} na {t} podle zveřejněného referenčního kurzu: referenční kurz {f}/{t}, bezplatná kalkulačka, tabulky běžných částek a faktory ovlivňující pár.'),
 }
 
 PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → EUR ─────────────────────────
     "USD-EUR": {
         "title": "USD na EUR — směnný kurz, převodník a tabulky",
-        "description": "Převádějte americké dolary na eura s živými kurzy: dnešní kurz USD/EUR, bezplatná kalkulačka, tabulky běžných částek a co hýbe tímto párem.",
+        "description": "Převádějte americké dolary na eura s orientačními kurzy: dnešní kurz USD/EUR, bezplatná kalkulačka, tabulky běžných částek a co hýbe tímto párem.",
         "h1": "USD na EUR — převod amerických dolarů na eura",
         "intro": [
             "USD/EUR je nejvíce obchodovaný měnový pár světa – zhruba čtvrtina veškerého devizového obratu – a proto má nejužší spready a nejhlubší trh ze všech převodů. Kurz je prostě cena jednoho amerického dolaru v eurech, nepřetržitě stanovovaná globálním obchodem, investičními toky a úrokovou mezerou mezi Fedem a Evropskou centrální bankou.",
-            "U běžných převodů je praktickou otázkou, jakou marži platíte nad středním kurzem zobrazeným zde. Banky typicky připočítávají 1–4 %; kartové a převodní služby se výrazně liší. Kontrola živého kurzu před nákupem či převodem okamžitě prozradí, zda je nabídka férová.",
+            "U běžných převodů je praktickou otázkou, jakou marži platíte nad středním kurzem zobrazeným zde. Náklady se liší podle poskytovatele a převodu. Před výběrem porovnejte nabízený kurz, všechny poplatky a konečnou přijatou částku.",
         ],
         "faq": [
             ("Jak je určován kurz USD na EUR?",
@@ -41,7 +40,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → GBP ─────────────────────────
     "USD-GBP": {
         "title": "USD na GBP — směnný kurz, převodník a co hýbe librou",
-        "description": "Převádějte americké dolary na britské libry s živými kurzy: dnešní kurz USD/GBP, bezplatná kalkulačka, tabulky částek a co hýbe librou.",
+        "description": "Převádějte americké dolary na britské libry s orientačními kurzy: dnešní kurz USD/GBP, bezplatná kalkulačka, tabulky částek a co hýbe librou.",
         "h1": "USD na GBP — převod amerických dolarů na britské libry",
         "intro": [
             "Kurz dolaru a libry, přezdívaný „cable” podle transatlantického telegrafního kabelu, který jej v 60. letech 19. století přenášel jako první, patří k nejstarším nepřetržitě uváděným kurzům světa. Dnes odráží úrokovou mezeru mezi Fedem a Bank of England, britskou inflaci i stav britského obchodu a veřejných financí.",
@@ -57,7 +56,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → JPY ─────────────────────────
     "USD-JPY": {
         "title": "USD na JPY — směnný kurz, převodník a co hýbe jenem",
-        "description": "Převádějte americké dolary na japonské jeny s živými kurzy: dnešní kurz USD/JPY, bezplatná kalkulačka, tabulky částek a co hýbe jenem.",
+        "description": "Převádějte americké dolary na japonské jeny s orientačními kurzy: dnešní kurz USD/JPY, bezplatná kalkulačka, tabulky částek a co hýbe jenem.",
         "h1": "USD na JPY — převod amerických dolarů na japonské jeny",
         "intro": [
             "USD/JPY je druhý nejvíce obchodovaný měnový pár světa a klasický barometr úrokové mezery mezi USA a Japonskem. Protože japonské sazby desetiletí seděly blízko nuly, stal se jen světovou oblíbenou financovací měnou – oslabuje, když jsou trhy sebevědomé, a prudce sílí, když krize tyto pozice rozvíjejí.",
@@ -73,7 +72,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → CNY ─────────────────────────
     "USD-CNY": {
         "title": "USD na CNY — směnný kurz, převodník a řízený kurz",
-        "description": "Převádějte americké dolary na čínské juany s živými kurzy: dnešní kurz USD/CNY, bezplatná kalkulačka, tabulky částek a jak řízený kurz funguje.",
+        "description": "Převádějte americké dolary na čínské juany s orientačními kurzy: dnešní kurz USD/CNY, bezplatná kalkulačka, tabulky částek a jak řízený kurz funguje.",
         "h1": "USD na CNY — převod amerických dolarů na čínské juany",
         "intro": [
             "Kurz dolaru a juanu je největší měnový pár řízený centrální bankou. Lidová banka Číny každé ráno stanovuje denní fixing a onshore kurz (CNY) se smí pohybovat jen v pásmu kolem něj – proto se USD/CNY den od dne hýbe podstatně méně, než by naznačovala jeho ekonomická váha.",
@@ -89,7 +88,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → INR ─────────────────────────
     "USD-INR": {
         "title": "USD na INR — směnný kurz, převodník a co hýbe rupií",
-        "description": "Převádějte americké dolary na indické rupie s živými kurzy: dnešní kurz USD/INR, bezplatná kalkulačka, tabulky částek a co hýbe rupií.",
+        "description": "Převádějte americké dolary na indické rupie s orientačními kurzy: dnešní kurz USD/INR, bezplatná kalkulačka, tabulky částek a co hýbe rupií.",
         "h1": "USD na INR — převod amerických dolarů na indické rupie",
         "intro": [
             "USD/INR je jedním z nejdůležitějších převodních koridorů světa – Indie přijímá více převodů než kterákoliv jiná země – a výrazně obchodovaný pár rozvíjejícího se trhu. Rezervní banka Indie řídí volatilitu, nikoli úroveň: prudké pohyby vyhlazuje rezervami, ale nechá rupii najít dlouhodobý trend.",
@@ -99,13 +98,13 @@ PAIR_CONTENT_L10N = {
             ("Proč indická rupie časem oslabuje?",
              "Především kvůli inflačním rozdílům a obchodnímu deficitu: Indie dováží podstatně víc, než vyváží, a rozdíl financují kapitálové přítoky. RBI cestu vyhlazuje, ale během desetiletí rupie vůči dolaru pozvolna oslabovala – což je pro rozvíjející se ekonomiku normální."),
             ("Jak dostat nejlepší kurz při posílání peněz do Indie?",
-             "Před odesláním porovnejte nabízený kurz se středním kurzem, ne jen poplatky. Specializované převodní služby na tomto koridoru obvykle porazí bankovní převody a rozdíl už 1 % je u pravidelných rodinných převodů během roku významný."),
+             'Náklady se liší podle poskytovatele, částky a způsobu převodu. Před výběrem porovnejte kurz, poplatky a doručenou částku.'),
         ],
     },
     # ───────────────────────── USD → CAD ─────────────────────────
     "USD-CAD": {
         "title": "USD na CAD — směnný kurz, převodník a co hýbe loonie",
-        "description": "Převádějte americké dolary na kanadské dolary s živými kurzy: dnešní kurz USD/CAD, bezplatná kalkulačka, tabulky částek a co hýbe loonie.",
+        "description": "Převádějte americké dolary na kanadské dolary s orientačními kurzy: dnešní kurz USD/CAD, bezplatná kalkulačka, tabulky částek a co hýbe loonie.",
         "h1": "USD na CAD — převod amerických dolarů na kanadské dolary",
         "intro": [
             "USD/CAD – „loonie” – patří k pěti nejvíce obchodovaným párům světa a stojí na jednom z největších obchodních vztahů planety. Kanada odesílá zhruba tři čtvrtiny vývozu do USA, takže pár silně obchoduje podle amerického růstu, cen energií (Kanada je významný vývozce ropy) a mezery sazeb mezi Fedem a Bank of Canada.",
@@ -121,11 +120,11 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → AUD ─────────────────────────
     "USD-AUD": {
         "title": "USD na AUD — směnný kurz, převodník a co hýbe aussie",
-        "description": "Převádějte americké dolary na australské dolary s živými kurzy: dnešní kurz USD/AUD, bezplatná kalkulačka, tabulky částek a co hýbe aussie.",
+        "description": "Převádějte americké dolary na australské dolary s orientačními kurzy: dnešní kurz USD/AUD, bezplatná kalkulačka, tabulky částek a co hýbe aussie.",
         "h1": "USD na AUD — převod amerických dolarů na australské dolary",
         "intro": [
             "Australský dolar je klasická surovinová měna: jeho osudy sledují vývoz železné rudy, uhlí a plynu a především čínská poptávka po nich. USD/AUD je tak jedním z nejčistších indikátorů globální chuti k riziku v reálném čase – Aussie sílí, když světový obchod kvete, a slábne v rizikových fázích.",
-            "Kratší výkyvy řídí měnová politika Reserve Bank of Australia a Fedu. Australská komunita pracovních a studijních pobytů dělá z USD→AUD (a zpět) častý opakovaný převod, kde se už 1% kurzová marže rychle nasčítá.",
+            'Náklady se liší podle poskytovatele, částky a způsobu převodu. Před výběrem porovnejte kurz, poplatky a doručenou částku.',
         ],
         "faq": [
             ("Proč je australský dolar tak citlivý na Čínu?",
@@ -137,7 +136,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → CHF ─────────────────────────
     "USD-CHF": {
         "title": "USD na CHF — směnný kurz, převodník a co hýbe frankem",
-        "description": "Převádějte americké dolary na švýcarské franky s živými kurzy: dnešní kurz USD/CHF, bezplatná kalkulačka, tabulky částek a co hýbe frankem.",
+        "description": "Převádějte americké dolary na švýcarské franky s orientačními kurzy: dnešní kurz USD/CHF, bezplatná kalkulačka, tabulky částek a co hýbe frankem.",
         "h1": "USD na CHF — převod amerických dolarů na švýcarské franky",
         "intro": [
             "Švýcarský frank je prvním bezpečným přístavem světa: když udeří válka, bankovní stres či panika na trzích, peníze proudí do Švýcarska a CHF sílí. USD/CHF proto v globálních krizích typicky klesá, i když sám dolar je útočištěm – frank je prostě silnějším přístavem.",
@@ -147,29 +146,29 @@ PAIR_CONTENT_L10N = {
             ("Proč je švýcarský frank považován za bezpečný přístav?",
              "Staletí neutrality, nízký dluh, přebytek běžného účtu a důvěryhodná centrální banka dělají z franku výchozí parkoviště pro peníze prchající před rizikem. Švýcarská inflace navíc desetiletí běžela výrazně pod americkou a eurozónskou, čímž zachovala kupní sílu měny."),
             ("Co provedla SNB v lednu 2015?",
-             "Náhle opustila strop síly franku vůči euru. USD/CHF i EUR/CHF se během minut propadly asi o 20–30 % – jeden z největších intradenních pohybů hlavního páru vůbec – a proto traderi dodnes respektují pojem „riziko SNB”."),
+             'Dne 15. ledna 2015 SNB ukončila limit posilování franku vůči euru. USD/CHF i EUR/CHF se během dne pohybovaly mimořádně rychle; událost se označuje jako riziko SNB.'),
         ],
     },
     # ───────────────────────── USD → MXN ─────────────────────────
     "USD-MXN": {
         "title": "USD na MXN — směnný kurz, převodník a co hýbe pesem",
-        "description": "Převádějte americké dolary na mexická pesa s živými kurzy: dnešní kurz USD/MXN, bezplatná kalkulačka, tabulky částek a co hýbe pesem.",
+        "description": "Převádějte americké dolary na mexická pesa s orientačními kurzy: dnešní kurz USD/MXN, bezplatná kalkulačka, tabulky částek a co hýbe pesem.",
         "h1": "USD na MXN — převod amerických dolarů na mexická pesa",
         "intro": [
             "USD/MXN je nejvíce obchodovaný pár rozvíjejícího se trhu v Americe a jeden z nejlikvidnějších na světě. Peso obchoduje podle všeho, co hýbe americkou ekonomikou – obchodních politik, růstu, úrokové mezery mezi Fedem a Banxico – a navíc podle cen ropy a obrovského převodního koridoru z USA.",
-            "Protože je tak likvidní, reaguje pár rychle na globální náladu rizika: je klasickým cílem carry trade, který sílí v klidných trzích a prudce propadá v panikách. Cestovatelé i odesílatelé převodů na letištích běžně narazí na marže 3–6 % – střední kurz níže je měřítkem pro srovnání.",
+            "Protože je tak likvidní, reaguje pár rychle na globální náladu rizika: je klasickým cílem carry trade, který sílí v klidných trzích a prudce propadá v panikách. Náklady na směnu na letišti se liší podle poskytovatele a transakce. Porovnejte kurz, poplatky a konečnou částku.",
         ],
         "faq": [
             ("Proč je USD/MXN tak volatilní?",
              "Vysoké sazby v Mexiku přitahují krátkodobé carry peníze, které v obtížných časech rychle odtékají; peso je zároveň referenčním aktivem veškerého obchodu a politických zpráv mezi USA a Mexikem. Kombinace z něj dělá likvidní, ale skákavou měnu – velké denní pohyby jsou normální, ne porucha."),
-            ("Jak nejlevněji poslat dolary do Mexika?",
-             "Specializované převodní služby na tomto koridoru pravidelně poráží banky i pobočky hotovostních převodů. Porovnejte doručenou částku se středním kurzem: u převodu 300 dolarů může rozdíl mezi férovou nabídkou a 5% marží odpovídat celodenní místní mzdě."),
+            ('Jak porovnat náklady na poslání dolarů do Mexika?',
+             'Náklady se liší podle poskytovatele, částky a způsobu převodu. Před výběrem porovnejte kurz, poplatky a doručenou částku.'),
         ],
     },
     # ───────────────────────── USD → PHP ─────────────────────────
     "USD-PHP": {
         "title": "USD na PHP — směnný kurz, převodník a co hýbe pesem",
-        "description": "Převádějte americké dolary na filipínská pesa s živými kurzy: dnešní kurz USD/PHP, bezplatná kalkulačka, tabulky částek a co hýbe pesem.",
+        "description": "Převádějte americké dolary na filipínská pesa s orientačními kurzy: dnešní kurz USD/PHP, bezplatná kalkulačka, tabulky částek a co hýbe pesem.",
         "h1": "USD na PHP — převod amerických dolarů na filipínská pesa",
         "intro": [
             "Filipínské peso ukotvuje jeden z největších převodních toků světa: miliony filipínských pracovníků v zahraničí posílají peníze domů a tyto dolarové přítoky jsou pilířem ekonomiky. USD/PHP proto obchoduje podle globální chuti k riziku, cen ropy (Filipíny jsou netto dovozce) a politiky Bangko Sentral ng Pilipinas.",
@@ -185,11 +184,11 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → GBP ────────────────────────
     "EUR-GBP": {
         "title": "EUR na GBP — směnný kurz, převodník a co hýbe párem",
-        "description": "Převádějte eura na britské libry s živými kurzy: dnešní kurz EUR/GBP, bezplatná kalkulačka, tabulky částek a co hýbe tímto párem.",
+        "description": "Převádějte eura na britské libry s orientačními kurzy: dnešní kurz EUR/GBP, bezplatná kalkulačka, tabulky částek a co hýbe tímto párem.",
         "h1": "EUR na GBP — převod eur na britské libry",
         "intro": [
-            "EUR/GBP je klasický evropský kříž: dvě ekonomiky, které směrují zhruba polovinu svého obchodu jedna k druhé, oddělené jedinou měnovou hranicí. Protože obě jsou rozvinuté měny s nízkou inflací, hýbe se pár mnohem méně než dolarové kříže – ve skutečnosti jde o sázku na vzájemné osudy eurozóny a Británie.",
-            "Úroková mezera mezi ECB a Bank of England řídí většinu trendu, zatímco britské politické a rozpočtové zprávy dodávají výkyvy. Pro pracovníky přes Lamanšský průliv, důchodce i firmy znamená stabilita páru, že i malé kurzové rozdíly váží víc: 1% marže je velkou částí celoročního pohybu.",
+            "EUR/GBP je klasický evropský křížový kurz mezi eurozónou a Spojeným královstvím. Jejich obchodní vazby jsou významné, ale podíl závisí na použitém měřítku. Protože obě jsou rozvinuté měny s nízkou inflací, hýbe se pár mnohem méně než dolarové kříže – ve skutečnosti jde o sázku na vzájemné osudy eurozóny a Británie.",
+            'Náklady se liší podle poskytovatele, částky a způsobu převodu. Před výběrem porovnejte kurz, poplatky a doručenou částku.',
         ],
         "faq": [
             ("Proč je EUR/GBP klidnější než EUR/USD?",
@@ -201,11 +200,11 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → CHF ────────────────────────
     "EUR-CHF": {
         "title": "EUR na CHF — směnný kurz, převodník a role SNB",
-        "description": "Převádějte eura na švýcarské franky s živými kurzy: dnešní kurz EUR/CHF, bezplatná kalkulačka, tabulky částek a role SNB u tohoto páru.",
+        "description": "Převádějte eura na švýcarské franky s orientačními kurzy: dnešní kurz EUR/CHF, bezplatná kalkulačka, tabulky částek a role SNB u tohoto páru.",
         "h1": "EUR na CHF — převod eur na švýcarské franky",
         "intro": [
             "EUR/CHF je lakmusovým papírkem bezpečného přístavu Evropy: kdykoli vzroste stres v eurozóně – dluhová krize 2011, bankovní panika, válka na kontinentu – peníze přetékají přes švýcarskou hranici a pár klesá. Švýcarská národní banka jej sleduje pozorněji než jakýkoli jiný kurz a opakovaně zasahovala, aby frank neutopil švýcarské vývozce.",
-            "Moderní historie páru je dramatická: podlaha na 1,20 od roku 2011 a poté odvázání v lednu 2015, které během minut způsobilo zhroucení o 20–30 %. Od té doby frank obchoduje jako čisté – byť občas příliš silné – útočiště a SNB zůstává aktivním účastníkem tohoto trhu.",
+            'Historie páru zahrnuje hranici 1,20 od roku 2011 a konec režimu v lednu 2015. Změny režimu mohou vést k prudkým pohybům kurzu.',
         ],
         "faq": [
             ("Proč SNB tolik záleží na EUR/CHF?",
@@ -217,7 +216,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → PLN ────────────────────────
     "EUR-PLN": {
         "title": "EUR na PLN — směnný kurz, převodník a co hýbe złotym",
-        "description": "Převádějte eura na polské złoté s živými kurzy: dnešní kurz EUR/PLN, bezplatná kalkulačka, tabulky částek a co hýbe złotym.",
+        "description": "Převádějte eura na polské złoté s orientačními kurzy: dnešní kurz EUR/PLN, bezplatná kalkulačka, tabulky částek a co hýbe złotym.",
         "h1": "EUR na PLN — převod eur na polské złoté",
         "intro": [
             "Polsko je šestou největší ekonomikou EU, která stále užívá vlastní měnu, a złoty je nejvíce obchodovanou měnou mezi ne-eurovými měnami unie. EUR/PLN obchoduje podle úrokové mezery vůči Národní bance Polska, fondů EU proudících na východ, německých zakázek pro polský průmysl i regionálního geopolitického rizika.",
@@ -233,23 +232,23 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── GBP → JPY ────────────────────────
     "GBP-JPY": {
         "title": "GBP na JPY — směnný kurz, převodník a tento volatilní pár",
-        "description": "Převádějte britské libry na japonské jeny s živými kurzy: dnešní kurz GBP/JPY, bezplatná kalkulačka, tabulky částek a co hýbe tímto volatilním párem.",
+        "description": "Převádějte britské libry na japonské jeny s orientačními kurzy: dnešní kurz GBP/JPY, bezplatná kalkulačka, tabulky částek a co hýbe tímto volatilním párem.",
         "h1": "GBP na JPY — převod britských liber na japonské jeny",
         "intro": [
             "GBP/JPY – starší traderi mu říkali „bestie” či „drak” – patří k nejvolatilnějším hlavním párům. Kladie na sebe dva rizikové motory: citlivost libry na britské politické a rozpočtové zprávy a roli jenu jako světové financovací měny, díky níž prudce skáče při každém obratu nálady.",
-            "Pár je oblíbený u carry trade: půjčení jenu téměř na nulové sazby k nákupu výnosnějších liber. To funguje, dokud krize nedonutí všechny rozvinout pozice najednou – proto GBP/JPY roky tvrdošíjně stoupá a v týdnech prudce padá. Velikost pozice a načasování tu váží víc než u téměř jakéhokoli jiného hlavního páru.",
+            "Carry strategie mohou využívat rozdíly mezi úrokovými sazbami měn. GBP/JPY ovlivňují zprávy z Británie a Japonska i globální nálada na trzích; kurz se může měnit oběma směry. Výsledek závisí na podmínkách trhu, velikosti pozice a načasování.",
         ],
         "faq": [
             ("Proč je GBP/JPY volatilnější než USD/JPY?",
-             "Protože násobí dvě volatility. Libra přidává britské politické a ekonomické riziko k globální náladě, která už řídí USD/JPY. Pár nemá společnou kotvící ekonomiku, takže obchoduje téměř čistě podle úrokových mezer a nálady – příslib velkých pohybů."),
+             "GBP/JPY ovlivňují události v Británii a Japonsku i globální nálada na trzích, která působí také na USD/JPY. Neplatí pevné pravidlo, že jeden pár je vždy volatilnější; oba se mohou podle okolností výrazně pohybovat."),
             ("Co je carry trade v GBP/JPY?",
-             "Půjčení jenů na téměř nulových japonských sazbách a investice do výnosnějších liber s kapsou rozdílu. Výnosné, dokud jsou trhy klidné, a krutě trestající, když nejsou: v rizikových fázích jen vystřelí, když se carry pozice rozvíjejí, často o 10 % a víc vůči libře během měsíců."),
+             "Carry strategie spočívá v půjčení měny s nižší sazbou a investování do měny s vyšší sazbou. Sazby i kurzy se mohou měnit a strategie může vést ke ztrátám."),
         ],
     },
     # ───────────────────────── AUD → JPY ────────────────────────
     "AUD-JPY": {
         "title": "AUD na JPY — směnný kurz, převodník a barometr rizika",
-        "description": "Převádějte australské dolary na japonské jeny s živými kurzy: dnešní kurz AUD/JPY, bezplatná kalkulačka, tabulky částek a co hýbe tímto barometrem rizika.",
+        "description": "Převádějte australské dolary na japonské jeny s orientačními kurzy: dnešní kurz AUD/JPY, bezplatná kalkulačka, tabulky částek a co hýbe tímto barometrem rizika.",
         "h1": "AUD na JPY — převod australských dolarů na japonské jeny",
         "intro": [
             "AUD/JPY je nejčistším barometrem rizika na devizovém trhu. Australský dolar představuje globální růst a surovinovou poptávku – především čínský průmysl – zatímco jen představuje bezpečí. Když světová ekonomika roste, pár stoupá; při panice padá rychleji než téměř jakýkoli jiný hlavní kříž.",

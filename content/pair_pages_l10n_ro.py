@@ -8,28 +8,27 @@ cu chei identice. build-lang-pages.py le îmbină în PAIR_UI / PAIR_CONTENT.
 """
 
 PAIR_UI_L10N = {
-    "pairConvert": "Convertor live",
-    "pairRateHead": "Cursul valutar actual",
-    "pairAsOf": "Curs de referință la data de {d}. Convertorul live de mai sus preia mereu cel mai nou curs — tabelele de mai jos sunt o imagine la momentul generării, pentru orientare.",
+    "pairConvert": 'Convertor la cursul de referință',
+    "pairRateHead": 'Curs de schimb de referință',
+    "pairAsOf": 'Curs de referință la data de {d}. Convertorul preia un curs de la un furnizor de date disponibil; tabelele de mai jos sunt o imagine din momentul generării, pentru orientare.',
     "pairAmounts": "Sume uzuale: {f} în {t}",
     "pairReverse": "Sume uzuale: {t} în {f}",
     "pairMore": "Mai multe conversii {f}",
     "pairMorePairs": "Mai multe perechi valutare",
     "pairIntroHead": "Despre cursul {f}/{t}",
     "pairCurLinks": "Pagini ale valutelor",
-    "pairMetaTmpl": ("Convertește {f} în {t} cu cursuri valutare live: cursul {f}/{t} de azi, un calculator gratuit, "
-                     "tabele de sume uzuale și ce mișcă această pereche valutară."),
+    "pairMetaTmpl": ('Convertește {f} în {t} folosind un curs de referință publicat: cursul de referință {f}/{t}, un calculator gratuit, tabele cu sume uzuale și factorii care influențează perechea.'),
 }
 
 PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → EUR ─────────────────────────
     "USD-EUR": {
         "title": "USD în EUR — cursul de schimb dolar american–euro și convertor",
-        "description": "Convertește dolari americani în euro cu cursuri live: cursul USD/EUR de azi, un calculator gratuit, tabele de sume uzuale și ce mișcă această pereche.",
+        "description": "Convertește dolari americani în euro cu cursuri orientative: cursul USD/EUR de azi, un calculator gratuit, tabele de sume uzuale și ce mișcă această pereche.",
         "h1": "USD în EUR — convertește dolari americani în euro",
         "intro": [
             "USD/EUR este cea mai tranzacționată pereche valutară din lume — aproximativ un sfert din totalul cifrei de afaceri valutare — de aceea are cele mai strânse spread-uri și cea mai adâncă piață dintre toate conversiile. Cursul este pur și simplu prețul unui dolar american în euro, stabilit continuu de comerțul global, de fluxurile de investiții și de diferența de dobândă dintre Rezerva Federală și Banca Centrală Europeană.",
-            "La conversiile de zi cu zi, întrebarea practică este ce marjă plătești peste cursul mid-market afișat aici. Băncile adaugă de obicei 1–4%; serviciile de card și de transfer variază mult. Verificarea cursului live înaintea unei achiziții sau a unui transfer îți spune imediat dacă o ofertă este corectă.",
+            "La conversiile de zi cu zi, compară marja și comisioanele cu cursul de referință afișat aici. Costurile diferă în funcție de furnizor și transfer. Cursul mid-market este un reper; pentru a evalua oferta, ia în calcul și comisioanele, suma primită și condițiile.",
         ],
         "faq": [
             ("Cum se stabilește cursul USD în EUR?",
@@ -41,7 +40,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → GBP ─────────────────────────
     "USD-GBP": {
         "title": "USD în GBP — cursul de schimb dolar american–liră sterlină și convertor",
-        "description": "Convertește dolari americani în lire sterline cu cursuri live: cursul USD/GBP de azi, un calculator gratuit, tabele de sume uzuale și ce mișcă lira.",
+        "description": "Convertește dolari americani în lire sterline cu cursuri orientative: cursul USD/GBP de azi, un calculator gratuit, tabele de sume uzuale și ce mișcă lira.",
         "h1": "USD în GBP — convertește dolari americani în lire sterline",
         "intro": [
             "Cursul dolar–liră, poreclit „cable” după cablul telegrafic transatlantic care l-a purtat prima dată în anii 1860, este unul dintre cele mai vechi cursuri cotate continuu din lume. Astăzi reflectă diferența de dobândă dintre Rezerva Federală și Bank of England, inflația britanică și starea comerțului și a finanțelor publice ale Regatului Unit.",
@@ -57,7 +56,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → JPY ─────────────────────────
     "USD-JPY": {
         "title": "USD în JPY — cursul de schimb dolar american–yen japonez și convertor",
-        "description": "Convertește dolari americani în yeni japonezi cu cursuri live: cursul USD/JPY de azi, un calculator gratuit, tabele de sume uzuale și ce mișcă yenul.",
+        "description": "Convertește dolari americani în yeni japonezi cu cursuri orientative: cursul USD/JPY de azi, un calculator gratuit, tabele de sume uzuale și ce mișcă yenul.",
         "h1": "USD în JPY — convertește dolari americani în yeni japonezi",
         "intro": [
             "USD/JPY este a doua pereche valutară ca tranzacționare din lume și barometrul clasic al diferenței de dobândă dintre Statele Unite și Japonia. Cum ratele japoneze au stat decenii aproape de zero, yenul a devenit moneda de finanțare favorită a lumii — se slăbește când piețele sunt încrezătoare și se întărește abrupt când crizele demontează aceste poziții.",
@@ -73,7 +72,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → CNY ─────────────────────────
     "USD-CNY": {
         "title": "USD în CNY — cursul de schimb dolar american–yuan chinezesc și convertor",
-        "description": "Convertește dolari americani în yuani chinezești cu cursuri live: cursul USD/CNY de azi, un calculator gratuit, tabele de sume uzuale și cursul administrat.",
+        "description": "Convertește dolari americani în yuani chinezești cu cursuri orientative: cursul USD/CNY de azi, un calculator gratuit, tabele de sume uzuale și cursul administrat.",
         "h1": "USD în CNY — convertește dolari americani în yuani chinezești",
         "intro": [
             "Cursul dolar–yuan este cea mai mare pereche valutară administrată de o bancă centrală. În fiecare dimineață, Banca Populară a Chinei stabilește o paritate centrală zilnică, iar cursul onshore (CNY) se poate mișca doar într-o bandă în jurul ei — de aceea USD/CNY se mișcă mult mai puțin de la o zi la alta decât ar sugera importanța sa economică.",
@@ -89,7 +88,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → INR ─────────────────────────
     "USD-INR": {
         "title": "USD în INR — cursul de schimb dolar american–rupie indiană și convertor",
-        "description": "Convertește dolari americani în rupii indiene cu cursuri live: cursul USD/INR de azi, un calculator gratuit, tabele de sume uzuale și ce mișcă rupia.",
+        "description": "Convertește dolari americani în rupii indiene cu cursuri orientative: cursul USD/INR de azi, un calculator gratuit, tabele de sume uzuale și ce mișcă rupia.",
         "h1": "USD în INR — convertește dolari americani în rupii indiene",
         "intro": [
             "USD/INR este unul dintre cele mai importante coridoare de transferuri din lume — India primește mai multe transferuri decât orice altă țară — și o pereche puternic tranzacționată de piață emergentă. Reserve Bank of India administrează volatilitatea, nu nivelul: netezește mișcările bruște cu rezervele sale, dar lasă rupia să-și găsească trendul pe termen lung.",
@@ -99,13 +98,13 @@ PAIR_CONTENT_L10N = {
             ("De ce se depreciază rupia indiană în timp?",
              "În principal din cauza diferențelor de inflație și a deficitului comercial: India importă mult mai mult decât exportă, iar diferența se finanțează din afluxuri de capital. RBI netezește drumul, dar de-a lungul deceniilor rupia s-a slăbit constant față de dolar — un fenomen normal pentru o economie în dezvoltare."),
             ("Cum obții cel mai bun curs când trimiți bani în India?",
-             "Compară cursul oferit cu cel mid-market înainte de a trimite, nu doar comisioanele. Serviciile specializate de transfer bat de regulă transferul bancar pe acest coridor, iar o diferență de chiar 1% contează mult la transferuri familiale regulate, pe un an."),
+             'Costurile variază în funcție de furnizor, sumă și tipul transferului. Compară rata oferită, comisioanele și suma primită înainte de a alege.'),
         ],
     },
     # ───────────────────────── USD → CAD ─────────────────────────
     "USD-CAD": {
         "title": "USD în CAD — cursul de schimb dolar american–dolar canadian și convertor",
-        "description": "Convertește dolari americani în dolari canadieni cu cursuri live: cursul USD/CAD de azi, un calculator gratuit, tabele de sume uzuale și ce mișcă loonie-ul.",
+        "description": "Convertește dolari americani în dolari canadieni cu cursuri orientative: cursul USD/CAD de azi, un calculator gratuit, tabele de sume uzuale și ce mișcă loonie-ul.",
         "h1": "USD în CAD — convertește dolari americani în dolari canadieni",
         "intro": [
             "USD/CAD — „loonie” — se află printre primele cinci perechi valutare din lume și se sprijină pe una dintre cele mai mari relații comerciale de pe planetă. Canada trimite circa trei sferturi din exporturile sale în Statele Unite, deci perechea se tranzacționează puternic pe creșterea americană, pe prețurile energiei (Canada este un exportator major de petrol) și pe diferența de dobândă dintre Fed și Bank of Canada.",
@@ -121,11 +120,11 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → AUD ─────────────────────────
     "USD-AUD": {
         "title": "USD în AUD — cursul de schimb dolar american–dolar australian și convertor",
-        "description": "Convertește dolari americani în dolari australieni cu cursuri live: cursul USD/AUD de azi, un calculator gratuit, tabele de sume uzuale și ce mișcă aussie-ul.",
+        "description": "Convertește dolari americani în dolari australieni cu cursuri orientative: cursul USD/AUD de azi, un calculator gratuit, tabele de sume uzuale și ce mișcă aussie-ul.",
         "h1": "USD în AUD — convertește dolari americani în dolari australieni",
         "intro": [
             "Dolarul australian este moneda clasică de materii prime: soarta sa urmărește exporturile de minereu de fier, cărbune și gaz și, mai ales, cererea chineză pentru ele. USD/AUD este deci unul dintre cei mai curați indicatori în timp real ai apetitului global pentru risc — aussie-ul se întărește când comerțul mondial merge bine și se slăbește în episoadele de evitare a riscului.",
-            "Politica de dobânzi a Reserve Bank of Australia și a Fed conduce oscilațiile pe termen mai scurt. Populațiile de tineri în working holiday și de studenți fac USD→AUD (și înapoi) o conversie recurentă frecventă, unde chiar o marjă de curs de 1% se compune repede.",
+            'Costurile variază în funcție de furnizor, sumă și tipul transferului. Compară rata oferită, comisioanele și suma primită înainte de a alege.',
         ],
         "faq": [
             ("De ce dolarul australian e atât de sensibil la China?",
@@ -137,7 +136,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → CHF ─────────────────────────
     "USD-CHF": {
         "title": "USD în CHF — cursul de schimb dolar american–franc elvețian și convertor",
-        "description": "Convertește dolari americani în franci elvețieni cu cursuri live: cursul USD/CHF de azi, un calculator gratuit, tabele de sume uzuale și ce mișcă francul.",
+        "description": "Convertește dolari americani în franci elvețieni cu cursuri orientative: cursul USD/CHF de azi, un calculator gratuit, tabele de sume uzuale și ce mișcă francul.",
         "h1": "USD în CHF — convertește dolari americani în franci elvețieni",
         "intro": [
             "Francul elvețian este primul refugiu sigur al lumii: când lovesc războiul, stresul bancar sau panica pieței, banii curg spre Elveția și CHF se întărește. USD/CHF tinde deci să scadă în crizele globale chiar și atunci când dolarul însuși e un adăpost — francul este pur și simplu adăpostul mai puternic.",
@@ -147,29 +146,29 @@ PAIR_CONTENT_L10N = {
             ("De ce francul elvețian e considerat refugiu sigur?",
              "Un secol de neutralitate, datorie mică, excedent de cont curent și o bancă centrală credibilă fac din franc locul implicit de parcare pentru banii care fug de risc. Inflația elvețiană a rămas, de asemenea, cu mult sub cea din SUA și din zona euro decenii la rând, păstrând puterea de cumpărare a monedei."),
             ("Ce a făcut SNB în ianuarie 2015?",
-             "A abandonat brusc plafonul asupra forței francului față de euro. USD/CHF și EUR/CHF s-au prăbușit cu aproximativ 20–30% în câteva minute — una dintre cele mai mari mișcări intraday ale unei perechi majore, și motivul pentru care traderii respectă și astăzi expresia „risc SNB”."),
+             'La 15 ianuarie 2015, SNB a renunțat la plafonul de apreciere a francului față de euro. USD/CHF și EUR/CHF s-au mișcat cu o viteză excepțională în acea zi; episodul este cunoscut drept riscul SNB.'),
         ],
     },
     # ───────────────────────── USD → MXN ─────────────────────────
     "USD-MXN": {
         "title": "USD în MXN — cursul de schimb dolar american–peso mexican și convertor",
-        "description": "Convertește dolari americani în pesos mexicani cu cursuri live: cursul USD/MXN de azi, un calculator gratuit, tabele de sume uzuale și ce mișcă peso-ul.",
+        "description": "Convertește dolari americani în pesos mexicani cu cursuri orientative: cursul USD/MXN de azi, un calculator gratuit, tabele de sume uzuale și ce mișcă peso-ul.",
         "h1": "USD în MXN — convertește dolari americani în pesos mexicani",
         "intro": [
             "USD/MXN este cea mai tranzacționată pereche de piață emergentă din Americi și una dintre cele mai lichide din lume. Peso-ul se tranzacționează pe orice mișcă economia americană — politica comercială, creșterea, diferența de dobândă dintre Fed și Banxico — plus prețurile petrolului și coridorul uriaș de transferuri din Statele Unite.",
-            "Fiind atât de lichidă, perechea se mișcă repede pe sentimentul global de risc: țintă clasică de carry trade, se întărește în piețe calme și cade brusc în panici. Pentru călători și expeditori de transferuri, marje de 3–6% sunt frecvente la aeroporturi — cursul mid-market de mai jos este reperul cu care se compară.",
+            "Fiind atât de lichidă, perechea reacționează rapid la sentimentul global de risc și poate avea mișcări mari în perioade tensionate. Costurile pentru aeroporturi și transferuri diferă în funcție de furnizor și tranzacție; compară costul total și suma primită de destinatar.",
         ],
         "faq": [
             ("De ce este USD/MXN atât de volatil?",
              "Ratele ridicate din Mexic atrag bani de carry pe termen scurt, care pleacă repede în perioade de stres; peso-ul este și activul de referință pentru tot comerțul și știrile politice SUA–Mexic. Combinația îl face lichid, dar nervos — mișcările zilnice mari sunt normale, nu o defecțiune."),
             ("Care este cel mai ieftin mod de a trimite dolari în Mexic?",
-             "Serviciile specializate de transfer bat constant băncile și ghișeele de transfer în numerar pe acest coridor. Compară suma livrată cu cursul mid-market: la un transfer de 300 de dolari, diferența dintre o ofertă corectă și o marjă de 5% poate fi un salariu zilnic local întreg."),
+             'Costurile variază în funcție de furnizor, sumă și tipul transferului. Compară rata oferită, comisioanele și suma primită înainte de a alege.'),
         ],
     },
     # ───────────────────────── USD → PHP ─────────────────────────
     "USD-PHP": {
         "title": "USD în PHP — cursul de schimb dolar american–peso filipinez și convertor",
-        "description": "Convertește dolari americani în pesos filipinezi cu cursuri live: cursul USD/PHP de azi, un calculator gratuit, tabele de sume uzuale și ce mișcă peso-ul.",
+        "description": "Convertește dolari americani în pesos filipinezi cu cursuri orientative: cursul USD/PHP de azi, un calculator gratuit, tabele de sume uzuale și ce mișcă peso-ul.",
         "h1": "USD în PHP — convertește dolari americani în pesos filipinezi",
         "intro": [
             "Peso-ul filipinez e ancorat de unul dintre cele mai mari fluxuri de transferuri din lume: milioane de lucrători filipinezi de peste hotare trimit bani acasă, iar aceste afluxuri în dolari sunt un pilon al economiei. USD/PHP se tranzacționează în consecință pe apetitul global de risc, pe prețurile petrolului (Filipinele sunt importator net) și pe politica Bangko Sentral ng Pilipinas.",
@@ -185,11 +184,11 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → GBP ────────────────────────
     "EUR-GBP": {
         "title": "EUR în GBP — cursul de schimb euro–liră sterlină și convertor",
-        "description": "Convertește euro în lire sterline cu cursuri live: cursul EUR/GBP de azi, un calculator gratuit, tabele de sume uzuale și ce mișcă această pereche.",
+        "description": "Convertește euro în lire sterline cu cursuri orientative: cursul EUR/GBP de azi, un calculator gratuit, tabele de sume uzuale și ce mișcă această pereche.",
         "h1": "EUR în GBP — convertește euro în lire sterline",
         "intro": [
-            "EUR/GBP este cross-ul european clasic: două economii care își trimit reciproc circa jumătate din comerț, despărțite de o singură graniță valutară. Fiind ambele valute dezvoltate, cu inflație mică, perechea se mișcă mult mai puțin decât cross-urile dolarului — este, în esență, un pariu pe sorțile relative ale zonei euro și ale Regatului Unit.",
-            "Diferența de dobândă dintre BCE și Bank of England conduce cea mai mare parte a trendului, în timp ce știrile politice și fiscale britanice produc vârfurile. Pentru navetiștii transmaneci, pensionari și afaceri, stabilitatea perechii face ca diferențele mici de curs să conteze și mai mult: o marjă de 1% reprezintă o mare parte din mișcarea totală anuală.",
+            "EUR/GBP este cross-ul european clasic dintre zona euro și Regatul Unit. Legăturile comerciale dintre ele sunt importante, dar ponderea depinde de indicatorul folosit. Fiind ambele valute dezvoltate, cu inflație mică, perechea se mișcă mult mai puțin decât cross-urile dolarului — este, în esență, un pariu pe sorțile relative ale zonei euro și ale Regatului Unit.",
+            'Costurile variază în funcție de furnizor, sumă și tipul transferului. Compară rata oferită, comisioanele și suma primită înainte de a alege.',
         ],
         "faq": [
             ("De ce este EUR/GBP mai liniștit decât EUR/USD?",
@@ -201,11 +200,11 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → CHF ────────────────────────
     "EUR-CHF": {
         "title": "EUR în CHF — cursul de schimb euro–franc elvețian și convertor",
-        "description": "Convertește euro în franci elvețieni cu cursuri live: cursul EUR/CHF de azi, un calculator gratuit, tabele de sume uzuale și rolul SNB în această pereche.",
+        "description": "Convertește euro în franci elvețieni cu cursuri orientative: cursul EUR/CHF de azi, un calculator gratuit, tabele de sume uzuale și rolul SNB în această pereche.",
         "h1": "EUR în CHF — convertește euro în franci elvețieni",
         "intro": [
             "EUR/CHF este testul litmus al refugiului european: ori de câte ori crește stresul din zona euro — criza datoriei din 2011, panici bancare, război pe continent — banii trec granița elvețiană, iar perechea scade. Banca Națională Elvețiană o urmărește mai atent decât orice alt curs și a intervenit de repetate ori ca francul să nu sufoce exporturile elvețiene.",
-            "Istoria modernă a perechii e dramatică: o podea la 1,20 din 2011, apoi abandonarea ei în ianuarie 2015, care a produs o prăbușire-fulger de 20–30% în câteva minute. De atunci, francul se tranzacționează ca un adăpost curat, uneori prea puternic — iar SNB rămâne participant activ pe această piață.",
+            "Istoria recentă a perechii include pragul de 1,20 față de euro, în vigoare din 2011 până în ianuarie 2015. Schimbarea regimului a provocat mișcări bruște ale cursului de schimb.",
         ],
         "faq": [
             ("De ce interesează SNB atât de mult EUR/CHF?",
@@ -217,7 +216,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → PLN ────────────────────────
     "EUR-PLN": {
         "title": "EUR în PLN — cursul de schimb euro–złoty polonez și convertor",
-        "description": "Convertește euro în złoty polonez cu cursuri live: cursul EUR/PLN de azi, un calculator gratuit, tabele de sume uzuale și ce mișcă zloty-ul.",
+        "description": "Convertește euro în złoty polonez cu cursuri orientative: cursul EUR/PLN de azi, un calculator gratuit, tabele de sume uzuale și ce mișcă zloty-ul.",
         "h1": "EUR în PLN — convertește euro în złoty polonez",
         "intro": [
             "Polonia este a șasea economie a Uniunii Europene care încă își folosește propria monedă, iar złoty-ul este cel mai tranzacționat dintre valutele non-euro ale UE. EUR/PLN se tranzacționează pe diferența de dobândă față de National Bank of Poland, pe fondurile UE care curg spre est, pe comenzile fabricilor germane pentru industria poloneză și pe riscul geopolitic regional.",
@@ -233,23 +232,23 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── GBP → JPY ────────────────────────
     "GBP-JPY": {
         "title": "GBP în JPY — cursul de schimb liră sterlină–yen japonez și convertor",
-        "description": "Convertește lire sterline în yeni japonezi cu cursuri live: cursul GBP/JPY de azi, un calculator gratuit, tabele de sume și ce mișcă perechea volatilă.",
+        "description": "Convertește lire sterline în yeni japonezi cu cursuri orientative: cursul GBP/JPY de azi, un calculator gratuit, tabele de sume și ce mișcă perechea volatilă.",
         "h1": "GBP în JPY — convertește lire sterline în yeni japonezi",
         "intro": [
             "GBP/JPY — traderii de altădată îl numeau „bestia” sau „dragonul” — este una dintre cele mai volatile perechi majore. Suprapune două motoare de risc: sensibilitatea sterlinei la știrile politice și fiscale britanice și rolul yenului de monedă de finanțare a lumii, care îl face să se balanseze puternic ori de câte ori sentimentul global se răstâlnește.",
-            "Perechea e favorita carry trade-ului: împrumuti yeni la rate aproape de zero ca să cumperi lire cu randament mai mare. Funcționează până când o criză îi obligă pe toți să demonteze odată, de aceea GBP/JPY tinde să urmeze anii întregi și să cadă violent în săptămâni. Dimensiunea poziției și momentul contează aici mai mult decât la aproape orice altă pereche majoră.",
+            "Strategiile carry pot folosi diferențele dintre ratele dobânzilor valutelor. GBP/JPY este influențată de știrile din Regatul Unit și Japonia, precum și de sentimentul piețelor globale; cursul se poate mișca în ambele direcții. Rezultatul depinde de condițiile pieței, mărimea poziției și momentul ales.",
         ],
         "faq": [
             ("De ce este GBP/JPY mai volatil decât USD/JPY?",
-             "Pentru că înmulțește două volatilități. Sterlina adaugă riscul politic și economic specific britanic peste sentimentul global care conduce deja USD/JPY. Perechea nu are nicio economie-ancoră comună, deci se tranzacționează aproape pur pe diferențe de rate și pe sentiment — ingrediente pentru mișcări mari."),
+             "GBP/JPY este influențată de factori din Regatul Unit și Japonia, precum și de sentimentul global care afectează și USD/JPY. Nu există o regulă fixă potrivit căreia una dintre perechi este întotdeauna mai volatilă; ambele se pot mișca puternic în funcție de condiții."),
             ("Ce este carry trade-ul în GBP/JPY?",
-             "Împrumutul de yeni la rate japoneze aproape de zero și investiția în lire la rate britanice mai mari, încasând diferența. Este profitabil cât timp piețele sunt calme și punitiv când nu sunt: în episoadele de evitare a riscului, yenul sare pe măsură ce pozițiile de carry se demontează — frecvent cu 10% sau mai mult față de liră în câteva luni."),
+             "O strategie carry presupune împrumutul unei monede cu dobândă mai mică și investirea într-o monedă cu dobândă mai mare. Dobânzile și cursurile se pot schimba, iar strategia poate genera pierderi, nu doar randamentele așteptate."),
         ],
     },
     # ───────────────────────── AUD → JPY ────────────────────────
     "AUD-JPY": {
         "title": "AUD în JPY — cursul de schimb dolar australian–yen japonez și convertor",
-        "description": "Convertește dolari australieni în yeni japonezi cu cursuri live: cursul AUD/JPY de azi, un calculator gratuit, tabele de sume și ce mișcă barometrul de risc.",
+        "description": "Convertește dolari australieni în yeni japonezi cu cursuri orientative: cursul AUD/JPY de azi, un calculator gratuit, tabele de sume și ce mișcă barometrul de risc.",
         "h1": "AUD în JPY — convertește dolari australieni în yeni japonezi",
         "intro": [
             "AUD/JPY este cel mai pur barometru de risc al pieței valutare. Dolarul australian reprezintă creșterea globală și cererea de materii prime — mai ales cererea industrială chineză — în timp ce yenul reprezintă siguranța. Când economia mondială se extinde, perechea urcă; când lovește panica, cade mai repede decât aproape orice alt cross major.",

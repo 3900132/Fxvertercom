@@ -217,7 +217,7 @@ ARTICLES_B2["KWD"] = {
 ARTICLES_B2["KZT"] = {
     "sections": [
         ("h", "Sejarah singkat tenge Kazakhstan"),
-        ("p", "Kazakhstan menjadi republik pertama di Asia Tengah bekas Uni Soviet yang meluncurkan mata uangnya sendiri, memperkenalkan tenge pada 15 November 1993 untuk menggantikan rubel Rusia. Namanya berbagi akar Turkik kuno dengan kata Rusia untuk uang itu sendiri — pengingat betapa dalam tradisi perdagangan kawasan ini."),
+        ("p", "Kazakhstan memperkenalkan tenge pada 15 November 1993 untuk menggantikan rubel Rusia. Namanya berakar dari bahasa Turkik kuno."),
         ("p", "Dua dekade pertama tenge bertepatan dengan boom minyak: Kazakhstan tumbuh menjadi salah satu pengekspor minyak mentah signifikan dunia, Bank Nasional mengumpulkan cadangan, dan bertahun-tahun tenge diperdagangkan dalam koridor terkendali terhadap dolar. Runtuhnya harga minyak 2014–2015 mengakhiri itu: setelah devaluasi, tenge dibiarkan mengambang pada Agustus 2015 dan bank sentral beralih ke penargetan inflasi."),
         ("p", "Tahun-tahun terkini penuh gejolak — kerusuhan sipil Januari 2022, limpahan dampak perang di Ukraina, dan lonjakan inflasi yang memaksa Bank Nasional menaikkan suku bunga secara agresif. Lewat semuanya, tenge tetap menjadi mata uang paling likuid di kawasan, dengan pasar yang berfungsi dan cadangan dalam di belakangnya."),
         ("h", "Apa yang memengaruhi nilai tukar KZT"),
@@ -238,7 +238,7 @@ ARTICLES_B2["KZT"] = {
         ("Mengapa tenge jatuh sangat tajam pada 2015?",
          "Harga minyak yang turun memangkas pendapatan dolar negara, dan mempertahankan patokan lama menjadi tidak terbantahkan lagi. Setelah devaluasi, bank sentral membiarkan pasar menentukan kurs dan beralih ke penargetan inflasi."),
         ("Kapan tenge diperkenalkan?",
-         "Pada 15 November 1993, menggantikan rubel Rusia — Kazakhstan adalah republik bekas Soviet Asia Tengah pertama yang menerbitkan mata uangnya sendiri."),
+         "Pada 15 November 1993 untuk menggantikan rubel Rusia."),
     ],
 }
 

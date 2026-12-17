@@ -21,7 +21,7 @@ In EUR/USD 1.0850, the **big figure** is 1.08 and the last two digits — the pi
 
 ## Why you see one rate and the market sees two
 
-Professional markets quote **two prices**: the bid (what buyers pay) and the ask (what sellers accept). The gap between them is the **spread** — the market's own transaction cost. For EUR/USD it can be a fraction of a pip; for an exotic pair it can be hundreds of times wider.
+Professional markets quote **two prices**: the bid (the price at which a dealer is willing to buy) and the ask (the price at which a dealer is willing to sell). The gap between them is the **spread** — the market's own transaction cost. For EUR/USD it can be a fraction of a pip; for an exotic pair it can be hundreds of times wider.
 
 When you exchange money as a customer, you usually see **one rate**. That rate is the mid-market rate plus the provider's margin. The wider the gap between the mid-market rate and the rate you are offered, the more the conversion actually costs — regardless of what the fee column says.
 
@@ -31,9 +31,9 @@ Most currency pairs are not traded directly. If you want to convert Danish krone
 
 ## A practical reading routine
 
-1. Find the **mid-market rate** for your pair (Fxverter, Google, or any reference source)
-2. Get the provider's **total received** amount for your transfer
-3. Divide the received amount by what the mid-market rate would give — the gap is the true cost
-4. Repeat with a second provider; the gap, not the fee, decides the winner
+- Find the **mid-market rate** for your pair (Fxverter, Google, or any reference source)
+- Get the provider's **total received** amount for your transfer
+- Divide the received amount by what the mid-market rate would give — the gap is the true cost
+- Repeat with a second provider; the gap, not the fee, decides the winner
 
 Once you can read a quote this way, "no commission" marketing stops working on you — because you are no longer looking at the number they want you to see.

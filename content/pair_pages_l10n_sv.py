@@ -8,44 +8,43 @@ nycklar. build-lang-pages.py slår ihop allt med PAIR_UI / PAIR_CONTENT.
 """
 
 PAIR_UI_L10N = {
-    "pairConvert": "Omvandlare i realtid",
-    "pairRateHead": "Aktuell växelkurs",
-    "pairAsOf": "Referenskurs per {d}. Omvandlaren ovan hämtar alltid den senaste kursen — tabellerna nedan är en ögonblicksbild vid byggtillfället och enbart till orientering.",
+    "pairConvert": 'Omvandlare med referenskurs',
+    "pairRateHead": 'Referensväxelkurs',
+    "pairAsOf": 'Referenskurs per {d}. Omvandlaren hämtar en kurs från en tillgänglig dataleverantör; tabellerna nedan är en ögonblicksbild vid byggtillfället och endast till orientering.',
     "pairAmounts": "Vanliga belopp: {f} till {t}",
     "pairReverse": "Vanliga belopp: {t} till {f}",
     "pairMore": "Fler {f}-omvandlingar",
     "pairMorePairs": "Fler valutapar",
     "pairIntroHead": "Om växelkursen {f}/{t}",
     "pairCurLinks": "Valutasidor",
-    "pairMetaTmpl": ("Omvandla {f} till {t} med aktuella kurser: dagens {f}/{t}-kurs, en gratis kalkylator, "
-                     "tabeller med vanliga belopp och vad som driver det här valutaparet."),
+    "pairMetaTmpl": ('Omvandla {f} till {t} med en publicerad referenskurs: referenskursen för {f}/{t}, en kostnadsfri kalkylator, tabeller med vanliga belopp och faktorer som påverkar paret.'),
 }
 
 PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → EUR ─────────────────────────
     "USD-EUR": {
         "title": "USD till EUR — dagens kurs, gratis omvandlare och beloppstabeller",
-        "description": "Omvandla amerikanska dollar till euro med aktuella kurser: dagens USD/EUR-kurs, en gratis kalkylator, beloppstabeller och vad som driver paret.",
+        "description": "Omvandla amerikanska dollar till euro med indikativa kurser: dagens USD/EUR-kurs, en gratis kalkylator, beloppstabeller och vad som driver paret.",
         "h1": "USD till EUR — omvandla amerikanska dollar till euro",
         "intro": [
-            "USD/EUR är världens mest omsatta valutapar — ungefär en fjärdedel av all valutahandel — vilket är skälet till att det har de snälaste spreadarna och den djupaste marknaden av alla omvandlingar. Kursen är helt enkelt priset på en amerikansk dollar uttryckt i euro, satt kontinuerligt av global handel, investeringsflöden och räntegapet mellan den amerikanska centralbanken (Fed) och Europeiska centralbanken.",
-            "Vid vardagsomvandlingar är den praktiska frågan vilket påslag du betalar gentemot den senkurs som visas här. Banker lägger typiskt till 1–4 procent; kort- och överföringstjänster varierar kraftigt. Att kontrollera den aktuella kursen före ett köp eller en överföring avslöjar omedelbart om en offert är rimlig.",
+            "USD/EUR är världens mest omsatta valutapar — ungefär en fjärdedel av all valutahandel — vilket är skälet till att det har de snävaste spreadarna och den djupaste marknaden av alla omvandlingar. Kursen är helt enkelt priset på en amerikansk dollar uttryckt i euro, satt kontinuerligt av global handel, investeringsflöden och räntegapet mellan den amerikanska centralbanken (Fed) och Europeiska centralbanken.",
+            "Vid vardagsomvandlingar är den praktiska frågan vilket påslag du betalar gentemot den mittkurs som visas här. Kostnaderna varierar mellan leverantörer och överföringar. Jämför erbjuden kurs, alla avgifter och det slutliga beloppet som tas emot.",
         ],
         "faq": [
             ("Hur bestäms växelkursen USD till EUR?",
              "Kursen flyter fritt — utbudet och efterfrågan på de två valutorna sätter priset dygnet runt, påverkat framför allt av Fed:s och ECB:s räntepolitik, inflationen på båda sidor om Atlanten och den globala riskstämningen. Det finns inget fast eller styrt mål."),
             ("När är den bästa tidpunkten att växla USD till EUR?",
-             "Likviditeten är störst och spreadarna snälaste under överlappningen mellan den europeiska och amerikanska handelssessionen (ungefär 13:00–17:00 UTC). Ingen kan tillförlitligt förutsäga kortsiktiga riktningar, så vid stora belopp är det säkrare att växla i omgångar än att vänta på en bättre dag."),
+             "Likviditeten är störst och spreadarna är som snävast under överlappningen mellan den europeiska och amerikanska handelssessionen (ungefär 13:00–17:00 UTC). Ingen kan tillförlitligt förutsäga kortsiktiga riktningar, så vid stora belopp är det säkrare att växla i omgångar än att vänta på en bättre dag."),
         ],
     },
     # ───────────────────────── USD → GBP ─────────────────────────
     "USD-GBP": {
-        "title": "USD till GBP — pundkurs i realtid, omvandlare och vanliga belopp",
-        "description": "Omvandla amerikanska dollar till brittiska pund med aktuella kurser: USD/GBP-kursen i dag, en gratis kalkylator, beloppstabeller och vad som driver pundet.",
+        "title": "USD till GBP — pundkurs med indikativa kurser, omvandlare och vanliga belopp",
+        "description": "Omvandla amerikanska dollar till brittiska pund med indikativa kurser: USD/GBP-kursen i dag, en gratis kalkylator, beloppstabeller och vad som driver pundet.",
         "h1": "USD till GBP — omvandla amerikanska dollar till brittiskt pund",
         "intro": [
             "Kursen mellan dollar och pund, kallad ”cable” efter den transatlantiska telegrafkabel som först förde den på 1860-talet, är en av världens äldsta kontinuerligt noterade växelkurser. I dag speglar den räntegapet mellan Fed och Bank of England, den brittiska inflationen och tillståndet i Storbritanniens handel och statsfinanser.",
-            "Sterling handlas mest aktivt under Londons börsstimmar, och paret är benäget att göra skarpa rörelser kring brittisk konjunkturdata och finanspolitiska besked. Att jämföra en offert mot senkursen nedan är det snabbaste sättet att se hur stort påslag en leverantör tar.",
+            "Sterling handlas mest aktivt under Londons börsstimmar, och paret är benäget att göra skarpa rörelser kring brittisk konjunkturdata och finanspolitiska besked. Att jämföra en offert mot mittkursen nedan är det snabbaste sättet att se hur stort påslag en leverantör tar.",
         ],
         "faq": [
             ("Varför är ett brittiskt pund värt mer än en amerikansk dollar?",
@@ -56,12 +55,12 @@ PAIR_CONTENT_L10N = {
     },
     # ───────────────────────── USD → JPY ─────────────────────────
     "USD-JPY": {
-        "title": "USD till JPY — yenkurs i realtid, kalkylator och beloppstabeller",
-        "description": "Omvandla amerikanska dollar till japanska yen med aktuella kurser: USD/JPY-kursen i dag, en gratis kalkylator, beloppstabeller och vad som driver yenen.",
+        "title": "USD till JPY — yenkurs med indikativa kurser, kalkylator och beloppstabeller",
+        "description": "Omvandla amerikanska dollar till japanska yen med indikativa kurser: USD/JPY-kursen i dag, en gratis kalkylator, beloppstabeller och vad som driver yenen.",
         "h1": "USD till JPY — omvandla amerikanska dollar till japanska yen",
         "intro": [
             "USD/JPY är världens näst mest omsatta valutapar och den klassiska måttstocken för räntegapet mellan USA och Japan. Eftersom de japanska räntorna legat nära noll i årtionden blev yenen världens favoritfinansieringsvaluta — den försvagas när marknaderna är trygga och stärks kraftigt när kriser rullar upp de positionerna.",
-            "Paret följs också med tanke på officiella japanska interventioner: finansministeriet har upprepade gånger köpt yen när den fallit för långt, för snabbt. Stora omvandlingar bör kontrolleras mot senkursen, eftersom detaljhandelspåslagen på JPY kan vara vilseledande breda.",
+            "Paret följs också med tanke på officiella japanska interventioner: finansministeriet har upprepade gånger köpt yen när den fallit för långt, för snabbt. Stora omvandlingar bör kontrolleras mot mittkursen, eftersom detaljhandelspåslagen på JPY kan vara vilseledande breda.",
         ],
         "faq": [
             ("Varför faller yenen ibland så kraftigt mot dollarn?",
@@ -81,35 +80,35 @@ PAIR_CONTENT_L10N = {
         ],
         "faq": [
             ("Är kinesiska yuan fritt konvertibel?",
-             "Inte helt. Handelsrelaterad växling är enkel, men investeringsflöden över gränsen styrs av kvoter och godkännanden. Därför handlas offshore-varianten (CNH) till ett något annat pris än onshore-CNY — gapet visar hur dyrt det är att flytta pengar över gränsen."),
+             "Inte helt. Handelsrelaterad växling är enkel, men investeringsflöden över gränsen omfattas av kapitalregler och andra restriktioner. Därför handlas offshore-varianten (CNH) till ett något annat pris än onshore-CNY — gapet visar hur dyrt det är att flytta pengar över gränsen."),
             ("Varför rör sig USD/CNY knappt jämfört med andra par?",
              "Eftersom centralbanken styr den. Den dagliga fixingskursen och handelsbandet håller kursen stabil relativt dollarn, i linje med Kinas preferens för förutsägbarhet i handeln. Styrt betyder inte fixerat: över månader och år tenderar kursen ändå att följa grundförutsättningarna."),
         ],
     },
     # ───────────────────────── USD → INR ─────────────────────────
     "USD-INR": {
-        "title": "USD till INR — rupiekurs i realtid, omvandlare och vanliga belopp",
-        "description": "Omvandla amerikanska dollar till indiska rupier med aktuella kurser: USD/INR-kursen i dag, en gratis kalkylator, beloppstabeller och vad som driver rupien.",
+        "title": "USD till INR — rupiekurs med indikativa kurser, omvandlare och vanliga belopp",
+        "description": "Omvandla amerikanska dollar till indiska rupier med indikativa kurser: USD/INR-kursen i dag, en gratis kalkylator, beloppstabeller och vad som driver rupien.",
         "h1": "USD till INR — omvandla amerikanska dollar till indiska rupier",
         "intro": [
             "USD/INR är en av världens viktigaste överföringskorridorer — Indien tar emot fler hemöverföringar än något annat land — och ett hårt handlat tillväxtmarknadspar. Indiens centralbank (Reserve Bank of India) styr volatiliteten snarare än nivån: den jämnar ut skarpa rörelser med sina reserver men låter rupien hitta sin långsiktiga trend.",
-            "Rupiens långsiktiga berättelse är en gradvis försvagning mot dollarn, driven av inflationsdifferenser och Indiens bytesbalans, avbruten av globala riskhändelser. För den som skickar pengar till Indien är gapet mellan senkursen och den erbjudna kursen där den verkliga kostnaden gömmer sig.",
+            "Rupiens långsiktiga berättelse är en gradvis försvagning mot dollarn, driven av inflationsdifferenser och Indiens bytesbalans, avbruten av globala riskhändelser. För den som skickar pengar till Indien är gapet mellan mittkursen och den erbjudna kursen där den verkliga kostnaden gömmer sig.",
         ],
         "faq": [
             ("Varför försvagas indiska rupien över tid?",
              "Framför allt på grund av inflationsdifferenser och handelsunderskottet: Indien importerar långt mer än det exporterar, och skillnaden finansieras av kapitalinflöden. RBI jämnar ut vägen, men över årtionden har rupien stadigt försvagats mot dollarn — normalt för en utvecklingsekonomi."),
             ("Hur får jag den bästa kursen när jag skickar pengar till Indien?",
-             "Jämför den erbjudna kursen mot senkursen innan du skickar, inte bara avgifterna. Specialiserade överföringstjänster slår vanligtvis banköverföringarna på den här korridoren, och redan 1 procents skillnad väger tungt vid återkommande familjeöverföringar under ett år."),
+             "Jämför den erbjudna kursen mot mittkursen innan du skickar, inte bara avgifterna. Kurs och avgifter varierar mellan leverantörer och överföringar. Jämför det slutliga beloppet efter alla avgifter innan du väljer."),
         ],
     },
     # ───────────────────────── USD → CAD ─────────────────────────
     "USD-CAD": {
         "title": "USD till CAD — looniekurs, gratis omvandlare och beloppstabeller",
-        "description": "Omvandla amerikanska dollar till kanadensiska dollar i realtid: USD/CAD-kursen i dag, en gratis kalkylator, beloppstabeller och vad som driver loonien.",
+        "description": "Omvandla amerikanska dollar till kanadensiska dollar med indikativa kurser: USD/CAD-kursen i dag, en gratis kalkylator, beloppstabeller och vad som driver loonien.",
         "h1": "USD till CAD — omvandla amerikanska dollar till kanadensiska dollar",
         "intro": [
             "USD/CAD — i valutajargongen ”loonie” — är ett av världens fem mest omsatta par och vilar på en av jordens största handelsrelationer. Kanada skickar omkring tre fjärdedelar av sin export till USA, så paret handlas tungt på amerikansk tillväxt, energipriser (Kanada är en stor oljeexportör) och räntegapet mellan Fed och Kanadas centralbank.",
-            "När oljan stiger tenderar CAD att stärkas; när global tillväxtoro slår till försvagas den med råvaruvalutorna i stort. Paret är likvidt dygnet runt, och offerter inom en bråkdel av en procent från senkursen är lätta att hitta — breda påslag är därför alltid värda att ifrågasätta.",
+            "När oljan stiger tenderar CAD att stärkas; när global tillväxtoro slår till försvagas den med råvaruvalutorna i stort. Paret är likvidt dygnet runt, och offerter inom en bråkdel av en procent från mittkursen är lätta att hitta — breda påslag är därför alltid värda att ifrågasätta.",
         ],
         "faq": [
             ("Varför kallas kanadensiska dollar loonie?",
@@ -120,8 +119,8 @@ PAIR_CONTENT_L10N = {
     },
     # ───────────────────────── USD → AUD ─────────────────────────
     "USD-AUD": {
-        "title": "USD till AUD — aussiekurs i realtid, kalkylator och tabeller",
-        "description": "Omvandla amerikanska dollar till australiska dollar i realtid: dagens USD/AUD-kurs, en gratis kalkylator, beloppstabeller och vad som driver aussien.",
+        "title": "USD till AUD — aussiekurs med indikativa kurser, kalkylator och tabeller",
+        "description": "Omvandla amerikanska dollar till australiska dollar med indikativa kurser: dagens USD/AUD-kurs, en gratis kalkylator, beloppstabeller och vad som driver aussien.",
         "h1": "USD till AUD — omvandla amerikanska dollar till australiska dollar",
         "intro": [
             "Den australiska dollarn är den klassiska råvaruvalutan: dess öden följer exporten av järnmalm, kol och gas och framför allt den kinesiska efterfrågan på dem. USD/AUD är därmed en av de renaste realtidsindikatorerna på den globala riskaptiten — aussien stärks när världshandeln går bra och försvagas i riskavvikelser.",
@@ -137,11 +136,11 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → CHF ─────────────────────────
     "USD-CHF": {
         "title": "USD till CHF — francens kurs, gratis omvandlare och beloppstabeller",
-        "description": "Omvandla amerikanska dollar till schweiziska franc i realtid: USD/CHF-kursen i dag, en gratis kalkylator, beloppstabeller och vad som driver francen.",
+        "description": "Omvandla amerikanska dollar till schweiziska franc med indikativa kurser: USD/CHF-kursen i dag, en gratis kalkylator, beloppstabeller och vad som driver francen.",
         "h1": "USD till CHF — omvandla amerikanska dollar till schweiziska franc",
         "intro": [
             "Schweiziska francen är världens främsta trygghetsvaluta: när krig, bankstress eller marknadspanik slår till flyter pengar till Schweiz och CHF stärks. USD/CHF tenderar därför att falla i globala kriser även när dollarn själv är en tillflyktsort — francen är helt enkelt det starkare skyddsrummet.",
-            "Schweiz nationalbank formar kursen aktivt, från det berömda eurogolvet 2011–2015 till omfattande interventioner sedan dess. För omvandlingar påminner Schweiz också om att ett rikt lands valutapar ändå kan bära breda detaljhandelspåslag, särskilt på flygplatser och hotell — kontrollera alltid senkursen som referens.",
+            "Schweiz nationalbank formar kursen aktivt, från det berömda eurogolvet 2011–2015 till omfattande interventioner sedan dess. För omvandlingar påminner Schweiz också om att ett rikt lands valutapar ändå kan bära breda detaljhandelspåslag, särskilt på flygplatser och hotell — kontrollera alltid mittkursen som referens.",
         ],
         "faq": [
             ("Varför räknas schweiziska francen som en trygg hamn?",
@@ -152,43 +151,43 @@ PAIR_CONTENT_L10N = {
     },
     # ───────────────────────── USD → MXN ─────────────────────────
     "USD-MXN": {
-        "title": "USD till MXN — pesokurs i realtid, omvandlare och vanliga belopp",
-        "description": "Omvandla amerikanska dollar till mexikanska pesos i realtid: USD/MXN-kursen i dag, en gratis kalkylator, beloppstabeller och vad som driver peson.",
+        "title": "USD till MXN — pesokurs med indikativa kurser, omvandlare och vanliga belopp",
+        "description": "Omvandla amerikanska dollar till mexikanska pesos med indikativa kurser: USD/MXN-kursen i dag, en gratis kalkylator, beloppstabeller och vad som driver peson.",
         "h1": "USD till MXN — omvandla amerikanska dollar till mexikanska pesos",
         "intro": [
             "USD/MXN är det mest omsatta tillväxtmarknadsparet i Amerika och ett av världens mest likvida. Peson handlas på allt som rör den amerikanska ekonomin — handelspolitik, tillväxt, räntegapet mellan Fed och Mexikos centralbank (Banxico) — plus oljepriser och den enorma överföringskorridoren från USA.",
-            "Eftersom paret är så likvidt reagerar det snabbt på den globala riskstämningen: det är ett klassiskt carry-mål som stärks i lugna marknader och kollapsar brant i panik. För resenärer och överföringsskickare är påslag om 3–6 procent vanliga på flygplatserna — senkursen nedan är riktmärket att jämföra mot.",
+            "Eftersom paret är så likvidt reagerar det snabbt på den globala riskstämningen: det är ett klassiskt carry-mål som stärks i lugna marknader och kollapsar brant i panik. För resenärer och överföringsskickare är kostnaderna för valutaväxling på flygplatser varierar mellan leverantörer och transaktioner. Jämför kurs, avgifter och slutbelopp.",
         ],
         "faq": [
             ("Varför är USD/MXN så volatilt?",
              "Höga räntor i Mexiko lockar kortfristiga carry-pengar som drar iväg snabbt i stress; peson är dessutom referenstillgången för hela handeln och den politiska nyhetsströmmen mellan USA och Mexiko. Kombinationen gör den likvid men lättstörd — stora dagsrörelser är normala, inte ett fel."),
             ("Vilket är det billigaste sättet att skicka dollar till Mexiko?",
-             "Specialiserade överföringstjänster slår banker och kontanttransferbutiker regelbundet på den här korridoren. Jämför det belopp som anländer mot senkursen: på en överföring på 300 dollar kan skillnaden mellan en rimlig offert och ett påslag på 5 procent motsvara en hel dagslön på plats."),
+             "Kurs och avgifter varierar mellan leverantörer och överföringar. Jämför det slutliga beloppet efter alla avgifter med beloppet som erbjuds."),
         ],
     },
     # ───────────────────────── USD → PHP ─────────────────────────
     "USD-PHP": {
         "title": "USD till PHP — pesoskursen i dag, kalkylator och beloppstabeller",
-        "description": "Omvandla amerikanska dollar till filippinska pesos i realtid: USD/PHP-kursen i dag, en gratis kalkylator, beloppstabeller och vad som driver peson.",
+        "description": "Omvandla amerikanska dollar till filippinska pesos med indikativa kurser: USD/PHP-kursen i dag, en gratis kalkylator, beloppstabeller och vad som driver peson.",
         "h1": "USD till PHP — omvandla amerikanska dollar till filippinska pesos",
         "intro": [
             "Den filippinska peson bär upp av ett av världens största överföringsflöden: miljontals filippinska arbetare utomlands skickar pengar hem, och de dollarinflödena är en pelare i ekonomin. USD/PHP handlas därför på global riskaptit, oljepriser (Filippinerna är nettoimportör) och politiken från Bangko Sentral ng Pilipinas.",
-            "Den officiella kursen styrs med lätt hand — centralbanken tillåter gradvis anpassning samtidigt som toppar jämnas ut. För OFW-familjer och resenärer är spreadarna mellan leverantörer på den här korridoren breda, så att kontrollera senkursen innan du skickar är det enskilt enklaste sättet att spara.",
+            "Den officiella kursen styrs med lätt hand — centralbanken tillåter gradvis anpassning samtidigt som toppar jämnas ut. Vid en överföring bör du jämföra leverantörens kurs, alla avgifter och beloppet mottagaren får; en referenskurs visar inte hela transaktionskostnaden.",
         ],
         "faq": [
             ("Hur påverkar hemöverföringarna den filippinska peson?",
              "Stadiga dollarinflöden från utlandarbetare stöder peson och landets betalningsbalans — flera procent av BNP varje år. När den globala risken stiger eller värdländerna försvagas mattas överföringarna av, och peson tenderar att följa efter."),
             ("Är det bättre att växla USD till PHP i USA eller på Filippinerna?",
-             "Det beror på leverantören, inte på landet. På båda sidor av korridoren finns billiga och dyra alternativ; det avgörande talet är hur många pesos mottagaren faktiskt får. Jämför offerterna mot senkursen i stället för att lita på butiken som ligger närmast."),
+             "Det beror på leverantören, inte på landet. På båda sidor av korridoren finns billiga och dyra alternativ; det avgörande talet är hur många pesos mottagaren faktiskt får. Jämför offerterna mot mittkursen i stället för att lita på butiken som ligger närmast."),
         ],
     },
     # ───────────────────────── EUR → GBP ────────────────────────
     "EUR-GBP": {
         "title": "EUR till GBP — pundkurs, kalkylator och tabeller med vanliga belopp",
-        "description": "Omvandla euro till brittiska pund med aktuella kurser: EUR/GBP-kursen i dag, en gratis kalkylator, beloppstabeller och vad som driver paret.",
+        "description": "Omvandla euro till brittiska pund med indikativa kurser: EUR/GBP-kursen i dag, en gratis kalkylator, beloppstabeller och vad som driver paret.",
         "h1": "EUR till GBP — omvandla euro till brittiskt pund",
         "intro": [
-            "EUR/GBP är den klassiska europeiska korsen: två ekonomier som står för ungefär hälften av varandras handel, skilda av en enda valutagräns. Eftersom båda är utvecklade låginflationsvalutor rör sig paret betydligt mindre än dollarkorsen — i grunden är det ett spel på eurozonens och Storbritanniens relativa öden.",
+            "EUR/GBP är den klassiska europeiska korsen mellan euroområdet och Storbritannien. Handelsförbindelserna är betydande, men andelen beror på vilket mått som används. Eftersom båda är utvecklade låginflationsvalutor rör sig paret betydligt mindre än dollarkorsen — i grunden är det ett spel på eurozonens och Storbritanniens relativa öden.",
             "Räntegapet mellan ECB och Bank of England driver större delen av trenden, medan brittiska politiska och finanspolitiska nyheter orsakar utslagen. För gränsarbetspendlare, pensionärer och företag gör parets stabilitet att små kursskillnader väger ännu tyngre: ett påslag på 1 procent är en stor andel av hela årets rörelse.",
         ],
         "faq": [
@@ -201,7 +200,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → CHF ────────────────────────
     "EUR-CHF": {
         "title": "EUR till CHF — francens kurs, omvandlare och SNB:s roll",
-        "description": "Omvandla euro till schweiziska franc med aktuella kurser: EUR/CHF-kursen i dag, en gratis kalkylator, beloppstabeller och SNB:s roll för paret.",
+        "description": "Omvandla euro till schweiziska franc med indikativa kurser: EUR/CHF-kursen i dag, en gratis kalkylator, beloppstabeller och SNB:s roll för paret.",
         "h1": "EUR till CHF — omvandla euro till schweiziska franc",
         "intro": [
             "EUR/CHF är Europas lackmustest för trygghetshamnar: när stressen i eurozonen stiger — skuldkrisen 2011, bankoro, krig på kontinenten — flyter pengar över den schweiziska gränsen och paret faller. Schweiz nationalbank följer den här kursen noggrannare än någon annan och har upprepade gånger ingripit för att francen inte ska kväva de schweiziska exporterna.",
@@ -216,8 +215,8 @@ PAIR_CONTENT_L10N = {
     },
     # ───────────────────────── EUR → PLN ────────────────────────
     "EUR-PLN": {
-        "title": "EUR till PLN — zlotykurs i realtid, gratis omvandlare och tabeller",
-        "description": "Omvandla euro till polska zloty med aktuella kurser: EUR/PLN-kursen i dag, en gratis kalkylator, beloppstabeller och vad som driver zlotyn.",
+        "title": "EUR till PLN — zlotykurs med indikativa kurser, gratis omvandlare och tabeller",
+        "description": "Omvandla euro till polska zloty med indikativa kurser: EUR/PLN-kursen i dag, en gratis kalkylator, beloppstabeller och vad som driver zlotyn.",
         "h1": "EUR till PLN — omvandla euro till polska zloty",
         "intro": [
             "Polen är EU:s sjätte största ekonomi som fortfarande har en egen valuta, och zlotyn är den mest handlade av unionens icke-eurovalutor. EUR/PLN handlas på räntegapet mot Polens nationalbank (NBP), EU-medel som flyter österut, tyska fabriksorder till den polska industrin och regionens geopolitiska risk.",
@@ -233,7 +232,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── GBP → JPY ────────────────────────
     "GBP-JPY": {
         "title": "GBP till JPY — yenkurs, omvandlare och tabeller för det vilda paret",
-        "description": "Omvandla brittiska pund till japanska yen i realtid: GBP/JPY-kursen i dag, en gratis kalkylator, beloppstabeller och vad som driver det volatila paret.",
+        "description": "Omvandla brittiska pund till japanska yen med indikativa kurser: GBP/JPY-kursen i dag, en gratis kalkylator, beloppstabeller och vad som driver det volatila paret.",
         "h1": "GBP till JPY — omvandla brittiska pund till japanska yen",
         "intro": [
             "GBP/JPY — äldre handlare kallade det ”odjuret” eller ”draken” — är ett av de mest volatila stora valutaparen. Det staplar två riskmotorer ovanpå varandra: sterlings känslighet för brittisk politik och statsfinanser, och yenens roll som världens finansieringsvaluta, som får det att slå ut kraftigt varje gång den globala stämningen vänder.",
@@ -241,7 +240,7 @@ PAIR_CONTENT_L10N = {
         ],
         "faq": [
             ("Varför är GBP/JPY mer volatilt än USD/JPY?",
-             "Eftersom det multiplicerar två volatiliteter. Sterling lägger brittisk politik- och konjunkturrisiko ovanpå den globala riskstämning som redan driver USD/JPY. Paret saknar en gemensam ankarekonomi och handlas därför nästan uteslutande på räntegap och stämning — en recept på stora rörelser."),
+             "Paret kan vara mer volatilt eftersom brittisk politik och konjunktur läggs till den globala riskstämning som redan driver USD/JPY. Paret saknar en gemensam ankarekonomi och handlas därför nästan uteslutande på räntegap och stämning — en recept på stora rörelser."),
             ("Vad är carry-handeln i GBP/JPY?",
              "Att låna yen till nästan nollprocentsränta i Japan och investera i pund till högre brittiska räntor, och komma undan med differensen. Det lönar sig medan marknaderna är lugna och straffar hårt när de inte är det: i riskavvikelser skjuter yenen i höjden när carry-positionerna rullas upp — ofta 10 procent eller mer mot pundet på några månader."),
         ],

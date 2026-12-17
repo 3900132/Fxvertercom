@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>USD a EUR — Tipo de cambio, conversor y tablas | Fxverter</title>
-<meta name="description" content="Convierte dólares estadounidenses a euros con tipos en vivo: el tipo de cambio USD/EUR de hoy, una calculadora gratuita, tablas de importes y qué mueve el par.">
+<meta name="description" content="Convierte dólares estadounidenses a euros con tipos de referencia: el tipo de cambio USD/EUR de hoy, una calculadora gratuita, tablas de importes y qué mueve el par.">
 <link rel="canonical" href="https://fxverter.com/es/currencies/usd-to-eur/">
 <link rel="alternate" hreflang="en" href="https://fxverter.com/currencies/usd-to-eur/">
 <link rel="alternate" hreflang="zh" href="https://fxverter.com/zh/currencies/usd-to-eur/">
@@ -44,7 +44,7 @@
 <meta property="og:site_name" content="Fxverter">
 <meta property="og:url" content="https://fxverter.com/es/currencies/usd-to-eur/">
 <meta property="og:title" content="USD a EUR — Tipo de cambio, conversor y tablas">
-<meta property="og:description" content="Convierte dólares estadounidenses a euros con tipos en vivo: el tipo de cambio USD/EUR de hoy, una calculadora gratuita, tablas de importes y qué mueve el par.">
+<meta property="og:description" content="Convierte dólares estadounidenses a euros con tipos de referencia: el tipo de cambio USD/EUR de hoy, una calculadora gratuita, tablas de importes y qué mueve el par.">
 <meta property="og:image" content="https://fxverter.com/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
@@ -54,18 +54,17 @@
   "@id": "https://fxverter.com/es/currencies/usd-to-eur/#page",
   "url": "https://fxverter.com/es/currencies/usd-to-eur/",
   "name": "USD a EUR — Tipo de cambio, conversor y tablas",
-  "description": "Convierte dólares estadounidenses a euros con tipos en vivo: el tipo de cambio USD/EUR de hoy, una calculadora gratuita, tablas de importes y qué mueve el par.",
+  "description": "Convierte dólares estadounidenses a euros con tipos de referencia: el tipo de cambio USD/EUR de hoy, una calculadora gratuita, tablas de importes y qué mueve el par.",
   "inLanguage": "es",
-  "dateModified": "2026-11-01",
   "isPartOf": {"@type": "WebSite", "name": "Fxverter", "url": "https://fxverter.com/"},
   "about": [
-    {"@type": "Thing", "name": "US Dollar"},
-    {"@type": "Thing", "name": "Euro"}
+    {"@type": "Thing", "name": "dólar estadounidense"},
+    {"@type": "Thing", "name": "euro"}
   ]
 }
 </script>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo se determina el tipo de cambio de USD a EUR?", "acceptedAnswer": {"@type": "Answer", "text": "Flota libremente — la oferta y la demanda de las dos monedas fijan el precio las 24 horas, influidas sobre todo por la política de tipos de la Fed y el BCE, la inflación a ambos lados del Atlántico y el sentimiento global de riesgo. No existe un objetivo fijo ni gestionado."}}, {"@type": "Question", "name": "¿Cuándo es el mejor momento para convertir USD a EUR?", "acceptedAnswer": {"@type": "Answer", "text": "La liquidez es más profunda y los diferenciales más estrechos durante el solape de las horas de negociación europea y estadounidense (aproximadamente de 13:00 a 17:00 UTC). Nadie puede predecir con fiabilidad la dirección a corto plazo, así que con importes grandes es más seguro convertir en partes que esperar un día mejor."}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo se determina el tipo de cambio de USD a EUR?", "acceptedAnswer": {"@type": "Answer", "text": "Flota libremente — la oferta y la demanda de las dos monedas fijan el precio las 24 horas, influidas sobre todo por la política de tipos de la Fed y el BCE, la inflación a ambos lados del Atlántico y el sentimiento global de riesgo. No existe un objetivo fijo ni gestionado."}}, {"@type": "Question", "name": "¿Cuándo es el mejor momento para convertir USD a EUR?", "acceptedAnswer": {"@type": "Answer", "text": "La liquidez suele ser mayor y los diferenciales más estrechos cuando coinciden las sesiones europea y estadounidense (aproximadamente de 13:00 a 17:00 UTC), aunque esto no garantiza un mejor tipo para cada operación. Nadie puede predecir con fiabilidad la dirección a corto plazo; para importes grandes, la decisión de convertir de una vez o en varias operaciones depende de tus necesidades y condiciones."}}]}
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "← Fxverter — Conversor", "item": "https://fxverter.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Todas las divisas", "item": "https://fxverter.com/es/currencies/"}, {"@type": "ListItem", "position": 3, "name": "USD to EUR"}]}
@@ -391,30 +390,30 @@ if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
     <div class="cur-flag" aria-hidden="true">🇺🇸🇪🇺</div>
     <div>
       <h1>USD a EUR — convertir dólares estadounidenses a euros</h1>
-      <div class="sub" data-pf="USD" data-pt="EUR">US Dollar (USD) → Euro (EUR)</div>
+      <div class="sub" data-pf="USD" data-pt="EUR">dólar estadounidense (USD) → euro (EUR)</div>
     </div>
   </div>
-  <h2>Conversor en vivo</h2>
+  <h2>Conversor con tipo de referencia</h2>
   <div class="ratebox">
     <input type="text" inputmode="decimal" id="amt" placeholder="Cantidad en USD" oninput="pairCalc(this.value)">
     <div class="out" id="out"></div>
     <div class="status" id="st">Obteniendo tipos…</div>
   </div>
-  <h2>Tipo de cambio actual</h2>
-  <p class="updstamp" style="margin:-0.5rem 0 1.2rem">1 USD = 0.895090 EUR · Tipo de referencia del 2026-11-01. El conversor en vivo de arriba consulta siempre el tipo más reciente — las tablas de abajo son una instantánea del momento de generación, solo como orientación.</p>
+  <h2>Tipo de cambio de referencia</h2>
+  <p class="updstamp" style="margin:-0.5rem 0 1.2rem">1 USD = 0.933620 EUR · Tipo de referencia del 2026-12-17. El conversor consulta un tipo de un proveedor de datos disponible; las tablas de abajo son una instantánea del momento de generación, solo como orientación. · <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" rel="noopener">ECB</a> · <a href="https://frankfurter.dev/" rel="noopener">Frankfurter</a></p>
   <h2>Importes habituales: USD a EUR</h2>
-<table aria-label="USD to EUR"><thead><tr><th>USD</th><th class="r">EUR</th></tr></thead><tbody><tr><td>1.00 USD</td><td class="r">0.8951 EUR</td></tr><tr><td>5.00 USD</td><td class="r">4.48 EUR</td></tr><tr><td>10.00 USD</td><td class="r">8.95 EUR</td></tr><tr><td>25.00 USD</td><td class="r">22.38 EUR</td></tr><tr><td>50.00 USD</td><td class="r">44.75 EUR</td></tr><tr><td>100.00 USD</td><td class="r">89.51 EUR</td></tr><tr><td>500.00 USD</td><td class="r">447.55 EUR</td></tr><tr><td>1,000 USD</td><td class="r">895.09 EUR</td></tr><tr><td>5,000 USD</td><td class="r">4,475 EUR</td></tr></tbody></table>
+<table aria-label="USD to EUR"><thead><tr><th>USD</th><th class="r">EUR</th></tr></thead><tbody><tr><td>1.00 USD</td><td class="r">0.9336 EUR</td></tr><tr><td>5.00 USD</td><td class="r">4.67 EUR</td></tr><tr><td>10.00 USD</td><td class="r">9.34 EUR</td></tr><tr><td>25.00 USD</td><td class="r">23.34 EUR</td></tr><tr><td>50.00 USD</td><td class="r">46.68 EUR</td></tr><tr><td>100.00 USD</td><td class="r">93.36 EUR</td></tr><tr><td>500.00 USD</td><td class="r">466.81 EUR</td></tr><tr><td>1,000 USD</td><td class="r">933.62 EUR</td></tr><tr><td>5,000 USD</td><td class="r">4,668 EUR</td></tr></tbody></table>
 <h2>Importes habituales: EUR a USD</h2>
-<table aria-label="EUR to USD"><thead><tr><th>EUR</th><th class="r">USD</th></tr></thead><tbody><tr><td>1.00 EUR</td><td class="r">1.12 USD</td></tr><tr><td>5.00 EUR</td><td class="r">5.59 USD</td></tr><tr><td>10.00 EUR</td><td class="r">11.17 USD</td></tr><tr><td>25.00 EUR</td><td class="r">27.93 USD</td></tr><tr><td>50.00 EUR</td><td class="r">55.86 USD</td></tr><tr><td>100.00 EUR</td><td class="r">111.72 USD</td></tr><tr><td>500.00 EUR</td><td class="r">558.60 USD</td></tr><tr><td>1,000 EUR</td><td class="r">1,117 USD</td></tr><tr><td>5,000 EUR</td><td class="r">5,586 USD</td></tr></tbody></table>
-  <h2>Sobre el tipo de cambio US Dollar a Euro</h2>
+<table aria-label="EUR to USD"><thead><tr><th>EUR</th><th class="r">USD</th></tr></thead><tbody><tr><td>1.00 EUR</td><td class="r">1.07 USD</td></tr><tr><td>5.00 EUR</td><td class="r">5.36 USD</td></tr><tr><td>10.00 EUR</td><td class="r">10.71 USD</td></tr><tr><td>25.00 EUR</td><td class="r">26.78 USD</td></tr><tr><td>50.00 EUR</td><td class="r">53.55 USD</td></tr><tr><td>100.00 EUR</td><td class="r">107.11 USD</td></tr><tr><td>500.00 EUR</td><td class="r">535.55 USD</td></tr><tr><td>1,000 EUR</td><td class="r">1,071 USD</td></tr><tr><td>5,000 EUR</td><td class="r">5,355 USD</td></tr></tbody></table>
+  <h2>Sobre el tipo de cambio dólar estadounidense a euro</h2>
   <section class="cur-article" style="border-top:none;padding-top:0;margin-top:0.4rem">
   <p>USD/EUR es el par de divisas más operado del mundo — cerca de un cuarto de todo el volumen de divisa —, y por eso tiene los diferenciales más estrechos y el mercado más profundo de cualquier conversión. El tipo es, sencillamente, el precio de un dólar estadounidense en euros, fijado de forma continua por el comercio global, los flujos de inversión y la brecha de tipos de interés entre la Reserva Federal y el Banco Central Europeo.</p>
-<p>Para las conversiones cotidianas, la pregunta práctica es cuánto margen pagas sobre el tipo medio del mercado que se muestra aquí. Los bancos suelen añadir entre un 1 % y un 4 %; las tarjetas y los servicios de transferencia varían mucho. Consultar el tipo en vivo antes de una compra o una transferencia te dice al instante si una oferta es justa.</p>
+<p>Para las conversiones cotidianas, compara el margen y las comisiones con el tipo de referencia que se muestra aquí. Los costes varían según el proveedor y la transferencia. El tipo medio sirve como referencia; para valorar una oferta también hay que tener en cuenta las comisiones, el importe recibido y las condiciones.</p>
   </section>
   <section class="cur-article">
   <h2>Preguntas frecuentes</h2>
   <details><summary>¿Cómo se determina el tipo de cambio de USD a EUR?</summary><p>Flota libremente — la oferta y la demanda de las dos monedas fijan el precio las 24 horas, influidas sobre todo por la política de tipos de la Fed y el BCE, la inflación a ambos lados del Atlántico y el sentimiento global de riesgo. No existe un objetivo fijo ni gestionado.</p></details>
-  <details><summary>¿Cuándo es el mejor momento para convertir USD a EUR?</summary><p>La liquidez es más profunda y los diferenciales más estrechos durante el solape de las horas de negociación europea y estadounidense (aproximadamente de 13:00 a 17:00 UTC). Nadie puede predecir con fiabilidad la dirección a corto plazo, así que con importes grandes es más seguro convertir en partes que esperar un día mejor.</p></details>
+  <details><summary>¿Cuándo es el mejor momento para convertir USD a EUR?</summary><p>La liquidez suele ser mayor y los diferenciales más estrechos cuando coinciden las sesiones europea y estadounidense (aproximadamente de 13:00 a 17:00 UTC), aunque esto no garantiza un mejor tipo para cada operación. Nadie puede predecir con fiabilidad la dirección a corto plazo; para importes grandes, la decisión de convertir de una vez o en varias operaciones depende de tus necesidades y condiciones.</p></details>
   </section>
   <h2>Páginas de divisas</h2>
   <div class="links" aria-label="Currency pages"><a href="../usd/">USD</a> <a href="../eur/">EUR</a></div>
@@ -425,17 +424,6 @@ if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
 <p class="disc">Tipos orientativos de fuentes públicas (BCE vía Frankfurter, ExchangeRate-API), actualizados a diario — confirma con tu banco antes de operar. © 2026 Fxverter · Conversor · <a href="https://fxverter.com/es/">Fxverter</a></p>
 <script>
 const PF = "USD", PT = "EUR";
-// localize the currency names in the subtitle via the browser's CLDR data —
-// the static English markup stays for crawlers (same policy as currency pages)
-try {
-  var sub = document.querySelector('.sub[data-pf]');
-  if (sub && window.Intl && Intl.DisplayNames) {
-    var DN = new Intl.DisplayNames([document.documentElement.lang || 'en'], {type: 'currency', fallback: 'code'});
-    var qf = sub.getAttribute('data-pf'), qt = sub.getAttribute('data-pt');
-    var fn = DN.of(qf), tn = DN.of(qt);
-    sub.textContent = (fn || qf) + ' (' + qf + ') \u2192 ' + (tn || qt) + ' (' + qt + ')';
-  }
-} catch (e) {}
 const NF = new Intl.NumberFormat(document.documentElement.lang || 'en', {maximumFractionDigits: 4});
 let RATE = null;
 function fmt(v){ try { return NF.format(v); } catch(e){ return String(v); } }
@@ -445,32 +433,38 @@ function pairCalc(v){
   if (!isFinite(a) || !RATE) { out.textContent = ''; return; }
   out.textContent = fmt(a) + ' ' + PF + ' = ' + fmt(a * RATE) + ' ' + PT;
 }
+function pairRateLoaded(v, provider, date){
+  RATE = v;
+  const st = document.getElementById('st');
+  st.textContent = "Tipos de referencia cargados" + ' · ' + provider + (date ? ' · ' + date : '');
+  const inp = document.getElementById('amt');
+  if (inp && inp.value) pairCalc(inp.value);
+}
 async function pairRate(){
   const st = document.getElementById('st');
   try {
     const r = await fetch('https://api.frankfurter.dev/v1/latest?from=' + PF + '&to=' + PT);
     const j = await r.json();
-    if (j && j.rates && j.rates[PT]) { RATE = j.rates[PT]; st.textContent = "Tipos de referencia cargados"; return; }
+    if (j && j.rates && j.rates[PT]) { pairRateLoaded(j.rates[PT], 'Frankfurter', j.date || ''); return; }
     throw 0;
   } catch(e) {
     try {
       const r2 = await fetch('https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/' + PF.toLowerCase() + '.min.json');
       const j2 = await r2.json();
       const v2 = j2 && j2[PF.toLowerCase()] && j2[PF.toLowerCase()][PT.toLowerCase()];
-      if (v2) { RATE = v2; st.textContent = "Tipos de referencia cargados"; return; }
+      if (v2) { pairRateLoaded(v2, 'Currency API', j2.date || ''); return; }
       throw 0;
     } catch(e2) {
       try {
         const r3 = await fetch('https://api.exchangerate-api.com/v4/latest/' + PF);
         const j3 = await r3.json();
         const v3 = j3 && j3.rates && j3.rates[PT];
-        if (v3) { RATE = v3; st.textContent = "Tipos de referencia cargados"; return; }
+        const date3 = j3 && j3.time_last_updated ? new Date(j3.time_last_updated * 1000).toISOString().slice(0, 10) : '';
+        if (v3) { pairRateLoaded(v3, 'ExchangeRate-API', date3); return; }
         throw 0;
       } catch(e3) { st.textContent = "Tipos no disponibles temporalmente \u2014 se muestra solo el conversor."; }
     }
   }
-  const inp = document.getElementById('amt');
-  if (inp && inp.value) pairCalc(inp.value);
 }
 pairRate();
 </script>

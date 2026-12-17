@@ -8,28 +8,27 @@ build-lang-pages.py unisce il tutto in PAIR_UI / PAIR_CONTENT.
 """
 
 PAIR_UI_L10N = {
-    "pairConvert": "Convertitore live",
-    "pairRateHead": "Tasso di cambio attuale",
-    "pairAsOf": "Tasso di riferimento al {d}. Il convertitore live qui sopra recupera sempre il tasso più recente — le tabelle qui sotto sono un'istantanea al momento della build, a solo scopo di orientamento.",
+    "pairConvert": 'Convertitore al tasso di riferimento',
+    "pairRateHead": 'Tasso di cambio di riferimento',
+    "pairAsOf": 'Tasso di riferimento al {d}. Il convertitore recupera un tasso da un fornitore di dati disponibile; le tabelle qui sotto sono un’istantanea al momento della build, solo a scopo orientativo.',
     "pairAmounts": "Importi comuni: {f} in {t}",
     "pairReverse": "Importi comuni: {t} in {f}",
     "pairMore": "Altre conversioni da {f}",
     "pairMorePairs": "Altre coppie di valute",
     "pairIntroHead": "Il tasso di cambio da {f} a {t}",
     "pairCurLinks": "Pagine delle valute",
-    "pairMetaTmpl": ("Converti {f} in {t} con tassi di cambio live: il tasso {f}/{t} di oggi, una calcolatrice gratuita, "
-                     "tabelle degli importi comuni e cosa muove questa coppia di valute."),
+    "pairMetaTmpl": ('Converti {f} in {t} con un tasso di riferimento pubblicato: tasso di riferimento {f}/{t}, calcolatrice gratuita, tabelle degli importi comuni e fattori che influenzano la coppia.'),
 }
 
 PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → EUR ─────────────────────────
     "USD-EUR": {
         "title": "Da USD a EUR — Tasso di cambio, convertitore e tabelle",
-        "description": "Converti dollari statunitensi in euro con tassi live: il tasso di cambio USD/EUR di oggi, una calcolatrice gratuita, tabelle degli importi comuni e cosa muove la coppia.",
+        "description": "Converti dollari statunitensi in euro con tassi indicativi: il tasso di cambio USD/EUR di oggi, una calcolatrice gratuita, tabelle degli importi comuni e cosa muove la coppia.",
         "h1": "Da USD a EUR — convertire dollari statunitensi in euro",
         "intro": [
             "USD/EUR è la coppia di valute più scambiata al mondo — circa un quarto di tutto il volume degli scambi valutari — ed è per questo che ha gli spread più stretti e il mercato più profondo di qualsiasi conversione. Il tasso è semplicemente il prezzo di un dollaro statunitense in euro, fissato di continuo dal commercio globale, dai flussi di investimento e dal differenziale dei tassi di interesse tra la Federal Reserve e la Banca Centrale Europea.",
-            "Per le conversioni quotidiane la domanda pratica è quanto margine stai pagando oltre il tasso medio di mercato mostrato qui. Le banche aggiungono tipicamente l'1–4%; le carte e i servizi di trasferimento variano molto. Controllare il tasso live prima di un acquisto o di un trasferimento ti dice all'istante se una quotazione è equa.",
+            "Per le conversioni quotidiane la domanda pratica è quanto margine stai pagando oltre il tasso medio di mercato mostrato qui. Costi e tassi variano in base al fornitore e all'operazione. Prima di scegliere, confronta il tasso offerto, tutte le commissioni e l'importo finale ricevuto.",
         ],
         "faq": [
             ("Come viene determinato il tasso di cambio da USD a EUR?",
@@ -41,7 +40,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → GBP ─────────────────────────
     "USD-GBP": {
         "title": "Da USD a GBP — Tasso di cambio, convertitore e tabelle",
-        "description": "Converti dollari statunitensi in sterline britanniche con tassi live: il tasso di cambio USD/GBP di oggi, una calcolatrice gratuita, tabelle degli importi comuni e cosa muove la sterlina.",
+        "description": "Converti dollari statunitensi in sterline britanniche con tassi indicativi: il tasso di cambio USD/GBP di oggi, una calcolatrice gratuita, tabelle degli importi comuni e cosa muove la sterlina.",
         "h1": "Da USD a GBP — convertire dollari statunitensi in sterline britanniche",
         "intro": [
             "Il tasso tra dollaro e sterlina, soprannominato «cable» dal cavo telegrafico transatlantico che lo trasmise per la prima volta negli anni Sessanta dell'Ottocento, è una delle quotazioni di cambio più antiche ancora in uso continuo. Oggi riflette il differenziale dei tassi tra la Federal Reserve e la Bank of England, l'inflazione britannica e la salute del commercio e delle finanze pubbliche del Regno Unito.",
@@ -57,7 +56,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → JPY ─────────────────────────
     "USD-JPY": {
         "title": "Da USD a JPY — Tasso di cambio, convertitore e tabelle",
-        "description": "Converti dollari statunitensi in yen giapponesi con tassi live: il tasso di cambio USD/JPY di oggi, una calcolatrice gratuita, tabelle degli importi comuni e cosa muove lo yen.",
+        "description": "Converti dollari statunitensi in yen giapponesi con tassi indicativi: il tasso di cambio USD/JPY di oggi, una calcolatrice gratuita, tabelle degli importi comuni e cosa muove lo yen.",
         "h1": "Da USD a JPY — convertire dollari statunitensi in yen giapponesi",
         "intro": [
             "USD/JPY è la seconda coppia di valute più scambiata al mondo e il classico barometro del differenziale dei tassi di interesse tra Stati Uniti e Giappone. Poiché i tassi giapponesi sono rimasti vicino allo zero per decenni, lo yen è diventato la valuta di finanziamento preferita del mondo — si indebolisce quando i mercati sono fiduciosi e si rafforza bruscamente quando le crisi smontano quelle posizioni.",
@@ -73,7 +72,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → CNY ─────────────────────────
     "USD-CNY": {
         "title": "Da USD a CNY — Tasso di cambio, convertitore e tabelle",
-        "description": "Converti dollari statunitensi in yuan cinesi con tassi live: il tasso di cambio USD/CNY di oggi, una calcolatrice gratuita, tabelle degli importi comuni e come funziona il tasso amministrato.",
+        "description": "Converti dollari statunitensi in yuan cinesi con tassi indicativi: il tasso di cambio USD/CNY di oggi, una calcolatrice gratuita, tabelle degli importi comuni e come funziona il tasso amministrato.",
         "h1": "Da USD a CNY — convertire dollari statunitensi in yuan cinesi",
         "intro": [
             "Il tasso tra dollaro e yuan è la più grande coppia di valute amministrata da una banca centrale. Ogni mattina la Banca Popolare Cinese fissa un fixing giornaliero, e il tasso onshore (CNY) può muoversi solo entro una fascia attorno a esso — per questo USD/CNY si muove molto meno giorno per giorno di quanto suggerirebbe la sua importanza economica.",
@@ -89,7 +88,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → INR ─────────────────────────
     "USD-INR": {
         "title": "Da USD a INR — Tasso di cambio, convertitore e tabelle",
-        "description": "Converti dollari statunitensi in rupie indiane con tassi live: il tasso di cambio USD/INR di oggi, una calcolatrice gratuita, tabelle degli importi comuni e cosa muove la rupia.",
+        "description": "Converti dollari statunitensi in rupie indiane con tassi indicativi: il tasso di cambio USD/INR di oggi, una calcolatrice gratuita, tabelle degli importi comuni e cosa muove la rupia.",
         "h1": "Da USD a INR — convertire dollari statunitensi in rupie indiane",
         "intro": [
             "USD/INR è uno dei più importanti corridoi di rimesse al mondo — l'India riceve più rimesse di qualsiasi altro paese — e una coppia di mercato emergente molto scambiata. La Reserve Bank of India amministra la volatilità, non il livello: smorza i movimenti bruschi con le sue riserve ma lascia alla rupia trovare il suo trend di lungo periodo.",
@@ -99,13 +98,13 @@ PAIR_CONTENT_L10N = {
             ("Perché la rupia indiana si deprezza nel tempo?",
              "Soprattutto per i differenziali di inflazione e il deficit commerciale: l'India importa molto più di quanto esporti, e la differenza è finanziata dai flussi di capitale. La RBI smorza il percorso, ma nel corso dei decenni la rupia si è indebolita costantemente contro il dollaro — la norma per un'economia in via di sviluppo."),
             ("Come si ottiene il miglior tasso inviando denaro in India?",
-             "Confronta il tasso offerto con il tasso medio di mercato prima di inviare, non solo le commissioni. I servizi di rimessa specializzati battono di solito i bonifici bancari su questo corridoio, e persino una differenza dell'1% è significativa sui trasferimenti familiari regolari nell'arco di un anno."),
+             'I costi variano in base al fornitore, all’importo e al tipo di trasferimento. Prima di scegliere, confronta il tasso offerto, le commissioni e l’importo ricevuto.'),
         ],
     },
     # ───────────────────────── USD → CAD ─────────────────────────
     "USD-CAD": {
         "title": "Da USD a CAD — Tasso di cambio, convertitore e tabelle",
-        "description": "Converti dollari statunitensi in dollari canadesi con tassi live: il tasso di cambio USD/CAD di oggi, una calcolatrice gratuita, tabelle degli importi comuni e cosa muove la Loonie.",
+        "description": "Converti dollari statunitensi in dollari canadesi con tassi indicativi: il tasso di cambio USD/CAD di oggi, una calcolatrice gratuita, tabelle degli importi comuni e cosa muove la Loonie.",
         "h1": "Da USD a CAD — convertire dollari statunitensi in dollari canadesi",
         "intro": [
             "USD/CAD — la «Loonie» — è una delle cinque coppie più scambiate al mondo, costruita su una delle più grandi relazioni commerciali della terra. Il Canada invia circa tre quarti delle sue esportazioni negli Stati Uniti, quindi la coppia si negozia pesantemente sulla crescita americana, sui prezzi dell'energia (il Canada è un grande esportatore di petrolio) e sul differenziale dei tassi tra la Fed e la Bank of Canada.",
@@ -121,11 +120,11 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → AUD ─────────────────────────
     "USD-AUD": {
         "title": "Da USD a AUD — Tasso di cambio, convertitore e tabelle",
-        "description": "Converti dollari statunitensi in dollari australiani con tassi live: il tasso di cambio USD/AUD di oggi, una calcolatrice gratuita, tabelle degli importi comuni e cosa muove l'Aussie.",
+        "description": "Converti dollari statunitensi in dollari australiani con tassi indicativi: il tasso di cambio USD/AUD di oggi, una calcolatrice gratuita, tabelle degli importi comuni e cosa muove l'Aussie.",
         "h1": "Da USD a AUD — convertire dollari statunitensi in dollari australiani",
         "intro": [
             "Il dollaro australiano è la valuta legata alle materie prime per eccellenza: le sue fortune seguono le esportazioni di minerale di ferro, carbone e gas, e soprattutto la domanda cinese di questi beni. USD/AUD è quindi uno degli indicatori in tempo reale più puliti dell'appetito di rischio globale — l'Aussie si rafforza quando il commercio mondiale va a tutta velocità e si indebolisce nelle fasi di avversione al rischio.",
-            "La politica dei tassi della Reserve Bank of Australia e della Fed guida le oscillazioni più brevi. Le popolazioni di working holiday e studenti dell'Australia rendono USD→AUD (e viceversa) una conversione ricorrente comune, dove persino un margine dell'1% sul tasso si accumula in fretta.",
+            'I costi variano in base al fornitore, all’importo e al tipo di trasferimento. Prima di scegliere, confronta il tasso offerto, le commissioni e l’importo ricevuto.',
         ],
         "faq": [
             ("Perché il dollaro australiano è così sensibile alla Cina?",
@@ -137,7 +136,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → CHF ─────────────────────────
     "USD-CHF": {
         "title": "Da USD a CHF — Tasso di cambio, convertitore e tabelle",
-        "description": "Converti dollari statunitensi in franchi svizzeri con tassi live: il tasso di cambio USD/CHF di oggi, una calcolatrice gratuita, tabelle degli importi comuni e cosa muove il franco.",
+        "description": "Converti dollari statunitensi in franchi svizzeri con tassi indicativi: il tasso di cambio USD/CHF di oggi, una calcolatrice gratuita, tabelle degli importi comuni e cosa muove il franco.",
         "h1": "Da USD a CHF — convertire dollari statunitensi in franchi svizzeri",
         "intro": [
             "Il franco svizzero è il rifugio sicuro per eccellenza del mondo: quando colpiscono guerra, stress bancario o panico di mercato, il denaro fluisce in Svizzera e il CHF si rafforza. USD/CHF tende quindi a scendere nelle crisi globali persino quando il dollaro stesso è un rifugio — il franco è semplicemente il rifugio più forte.",
@@ -147,29 +146,29 @@ PAIR_CONTENT_L10N = {
             ("Perché il franco svizzero è considerato un rifugio sicuro?",
              "Un secolo di neutralità, un debito basso, un surplus dei conti correnti e una banca centrale credibile fanno del franco il parcheggio predefinito per il denaro in fuga dal rischio. L'inflazione svizzera è inoltre rimasta per decenni ben al di sotto di quella americana ed eurozona, preservando il potere d'acquisto della valuta."),
             ("Che cosa ha fatto la SNB nel gennaio 2015?",
-             "Ha abbandonato di colpo il tetto alla forza del franco contro l'euro. USD/CHF ed EUR/CHF sono crollati di circa il 20–30% nel giro di minuti — uno dei maggiori movimenti intraday mai visti su una coppia principale, e il motivo per cui i trader rispettano ancora l'espressione «rischio SNB»."),
+             'Il 15 gennaio 2015 la BNS abolì il limite massimo alla forza del franco rispetto all’euro. USD/CHF ed EUR/CHF si mossero a una velocità eccezionale durante la giornata; l’episodio è noto come rischio SNB.'),
         ],
     },
     # ───────────────────────── USD → MXN ─────────────────────────
     "USD-MXN": {
         "title": "Da USD a MXN — Tasso di cambio, convertitore e tabelle",
-        "description": "Converti dollari statunitensi in pesos messicani con tassi live: il tasso di cambio USD/MXN di oggi, una calcolatrice gratuita, tabelle degli importi comuni e cosa muove il peso.",
+        "description": "Converti dollari statunitensi in pesos messicani con tassi indicativi: il tasso di cambio USD/MXN di oggi, una calcolatrice gratuita, tabelle degli importi comuni e cosa muove il peso.",
         "h1": "Da USD a MXN — convertire dollari statunitensi in pesos messicani",
         "intro": [
             "USD/MXN è la coppia di mercato emergente più scambiata delle Americhe e una delle più liquide al mondo. Il peso si negozia su tutto ciò che muove l'economia statunitense — politica commerciale, crescita, differenziali dei tassi tra la Fed e Banxico — oltre ai prezzi del petrolio e all'enorme corridoio di rimesse dagli Stati Uniti.",
-            "Essendo così liquida, la coppia reagisce in fretta al sentiment di rischio globale: è un classico obiettivo del carry trade che si rafforza nei mercati calmi e salta violentemente nei panichi. Per viaggiatori e chi invia rimesse, margini del 3–6% sono comuni negli aeroporti — il tasso medio di mercato qui sotto è il parametro di riferimento.",
+            "Essendo così liquida, la coppia reagisce in fretta al sentiment di rischio globale: è un classico obiettivo del carry trade che si rafforza nei mercati calmi e salta violentemente nei panichi. Per viaggiatori e chi invia rimesse, i costi di cambio negli aeroporti variano in base al fornitore e all'operazione. Confronta tasso, commissioni e importo finale ricevuto.",
         ],
         "faq": [
             ("Perché USD/MXN è così volatile?",
              "I tassi elevati in Messico attraggono denaro a breve termine del carry trade che lascia il paese rapidamente nello stress; il peso è anche l'attività di riferimento per tutto il commercio e le notizie politiche tra USA e Messico. La combinazione lo rende liquido ma nervoso — grandi movimenti giornalieri sono la norma, non un malfunzionamento."),
             ("Qual è il modo più economico di inviare dollari in Messico?",
-             "I servizi di rimessa specializzati battono costantemente banche e sportelli di trasferimento in contanti su questo corridoio. Confronta l'importo consegnato con il tasso medio di mercato: su un trasferimento di 300 dollari, la differenza tra una quotazione equa e un margine del 5% può valere l'intero salario locale di un giorno."),
+             'I costi variano in base al fornitore, all’importo e al tipo di trasferimento. Prima di scegliere, confronta il tasso offerto, le commissioni e l’importo ricevuto.'),
         ],
     },
     # ───────────────────────── USD → PHP ─────────────────────────
     "USD-PHP": {
         "title": "Da USD a PHP — Tasso di cambio, convertitore e tabelle",
-        "description": "Converti dollari statunitensi in pesos filippini con tassi live: il tasso di cambio USD/PHP di oggi, una calcolatrice gratuita, tabelle degli importi comuni e cosa muove il peso.",
+        "description": "Converti dollari statunitensi in pesos filippini con tassi indicativi: il tasso di cambio USD/PHP di oggi, una calcolatrice gratuita, tabelle degli importi comuni e cosa muove il peso.",
         "h1": "Da USD a PHP — convertire dollari statunitensi in pesos filippini",
         "intro": [
             "Il peso filippino è ancorato da uno dei maggiori flussi di rimesse del mondo: milioni di lavoratori filippini all'estero inviano denaro a casa, e quei flussi in dollari sono un pilastro dell'economia. USD/PHP di conseguenza si negozia sull'appetito di rischio globale, sui prezzi del petrolio (le Filippine sono importatori netti) e sulla politica della Bangko Sentral ng Pilipinas.",
@@ -185,11 +184,11 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → GBP ────────────────────────
     "EUR-GBP": {
         "title": "Da EUR a GBP — Tasso di cambio, convertitore e tabelle",
-        "description": "Converti euro in sterline britanniche con tassi live: il tasso di cambio EUR/GBP di oggi, una calcolatrice gratuita, tabelle degli importi comuni e cosa muove questa coppia.",
+        "description": "Converti euro in sterline britanniche con tassi indicativi: il tasso di cambio EUR/GBP di oggi, una calcolatrice gratuita, tabelle degli importi comuni e cosa muove questa coppia.",
         "h1": "Da EUR a GBP — convertire euro in sterline britanniche",
         "intro": [
-            "EUR/GBP è il cross europeo classico: due economie che si scambiano circa metà del proprio commercio, separate da una sola frontiera valutaria. Poiché entrambe sono valute sviluppate a bassa inflazione, la coppia si muove molto meno dei cross sul dollaro — in realtà è una scommessa sulle fortune relative dell'eurozona e del Regno Unito.",
-            "Il differenziale dei tassi tra BCE e Bank of England guida la maggior parte del trend, mentre le notizie politiche e fiscali britanniche provocano i picchi. Per i pendolari tra le due sponde della Manica, i pensionati e le imprese, la stabilità della coppia rende le piccole differenze di tasso ancora più importanti: un margine dell'1% è una gran parte dell'intero movimento annuale.",
+            "EUR/GBP è il cross europeo classico tra l'area dell'euro e il Regno Unito. I legami commerciali sono importanti, ma la quota dipende dalla misura utilizzata. Poiché entrambe sono valute sviluppate a bassa inflazione, la coppia si muove molto meno dei cross sul dollaro — in realtà è una scommessa sulle fortune relative dell'eurozona e del Regno Unito.",
+            'I costi variano in base al fornitore, all’importo e al tipo di trasferimento. Prima di scegliere, confronta il tasso offerto, le commissioni e l’importo ricevuto.',
         ],
         "faq": [
             ("Perché EUR/GBP è più tranquilla di EUR/USD?",
@@ -201,11 +200,11 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → CHF ────────────────────────
     "EUR-CHF": {
         "title": "Da EUR a CHF — Tasso di cambio, convertitore e tabelle",
-        "description": "Converti euro in franchi svizzeri con tassi live: il tasso di cambio EUR/CHF di oggi, una calcolatrice gratuita, tabelle degli importi comuni e il ruolo della SNB.",
+        "description": "Converti euro in franchi svizzeri con tassi indicativi: il tasso di cambio EUR/CHF di oggi, una calcolatrice gratuita, tabelle degli importi comuni e il ruolo della SNB.",
         "h1": "Da EUR a CHF — convertire euro in franchi svizzeri",
         "intro": [
             "EUR/CHF è la cartina al tornasole del rischio europeo: ogni volta che sale lo stress nell'eurozona — la crisi del debito del 2011, gli allarmi bancari, la guerra nel continente — il denaro attraversa la frontiera svizzera e la coppia scende. La Banca Nazionale Svizzera la osserva più da vicino di qualsiasi altro tasso, ed è intervenuta ripetutamente per impedire al franco di soffocare le esportazioni svizzere.",
-            "La storia moderna della coppia è drammatica: un pavimento a 1,20 dal 2011, poi il depeg di gennaio 2015 che ha prodotto un flash crash del 20–30% in pochi minuti. Da allora il franco si negozia come un rifugio pulito, se a volte troppo forte — e la SNB resta un partecipante attivo di questo mercato.",
+            "La storia recente della coppia comprende il limite minimo di 1,20 rispetto all’euro, in vigore dal 2011, e la sua fine nel gennaio 2015. Il cambiamento di regime ha causato bruschi movimenti dei tassi di cambio.",
         ],
         "faq": [
             ("Perché la Banca Nazionale Svizzera tiene così tanto a EUR/CHF?",
@@ -217,7 +216,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → PLN ────────────────────────
     "EUR-PLN": {
         "title": "Da EUR a PLN — Tasso di cambio, convertitore e tabelle",
-        "description": "Converti euro in zloty polacchi con tassi live: il tasso di cambio EUR/PLN di oggi, una calcolatrice gratuita, tabelle degli importi comuni e cosa muove lo zloty.",
+        "description": "Converti euro in zloty polacchi con tassi indicativi: il tasso di cambio EUR/PLN di oggi, una calcolatrice gratuita, tabelle degli importi comuni e cosa muove lo zloty.",
         "h1": "Da EUR a PLN — convertire euro in zloty polacchi",
         "intro": [
             "La Polonia è la sesta economia dell'Unione europea che usa ancora la propria valuta, e lo zloty è la più scambiata delle valute dell'UE fuori dall'euro. EUR/PLN si negozia sul differenziale dei tassi con la Banca Nazionale di Polonia, sui fondi UE che fluiscono verso est, sugli ordini delle fabbriche tedesche per l'industria polacca e sul rischio geopolitico regionale.",
@@ -233,23 +232,23 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── GBP → JPY ────────────────────────
     "GBP-JPY": {
         "title": "Da GBP a JPY — Tasso di cambio, convertitore e tabelle",
-        "description": "Converti sterline britanniche in yen giapponesi con tassi live: il tasso di cambio GBP/JPY di oggi, una calcolatrice gratuita, tabelle degli importi comuni e cosa muove questa coppia volatile.",
+        "description": "Converti sterline britanniche in yen giapponesi con tassi indicativi: il tasso di cambio GBP/JPY di oggi, una calcolatrice gratuita, tabelle degli importi comuni e cosa muove questa coppia volatile.",
         "h1": "Da GBP a JPY — convertire sterline britanniche in yen giapponesi",
         "intro": [
             "GBP/JPY — i vecchi trader la chiamavano «la bestia» o «il drago» — è una delle coppie principali più volatili. Sovrappone due motori di rischio l'uno sull'altro: la sensibilità della sterlina alle notizie politiche e fiscali britanniche, e il ruolo dello yen come valuta di finanziamento del mondo, che la fa oscillare duramente ogni volta che il sentiment globale si gira.",
-            "La coppia è la favorita del carry trade: prendere a prestito yen a tassi vicini allo zero per comprare sterline a rendimento più alto. Funziona finché una crisi non costringe tutti a smontare le posizioni insieme, ed è per questo che GBP/JPY tende a salire a fatica per anni e a cadere violentemente in settimane. Dimensioni e tempistiche contano qui più che in quasi qualsiasi altra coppia principale.",
+            "Le strategie carry possono sfruttare le differenze tra i tassi di interesse delle valute. GBP/JPY risente delle notizie dal Regno Unito e dal Giappone e del clima dei mercati globali; il cambio può muoversi in entrambe le direzioni. L’esito dipende dalle condizioni di mercato, dalla dimensione della posizione e dai tempi.",
         ],
         "faq": [
             ("Perché GBP/JPY è più volatile di USD/JPY?",
-             "Perché moltiplica due volatilità. La sterlina aggiunge il rischio politico ed economico britannico al sentiment di rischio globale che già guida USD/JPY. La coppia non condivide un'ancora economica, quindi si negozia quasi solo su differenziali di tassi e sentiment — ingredienti per grandi movimenti."),
+             "La coppia può essere più volatile perché il rischio politico ed economico britannico si somma al sentiment globale che già muove USD/JPY. La coppia non condivide un'ancora economica, quindi si negozia quasi solo su differenziali di tassi e sentiment — ingredienti per grandi movimenti."),
             ("Che cos'è il carry trade su GBP/JPY?",
-             "Prendere a prestito yen ai tassi giapponesi vicini allo zero e investire in sterline a tassi britannici più alti, intascando la differenza. È redditizio finché i mercati sono calmi e punitivo quando non lo sono: nelle fasi di avversione al rischio lo yen aumenta mentre le posizioni carry si smontano, spesso del 10% o più contro la sterlina nel giro di mesi."),
+             "Una strategia carry prevede di prendere a prestito una valuta con tassi più bassi e investire in una con tassi più alti. Tassi e cambi possono variare, quindi la strategia può generare perdite oltre ai rendimenti attesi."),
         ],
     },
     # ───────────────────────── AUD → JPY ────────────────────────
     "AUD-JPY": {
         "title": "Da AUD a JPY — Tasso di cambio, convertitore e tabelle",
-        "description": "Converti dollari australiani in yen giapponesi con tassi live: il tasso di cambio AUD/JPY di oggi, una calcolatrice gratuita, tabelle degli importi comuni e cosa muove questo barometro del rischio.",
+        "description": "Converti dollari australiani in yen giapponesi con tassi indicativi: il tasso di cambio AUD/JPY di oggi, una calcolatrice gratuita, tabelle degli importi comuni e cosa muove questo barometro del rischio.",
         "h1": "Da AUD a JPY — convertire dollari australiani in yen giapponesi",
         "intro": [
             "AUD/JPY è il barometro del rischio più puro del mercato valutario. Il dollaro australiano rappresenta la crescita globale e la domanda di materie prime — prima di tutto quella industriale cinese — mentre lo yen rappresenta la sicurezza. Quando l'economia mondiale si espande, la coppia sale; quando arriva il panico, cade più in fretta di quasi qualsiasi altro cross principale.",

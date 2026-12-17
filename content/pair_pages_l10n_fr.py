@@ -8,40 +8,39 @@ anglaise. build-lang-pages.py fusionne le tout dans PAIR_UI / PAIR_CONTENT.
 """
 
 PAIR_UI_L10N = {
-    "pairConvert": "Convertisseur en direct",
-    "pairRateHead": "Taux de change actuel",
-    "pairAsOf": "Taux de référence au {d}. Le convertisseur en direct ci-dessus récupère toujours le taux le plus récent — les tableaux ci-dessous sont un instantané pris à la génération de la page, à titre indicatif.",
+    "pairConvert": 'Convertisseur au taux de référence',
+    "pairRateHead": 'Taux de change de référence',
+    "pairAsOf": 'Taux de référence au {d}. Le convertisseur récupère un taux auprès d’un fournisseur de données disponible ; les tableaux ci-dessous sont un instantané au moment de la génération, à titre indicatif.',
     "pairAmounts": "Montants courants : {f} vers {t}",
     "pairReverse": "Montants courants : {t} vers {f}",
     "pairMore": "Autres conversions en {f}",
     "pairMorePairs": "Autres paires de devises",
     "pairIntroHead": "À propos du taux de change {f}/{t}",
     "pairCurLinks": "Pages des devises",
-    "pairMetaTmpl": ("Convertir {f} en {t} avec des taux en direct : le taux {f}/{t} du jour, une calculatrice gratuite, "
-                     "des tableaux de montants courants et ce qui fait bouger cette paire de devises."),
+    "pairMetaTmpl": ('Convertir {f} en {t} avec un taux de référence publié : taux de référence {f}/{t}, calculatrice gratuite, tableaux de montants courants et facteurs qui influencent la paire.'),
 }
 
 PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → EUR ─────────────────────────
     "USD-EUR": {
         "title": "USD vers EUR — Taux de change, convertisseur et tableaux",
-        "description": "Convertissez des dollars US en euros avec des taux en direct : le taux USD/EUR du jour, une calculatrice gratuite, des tableaux de montants courants et ce qui fait bouger la paire.",
+        "description": "Convertissez des dollars US en euros avec des taux indicatifs : le taux USD/EUR du jour, une calculatrice gratuite, des tableaux de montants courants et ce qui fait bouger la paire.",
         "h1": "USD vers EUR — convertir des dollars US en euros",
         "intro": [
             "USD/EUR est la paire de devises la plus échangée au monde — environ un quart de l'ensemble des transactions de change — d'où les écarts les plus serrés et le marché le plus profond de toutes les conversions. Le taux n'est rien d'autre que le prix d'un dollar US en euros, fixé en continu par le commerce mondial, les flux d'investissement et l'écart de taux d'intérêt entre la Réserve fédérale américaine et la Banque centrale européenne.",
-            "Pour les conversions du quotidien, la question pratique est la marge que vous payez par rapport au taux du marché interbancaire affiché ici. Les banques ajoutent typiquement 1 à 4 % ; les services de carte et de transfert varient beaucoup. Vérifier le taux en direct avant un achat ou un transfert vous dit instantanément si une offre est honnête.",
+            "Pour les conversions du quotidien, comparez la marge et les frais au taux de référence affiché ici. Les coûts varient selon le prestataire et le transfert. Ce taux sert de repère ; pour évaluer une offre, tenez aussi compte des frais, du montant reçu et des conditions.",
         ],
         "faq": [
             ("Comment le taux de change USD vers EUR est-il déterminé ?",
              "Il flotte librement — l'offre et la demande des deux monnaies fixent le prix en continu, principalement sous l'influence de la politique de taux de la Fed et de la BCE, de l'inflation des deux côtés de l'Atlantique et de l'appétit pour le risque mondial. Il n'existe aucun objectif fixe ni administré."),
             ("Quel est le meilleur moment pour convertir des USD en EUR ?",
-             "La liquidité est la plus profonde et les écarts les plus serrés pendant le chevauchement des séances européennes et américaines (environ 13 h à 17 h UTC). Personne ne peut prévoir de façon fiable la direction à court terme ; pour les gros montants, il est donc plus sûr de convertir en plusieurs tranches que d'attendre un meilleur jour."),
+             "La liquidité est généralement plus forte et les écarts plus serrés pendant le chevauchement des séances européennes et américaines (environ 13 h à 17 h UTC), sans que cela garantisse un meilleur taux pour chaque opération. Personne ne peut prévoir de façon fiable l'évolution à court terme ; pour un montant important, le choix de convertir en une fois ou en plusieurs opérations dépend de vos besoins et des conditions."),
         ],
     },
     # ───────────────────────── USD → GBP ─────────────────────────
     "USD-GBP": {
         "title": "USD vers GBP — Taux de change, convertisseur et tableaux",
-        "description": "Convertissez des dollars US en livres sterling avec des taux en direct : le taux USD/GBP du jour, une calculatrice gratuite, des tableaux de montants et ce qui fait bouger la livre.",
+        "description": "Convertissez des dollars US en livres sterling avec des taux indicatifs : le taux USD/GBP du jour, une calculatrice gratuite, des tableaux de montants et ce qui fait bouger la livre.",
         "h1": "USD vers GBP — convertir des dollars US en livres sterling",
         "intro": [
             "Le taux dollar–livre, surnommé « cable » d'après le câble télégraphique transatlantique qui l'a transmis pour la première fois dans les années 1860, est l'un des plus anciens taux de change cotés en continu au monde. Il reflète aujourd'hui l'écart de taux entre la Réserve fédérale et la Banque d'Angleterre, l'inflation britannique et la santé du commerce et des finances publiques du Royaume-Uni.",
@@ -57,7 +56,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → JPY ─────────────────────────
     "USD-JPY": {
         "title": "USD vers JPY — Taux de change, convertisseur et tableaux",
-        "description": "Convertissez des dollars US en yens japonais avec des taux en direct : le taux USD/JPY du jour, une calculatrice gratuite, des tableaux de montants et ce qui fait bouger le yen.",
+        "description": "Convertissez des dollars US en yens japonais avec des taux indicatifs : le taux USD/JPY du jour, une calculatrice gratuite, des tableaux de montants et ce qui fait bouger le yen.",
         "h1": "USD vers JPY — convertir des dollars US en yens japonais",
         "intro": [
             "USD/JPY est la deuxième paire de devises la plus échangée au monde et le baromètre classique de l'écart de taux entre les États-Unis et le Japon. Les taux japonais étant restés proches de zéro pendant des décennies, le yen est devenu la grande monnaie de financement mondiale — il faiblit quand les marchés sont confiants et se renforce brutalement quand les crises défont ces positions.",
@@ -73,7 +72,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → CNY ─────────────────────────
     "USD-CNY": {
         "title": "USD vers CNY — Taux de change, convertisseur et tableaux",
-        "description": "Convertissez des dollars US en yuans chinois avec des taux en direct : le taux USD/CNY du jour, une calculatrice gratuite, des tableaux de montants et le fonctionnement du taux administré.",
+        "description": "Convertissez des dollars US en yuans chinois avec des taux indicatifs : le taux USD/CNY du jour, une calculatrice gratuite, des tableaux de montants et le fonctionnement du taux administré.",
         "h1": "USD vers CNY — convertir des dollars US en yuans chinois",
         "intro": [
             "Le taux dollar–yuan est la plus grande paire de devises administrée par une banque centrale. Chaque matin, la Banque populaire de Chine fixe un cours de référence quotidien, et le taux onshore (CNY) ne peut évoluer que dans une bande autour de celui-ci — voilà pourquoi USD/CNY bouge bien moins au jour le jour que son importance économique ne le laisserait croire.",
@@ -81,7 +80,7 @@ PAIR_CONTENT_L10N = {
         ],
         "faq": [
             ("Le yuan chinois est-il librement convertible ?",
-             "Pas totalement. La conversion liée au commerce est aisée, mais les flux d'investissement transfrontaliers sont encadrés par des quotas et des approbations. Voilà pourquoi la version offshore (CNH) se négocie à un prix légèrement différent du CNY onshore — l'écart reflète le coût de faire traverser l'argent à la frontière."),
+             "Pas totalement. La conversion liée au commerce est aisée, mais les flux d'investissement transfrontaliers sont encadrés par des contrôles des capitaux et des autorisations. Voilà pourquoi la version offshore (CNH) se négocie à un prix légèrement différent du CNY onshore — l'écart reflète le coût de faire traverser l'argent à la frontière."),
             ("Pourquoi USD/CNY bouge-t-il si peu par rapport aux autres paires ?",
              "Parce que la banque centrale l'administre. Le fixing quotidien et la bande de négociation maintiennent le taux stable par rapport au dollar, conformément à la préférence chinoise pour la prévisibilité du commerce. Administré ne veut pas dire fixe : le taux suit quand même les fondamentaux sur des mois et des années."),
         ],
@@ -89,7 +88,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → INR ─────────────────────────
     "USD-INR": {
         "title": "USD vers INR — Taux de change, convertisseur et tableaux",
-        "description": "Convertissez des dollars US en roupies indiennes avec des taux en direct : le taux USD/INR du jour, une calculatrice gratuite, des tableaux de montants et ce qui fait bouger la roupie.",
+        "description": "Convertissez des dollars US en roupies indiennes avec des taux indicatifs : le taux USD/INR du jour, une calculatrice gratuite, des tableaux de montants et ce qui fait bouger la roupie.",
         "h1": "USD vers INR — convertir des dollars US en roupies indiennes",
         "intro": [
             "USD/INR est l'un des plus grands corridors de transferts d'argent au monde — l'Inde reçoit plus de transferts que tout autre pays — et une paire émergente très échangée. La Reserve Bank of India gère la volatilité plutôt que le niveau : elle lisse les mouvements brusques avec ses réserves, mais laisse la roupie trouver sa tendance de long terme.",
@@ -99,13 +98,13 @@ PAIR_CONTENT_L10N = {
             ("Pourquoi la roupie indienne se déprécie-t-elle avec le temps ?",
              "Principalement les différentiels d'inflation et le déficit commercial : l'Inde importe bien plus qu'elle n'exporte, la différence étant financée par des entrées de capitaux. La RBI lisse la trajectoire, mais sur des décennies la roupie a dérivé régulièrement vers le bas face au dollar — ce qui est normal pour une économie en développement."),
             ("Comment obtenir le meilleur taux pour envoyer de l'argent en Inde ?",
-             "Comparez le taux proposé au taux du marché interbancaire avant d'envoyer, et pas seulement les frais. Les services de transfert spécialisés battent généralement les virements bancaires sur ce corridor, et une différence d'à peine 1 % est significative sur des transferts familiaux réguliers étalés sur une année."),
+             'Les coûts varient selon le prestataire, le montant et le type de transfert. Comparez le taux proposé, les frais et le montant reçu avant de choisir.'),
         ],
     },
     # ───────────────────────── USD → CAD ─────────────────────────
     "USD-CAD": {
         "title": "USD vers CAD — Taux de change, convertisseur et tableaux",
-        "description": "Convertissez des dollars US en dollars canadiens avec des taux en direct : le taux USD/CAD du jour, une calculatrice gratuite, des tableaux de montants et ce qui fait bouger le huard.",
+        "description": "Convertissez des dollars US en dollars canadiens avec des taux indicatifs : le taux USD/CAD du jour, une calculatrice gratuite, des tableaux de montants et ce qui fait bouger le huard.",
         "h1": "USD vers CAD — convertir des dollars US en dollars canadiens",
         "intro": [
             "USD/CAD — surnommée « loonie » — est une paire du top cinq mondial, bâtie sur l'une des plus grandes relations commerciales de la planète. Le Canada envoie environ les trois quarts de ses exportations vers les États-Unis, si bien que la paire s'échange fortement sur la croissance américaine, les prix de l'énergie (le Canada est un grand exportateur de pétrole) et l'écart de taux entre la Fed et la Banque du Canada.",
@@ -121,11 +120,11 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → AUD ─────────────────────────
     "USD-AUD": {
         "title": "USD vers AUD — Taux de change, convertisseur et tableaux",
-        "description": "Convertissez des dollars US en dollars australiens avec des taux en direct : le taux USD/AUD du jour, une calculatrice gratuite, des tableaux de montants et ce qui fait bouger l'Aussie.",
+        "description": "Convertissez des dollars US en dollars australiens avec des taux indicatifs : le taux USD/AUD du jour, une calculatrice gratuite, des tableaux de montants et ce qui fait bouger l'Aussie.",
         "h1": "USD vers AUD — convertir des dollars US en dollars australiens",
         "intro": [
             "Le dollar australien est la monnaie de matières premières classique : ses destins suivent le minerai de fer, le charbon et le gaz, et surtout la demande chinoise pour ces derniers. USD/AUD est donc l'un des indicateurs en temps réel les plus lisibles de l'appétit mondial pour le risque — l'Aussie se renforce quand le commerce mondial tourne à plein régime et faiblit dans les épisodes de fuite vers la sécurité.",
-            "La politique de taux de la Reserve Bank of Australia et de la Fed pilote les oscillations plus courtes. Les populations en visa vacances-travail et en études font de USD vers AUD (et inversement) une conversion récurrente, où même une marge de 1 % sur le taux s'accumule vite.",
+            'Les coûts varient selon le prestataire, le montant et le type de transfert. Comparez le taux proposé, les frais et le montant reçu avant de choisir.',
         ],
         "faq": [
             ("Pourquoi le dollar australien est-il si sensible à la Chine ?",
@@ -137,7 +136,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → CHF ─────────────────────────
     "USD-CHF": {
         "title": "USD vers CHF — Taux de change, convertisseur et tableaux",
-        "description": "Convertissez des dollars US en francs suisses avec des taux en direct : le taux USD/CHF du jour, une calculatrice gratuite, des tableaux de montants et ce qui fait bouger le franc.",
+        "description": "Convertissez des dollars US en francs suisses avec des taux indicatifs : le taux USD/CHF du jour, une calculatrice gratuite, des tableaux de montants et ce qui fait bouger le franc.",
         "h1": "USD vers CHF — convertir des dollars US en francs suisses",
         "intro": [
             "Le franc suisse est la grande valeur refuge mondiale : quand la guerre, le stress bancaire ou la panique des marchés frappent, l'argent afflue vers la Suisse et le CHF se renforce. USD/CHF tend donc à baisser dans les crises mondiales, même quand le dollar est lui-même un refuge — le franc est simplement l'abri le plus solide.",
@@ -153,23 +152,23 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → MXN ─────────────────────────
     "USD-MXN": {
         "title": "USD vers MXN — Taux de change, convertisseur et tableaux",
-        "description": "Convertissez des dollars US en pesos mexicains avec des taux en direct : le taux USD/MXN du jour, une calculatrice gratuite, des tableaux de montants et ce qui fait bouger le peso.",
+        "description": "Convertissez des dollars US en pesos mexicains avec des taux indicatifs : le taux USD/MXN du jour, une calculatrice gratuite, des tableaux de montants et ce qui fait bouger le peso.",
         "h1": "USD vers MXN — convertir des dollars US en pesos mexicains",
         "intro": [
             "USD/MXN est la paire émergente la plus échangée des Amériques et l'une des plus liquides du monde. Le peso réagit à tout ce qui bouge l'économie américaine — politique commerciale, croissance, écarts de taux entre la Fed et Banxico — plus les prix du pétrole et l'énorme corridor de transferts en provenance des États-Unis.",
-            "Sa grande liquidité fait que la paire réagit vite à l'appétit mondial pour le risque : cible classique du carry trade, elle se renforce dans les marchés calmes et fait des bonds violents dans les paniques. Pour les voyageurs et les expéditeurs, des marges de 3 à 6 % sont courantes dans les aéroports — le taux du marché interbancaire ci-dessous est la référence à laquelle comparer.",
+            "La liquidité du peso peut rendre USD/MXN sensible aux variations de l'appétit mondial pour le risque. Les coûts de change à l'aéroport varient selon le prestataire et l'opération ; comparez le taux proposé, tous les frais et le montant final reçu.",
         ],
         "faq": [
             ("Pourquoi USD/MXN est-elle si volatile ?",
              "Des taux d'intérêt élevés au Mexique attirent de l'argent de carry à court terme qui fuit dès que le stress arrive ; le peso est aussi l'actif de référence de tout le commerce et de toute l'actualité politique américano-mexicains. La combinaison le rend liquide mais nerveux — des mouvements quotidiens importants sont normaux, pas une panne."),
             ("Quel est le moyen le moins cher d'envoyer des dollars au Mexique ?",
-             "Les services de transfert spécialisés battent régulièrement les banques et les boutiques de transfert en espèces sur ce corridor. Comparez le montant livré au taux du marché interbancaire : sur un transfert de 300 dollars, la différence entre une offre honnête et une marge de 5 % peut représenter une journée entière de salaire local."),
+             "Les coûts varient selon le prestataire et les conditions du transfert. Comparez le montant reçu, frais et taux appliqué compris, puis vérifiez les conditions avant de choisir."),
         ],
     },
     # ───────────────────────── USD → PHP ─────────────────────────
     "USD-PHP": {
         "title": "USD vers PHP — Taux de change, convertisseur et tableaux",
-        "description": "Convertissez des dollars US en pesos philippins avec des taux en direct : le taux USD/PHP du jour, une calculatrice gratuite, des tableaux de montants et ce qui fait bouger le peso.",
+        "description": "Convertissez des dollars US en pesos philippins avec des taux indicatifs : le taux USD/PHP du jour, une calculatrice gratuite, des tableaux de montants et ce qui fait bouger le peso.",
         "h1": "USD vers PHP — convertir des dollars US en pesos philippins",
         "intro": [
             "Le peso philippin est adossé à l'un des plus grands flux de transferts au monde : des millions de travailleurs philippins expatriés envoient de l'argent au pays, et ces entrées de dollars sont un pilier de l'économie. USD/PHP s'échange donc sur l'appétit mondial pour le risque, les prix du pétrole (les Philippines sont importatrices nettes) et la politique de la Bangko Sentral ng Pilipinas.",
@@ -185,11 +184,11 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → GBP ────────────────────────
     "EUR-GBP": {
         "title": "EUR vers GBP — Taux de change, convertisseur et tableaux",
-        "description": "Convertissez des euros en livres sterling avec des taux en direct : le taux EUR/GBP du jour, une calculatrice gratuite, des tableaux de montants et ce qui fait bouger cette paire.",
+        "description": "Convertissez des euros en livres sterling avec des taux indicatifs : le taux EUR/GBP du jour, une calculatrice gratuite, des tableaux de montants et ce qui fait bouger cette paire.",
         "h1": "EUR vers GBP — convertir des euros en livres sterling",
         "intro": [
-            "EUR/GBP est la croisée européenne classique : deux économies qui s'envoient environ la moitié de leur commerce, séparées par une seule frontière monétaire. S'agissant de deux monnaies développées à faible inflation, la paire bouge bien moins que les croisées du dollar — c'est en réalité un pari sur les destins relatifs de la zone euro et du Royaume-Uni.",
-            "L'écart de taux entre la BCE et la Banque d'Angleterre pilote l'essentiel de la tendance, tandis que les nouvelles politiques et budgétaires britanniques provoquent les pics. Pour les travailleurs transmanche, les retraités et les entreprises, la stabilité de la paire rend les petits écarts de taux encore plus importants : une marge de 1 % représente une grande part du mouvement annuel total.",
+            "EUR/GBP est la croisée européenne classique entre la zone euro et le Royaume-Uni. Leurs échanges sont importants, mais leur part dépend de la mesure utilisée. S'agissant de deux monnaies développées à faible inflation, la paire bouge bien moins que les croisées du dollar — c'est en réalité un pari sur les destins relatifs de la zone euro et du Royaume-Uni.",
+            'Les coûts varient selon le prestataire, le montant et le type de transfert. Comparez le taux proposé, les frais et le montant reçu avant de choisir.',
         ],
         "faq": [
             ("Pourquoi EUR/GBP est-elle plus calme qu'EUR/USD ?",
@@ -201,7 +200,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → CHF ────────────────────────
     "EUR-CHF": {
         "title": "EUR vers CHF — Taux de change, convertisseur et tableaux",
-        "description": "Convertissez des euros en francs suisses avec des taux en direct : le taux EUR/CHF du jour, une calculatrice gratuite, des tableaux de montants et le rôle de la BNS dans cette paire.",
+        "description": "Convertissez des euros en francs suisses avec des taux indicatifs : le taux EUR/CHF du jour, une calculatrice gratuite, des tableaux de montants et le rôle de la BNS dans cette paire.",
         "h1": "EUR vers CHF — convertir des euros en francs suisses",
         "intro": [
             "EUR/CHF est le test de la valeur refuge de l'Europe : chaque fois que le stress de la zone euro monte — crise de la dette de 2011, alertes bancaires, guerre sur le continent — l'argent franchit la frontière suisse et la paire baisse. La Banque nationale suisse surveille ce taux plus que tout autre et est intervenue à plusieurs reprises pour empêcher le franc d'étouffer les exportations suisses.",
@@ -217,7 +216,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → PLN ────────────────────────
     "EUR-PLN": {
         "title": "EUR vers PLN — Taux de change, convertisseur et tableaux",
-        "description": "Convertissez des euros en zlotys polonais avec des taux en direct : le taux EUR/PLN du jour, une calculatrice gratuite, des tableaux de montants et ce qui fait bouger le zloty.",
+        "description": "Convertissez des euros en zlotys polonais avec des taux indicatifs : le taux EUR/PLN du jour, une calculatrice gratuite, des tableaux de montants et ce qui fait bouger le zloty.",
         "h1": "EUR vers PLN — convertir des euros en zlotys polonais",
         "intro": [
             "La Pologne est la sixième économie de l'Union européenne à avoir conservé sa monnaie, et le zloty est la plus échangée des monnaies non euro de l'UE. EUR/PLN s'échange sur l'écart de taux avec la Banque nationale de Pologne, les fonds européens qui affluent vers l'est, les commandes allemandes pour l'industrie polonaise et le risque géopolitique régional.",
@@ -233,23 +232,23 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── GBP → JPY ────────────────────────
     "GBP-JPY": {
         "title": "GBP vers JPY — Taux de change, convertisseur et tableaux",
-        "description": "Convertissez des livres sterling en yens japonais avec des taux en direct : le taux GBP/JPY du jour, une calculatrice gratuite, des tableaux de montants et ce qui fait bouger cette paire volatile.",
+        "description": "Convertissez des livres sterling en yens japonais avec des taux indicatifs : le taux GBP/JPY du jour, une calculatrice gratuite, des tableaux de montants et ce qui fait bouger cette paire volatile.",
         "h1": "GBP vers JPY — convertir des livres sterling en yens japonais",
         "intro": [
             "GBP/JPY — que les anciens traders appelaient « la bête » ou « le dragon » — est l'une des grandes paires les plus volatiles. Elle empile deux moteurs de risque : la sensibilité de la sterling aux nouvelles politiques et budgétaires britanniques, et le rôle du yen comme grande monnaie de financement mondiale, qui la fait osciller durement dès que le sentiment mondial tourne.",
-            "La paire est un favori du carry trade : emprunter des yens à taux quasi nul pour acheter des livres mieux rémunérées. Cela fonctionne jusqu'à ce qu'une crise force tout le monde à se dégager en même temps — voilà pourquoi GBP/JPY monte en pente douce pendant des années et chute violemment en quelques semaines. Le dimensionnement et le timing comptent ici plus que sur presque toute autre grande paire.",
+            "La paire est un favori du carry trade : emprunter des yens à des taux historiquement bas pour acheter des livres mieux rémunérées. Cela fonctionne jusqu'à ce qu'une crise force tout le monde à se dégager en même temps — voilà pourquoi GBP/JPY monte en pente douce pendant des années et chute violemment en quelques semaines. Le dimensionnement et le timing comptent ici plus que sur presque toute autre grande paire.",
         ],
         "faq": [
             ("Pourquoi GBP/JPY est-elle plus volatile qu'USD/JPY ?",
-             "Parce qu'elle multiplie deux volatilités. La sterling ajoute le risque politique et économique britannique au sentiment mondial de risque qui pilote déjà USD/JPY. La paire n'a aucune économie commune pour ancre, si bien qu'elle s'échange presque uniquement sur les écarts de taux et le sentiment — des ingrédients à grands mouvements."),
+             "La paire peut être plus volatile parce que le risque politique et économique britannique s'ajoute au sentiment mondial qui fait déjà bouger USD/JPY. La paire n'a aucune économie commune pour ancre, si bien qu'elle s'échange presque uniquement sur les écarts de taux et le sentiment — des ingrédients à grands mouvements."),
             ("Qu'est-ce que le carry trade sur GBP/JPY ?",
-             "Emprunter des yens à taux japonais quasi nul pour investir en livres à taux britanniques plus élevés, en empochant la différence. C'est profitable tant que les marchés sont calmes, et punitif quand ils ne le sont pas : dans les épisodes de fuite vers la sécurité, le yen bondit quand les positions de carry se défont, souvent de 10 % ou plus face à la livre en quelques mois."),
+             "Emprunter des yens à des taux japonais historiquement bas pour investir en livres à taux britanniques plus élevés, en empochant la différence. C'est profitable tant que les marchés sont calmes, et punitif quand ils ne le sont pas : dans les épisodes de fuite vers la sécurité, le yen bondit quand les positions de carry se défont, souvent de 10 % ou plus face à la livre en quelques mois."),
         ],
     },
     # ───────────────────────── AUD → JPY ────────────────────────
     "AUD-JPY": {
         "title": "AUD vers JPY — Taux de change, convertisseur et tableaux",
-        "description": "Convertissez des dollars australiens en yens japonais avec des taux en direct : le taux AUD/JPY du jour, une calculatrice gratuite, des tableaux de montants et ce qui fait bouger ce baromètre du risque.",
+        "description": "Convertissez des dollars australiens en yens japonais avec des taux indicatifs : le taux AUD/JPY du jour, une calculatrice gratuite, des tableaux de montants et ce qui fait bouger ce baromètre du risque.",
         "h1": "AUD vers JPY — convertir des dollars australiens en yens japonais",
         "intro": [
             "AUD/JPY est le baromètre de risque le plus pur du marché des changes. Le dollar australien incarne la croissance mondiale et la demande de matières premières — surtout la demande industrielle chinoise — tandis que le yen incarne la sécurité. Quand l'économie mondiale s'étend, la paire grimpe ; quand la panique frappe, elle chute plus vite que presque toute autre grande croisée.",

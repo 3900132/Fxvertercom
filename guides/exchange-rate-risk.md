@@ -30,7 +30,7 @@ Modern business accounts let you **hold** foreign currency instead of auto-conve
 
 ## Habit 4: split large conversions
 
-For a single large payment — equipment, a deposit, a tax bill — splitting the conversion into two or three parts over days averages your rate and removes the chance of converting everything on the worst day of the month. For genuinely large and predictable future payments, banks offer **forward contracts** that lock today's rate for a date months out; the trade-off is giving up any favorable move.
+For a single large payment — equipment, a deposit, a tax bill — splitting the conversion into two or three parts over several days helps average out the rate and reduces the chance of converting everything on the worst day of the month. For genuinely large and predictable future payments, banks offer **forward contracts** that lock today's rate for a date months out; the trade-off is giving up any favorable move.
 
 ## Habit 5: price with a buffer
 

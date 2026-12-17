@@ -1,22 +1,19 @@
 # -*- coding: utf-8 -*-
 """Danish (da) currency-pair page copy — flat structure like the other l10n files."""
 
-PAIR_UI_L10N = {'pairConvert': 'Live-omregner',
- 'pairRateHead': 'Aktuel valutakurs',
- 'pairAsOf': 'Referencekurs pr. {d}. Live-omregneren ovenfor henter altid den nyeste kurs – '
-             'tabellerne nedenfor er et øjebliksbillede fra oprettelsestidspunktet til '
-             'orientering.',
+PAIR_UI_L10N = {'pairConvert': 'Omregner med referencekurs',
+ 'pairRateHead': 'Referencevalutakurs',
+ 'pairAsOf': 'Referencekurs pr. {d}. Omregneren henter en kurs fra en tilgængelig dataleverandør; tabellerne nedenfor er et øjebliksbillede fra byggetidspunktet til orientering.',
  'pairAmounts': 'Almindelige beløb: {f} til {t}',
  'pairReverse': 'Almindelige beløb: {t} til {f}',
  'pairMore': 'Flere {f}-konverteringer',
  'pairMorePairs': 'Flere valutapar',
  'pairIntroHead': 'Om valutakursen fra {f} til {t}',
  'pairCurLinks': 'Valutasider',
- 'pairMetaTmpl': 'Omregn {f} til {t} med live-valutakurser: dagens {f}/{t}-kurs, en gratis '
-                 'omregner, tabeller over almindelige beløb og hvad der flytter dette valutapar.'}
+ 'pairMetaTmpl': 'Omregn {f} til {t} med en offentliggjort referencekurs: referencekursen for {f}/{t}, en gratis beregner, tabeller med almindelige beløb og faktorer, der påvirker parret.'}
 
 PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD til EUR — valutakurs, omregner & tabeller',
-             'description': 'Omregn amerikanske dollar til euro med live-kurser: dagens '
+             'description': 'Omregn amerikanske dollar til euro med vejledende kurser: dagens '
                             'USD/EUR-valutakurs, en gratis omregner, tabeller over almindelige '
                             'beløb og hvad der flytter paret.',
              'h1': 'USD til EUR — omregn amerikanske dollar til euro',
@@ -26,9 +23,7 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD til EUR — valutakurs, omregner 
                        'dollar i euro, fastsat løbende af global handel, investeringsstrømme og '
                        'rentespændet mellem Federal Reserve og Den Europæiske Centralbank.',
                        'Ved hverdagsomregninger er det praktiske spørgsmål, hvilken margen du '
-                       'betaler over den viste midtkurs. Banker lægger typisk 1–4 % oveni; kort- '
-                       'og overførselstjenester varierer meget. Tjekker du live-kursen, før du '
-                       'køber eller overfører, ser du straks, om et tilbud er fair.'],
+                       'betaler over den viste midtkurs. Omkostningerne varierer efter udbyder og overførsel. Sammenlign tilbudskurs, alle gebyrer og det samlede beløb, du modtager.'],
              'faq': [('Hvordan fastsættes USD/EUR-kursen?',
                       'Den flyder frit – udbud og efterspørgsel efter de to valutaer fastsætter '
                       "prisen døgnet rundt, påvirket først og fremmest af Fed's og ECB's "
@@ -37,10 +32,9 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD til EUR — valutakurs, omregner 
                      ('Hvornår er det bedste tidspunkt at omregne USD til EUR?',
                       'Likviditeten er størst og spreadene snævrest, når de europæiske og '
                       'amerikanske handelstider overlapper (ca. 13:00–17:00 UTC). Ingen kan '
-                      'forudsige den kortsigtede retning pålideligt, så ved store beløb er det '
-                      'sikrere at omregne i portioner end at vente på en bedre dag.')]},
+                      'forudsige den kortsigtede retning pålideligt; likviditeten er ofte større og spreadene smallere i dette tidsrum, men det garanterer ikke en bedre kurs for den enkelte transaktion. Om et stort beløb veksles på én gang eller i flere omgange, afhænger af behov og vilkår.')]},
  'USD-GBP': {'title': 'USD til GBP — valutakurs, omregner & pundet i bevægelse',
-             'description': 'Omregn amerikanske dollar til britiske pund med live-kurser: dagens '
+             'description': 'Omregn amerikanske dollar til britiske pund med vejledende kurser: dagens '
                             'USD/GBP-valutakurs, en gratis omregner, beløbstabeller og hvad der '
                             'flytter pundet.',
              'h1': 'USD til GBP — omregn amerikanske dollar til britiske pund',
@@ -65,7 +59,7 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD til EUR — valutakurs, omregner 
                       'påmindelse om, at sterling bærer en politisk risiko, som de fleste store '
                       'valutaer ikke kender.')]},
  'USD-JPY': {'title': 'USD til JPY — valutakurs, omregner & yenen i bevægelse',
-             'description': 'Omregn amerikanske dollar til japanske yen med live-kurser: dagens '
+             'description': 'Omregn amerikanske dollar til japanske yen med vejledende kurser: dagens '
                             'USD/JPY-valutakurs, en gratis omregner, beløbstabeller og hvad der '
                             'flytter yenen.',
              'h1': 'USD til JPY — omregn amerikanske dollar til japanske yen',
@@ -89,7 +83,7 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD til EUR — valutakurs, omregner 
                       'milliardbeløb i dollar i én enkelt episode. Interventioner udjævner vejen; '
                       'de ændrer sjældent fundamentets langsigtede retning.')]},
  'USD-CNY': {'title': 'USD til CNY — valutakurs, omregner & den styrede kurs',
-             'description': 'Omregn amerikanske dollar til kinesiske yuan med live-kurser: dagens '
+             'description': 'Omregn amerikanske dollar til kinesiske yuan med vejledende kurser: dagens '
                             'USD/CNY-valutakurs, en gratis omregner, beløbstabeller og sådan '
                             'fungerer den styrede kurs.',
              'h1': 'USD til CNY — omregn amerikanske dollar til kinesiske yuan',
@@ -105,7 +99,7 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD til EUR — valutakurs, omregner 
                        'nedenfor.'],
              'faq': [('Er den kinesiske yuan frit konvertibel?',
                       'Ikke fuldt ud. Handelstilknyttet omregning er ukompliceret, men '
-                      'investeringsstrømme over grænsen følger kvoter og godkendelser. Derfor '
+                      'investeringsstrømme over grænsen er underlagt kapitalregler og godkendelser. Derfor '
                       'noterer den offshore-registrerede variant (CNH) sig lidt anderledes end den '
                       'indenlandske CNY – afstanden viser, hvor dyrt det er at flytte penge over '
                       'grænsen.'),
@@ -115,7 +109,7 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD til EUR — valutakurs, omregner 
                       'forudsigelighed i handelen. Styret betyder ikke frossen: over måneder og år '
                       'følger kursen stadig fundamentet.')]},
  'USD-INR': {'title': 'USD til INR — valutakurs, omregner & rupien i bevægelse',
-             'description': 'Omregn amerikanske dollar til indiske rupier med live-kurser: dagens '
+             'description': 'Omregn amerikanske dollar til indiske rupier med vejledende kurser: dagens '
                             'USD/INR-valutakurs, en gratis omregner, beløbstabeller og hvad der '
                             'flytter rupien.',
              'h1': 'USD til INR — omregn amerikanske dollar til indiske rupier',
@@ -135,12 +129,9 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD til EUR — valutakurs, omregner 
                       'er rupien blevet støt svagere mod dollaren – normalt for en fremvoksende '
                       'økonomi.'),
                      ('Hvordan får man den bedste kurs, når man sender penge til Indien?',
-                      'Sammenlign tilbudskursen med midtkursen, før du sender – ikke kun '
-                      'gebyrerne. Specialiserede overførselstjenester slår typisk bankoverførslen '
-                      'på denne korridor, og bare 1 % forskel gør sig mærkbar over et år med '
-                      'tilbagevendende familieoverførsler.')]},
+                      'Omkostningerne varierer efter udbyder, beløb og overførselsform. Sammenlign kurs, gebyrer og det modtagne beløb, før du vælger.')]},
  'USD-CAD': {'title': 'USD til CAD — valutakurs, omregner & loonien i bevægelse',
-             'description': 'Omregn amerikanske dollar til canadiske dollar med live-kurser: '
+             'description': 'Omregn amerikanske dollar til canadiske dollar med vejledende kurser: '
                             'dagens USD/CAD-valutakurs, en gratis omregner, beløbstabeller og hvad '
                             'der flytter loonien.',
              'h1': 'USD til CAD — omregn amerikanske dollar til canadiske dollar',
@@ -164,7 +155,7 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD til EUR — valutakurs, omregner 
                       'Canada og støtter CAD. Handlende behandler paret som et groft væddemål på '
                       'energimarkederne – oveni de to landes renter.')]},
  'USD-AUD': {'title': 'USD til AUD — valutakurs, omregner & aussien i bevægelse',
-             'description': 'Omregn amerikanske dollar til australske dollar med live-kurser: '
+             'description': 'Omregn amerikanske dollar til australske dollar med vejledende kurser: '
                             'dagens USD/AUD-valutakurs, en gratis omregner, beløbstabeller og hvad '
                             'der flytter aussien.',
              'h1': 'USD til AUD — omregn amerikanske dollar til australske dollar',
@@ -173,10 +164,7 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD til EUR — valutakurs, omregner 
                        'efterspørgsel efter dem. USD/AUD er dermed et af de reneste '
                        'realtidsbarometre for global risikovilje – aussien styrkes, når '
                        'verdenshandelen blomstrer, og svækkes i risikofaser.',
-                       "Reserve Bank of Australia's og Fed's rentepolitik driver de kortere sving. "
-                       'Australiens arbejds- og studiepopulationer gør USD→AUD (og tilbage) til en '
-                       'hyppig, tilbagevendende omregning, hvor allerede 1 % kursmarge hurtigt '
-                       'lægges sammen.'],
+                       'Omkostningerne varierer efter udbyder, beløb og overførselsform. Sammenlign kurs, gebyrer og det modtagne beløb, før du vælger.'],
              'faq': [('Hvorfor reagerer den australske dollar så følsomt på Kina?',
                       'Kina er med god margin Australiens vigtigste eksportmarked, især for '
                       'jernmalm til stålproduktion. Køler den kinesiske byggebranche ned, falder '
@@ -188,7 +176,7 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD til EUR — valutakurs, omregner 
                       'hårdst blandt de store valutaer. Netop denne cyklik er grunden til, at '
                       'carry-handlende og vækstobservatører følger den så tæt.')]},
  'USD-CHF': {'title': 'USD til CHF — valutakurs, omregner & franken i bevægelse',
-             'description': 'Omregn amerikanske dollar til schweiziske franc med live-kurser: '
+             'description': 'Omregn amerikanske dollar til schweiziske franc med vejledende kurser: '
                             'dagens USD/CHF-valutakurs, en gratis omregner, beløbstabeller og hvad '
                             'der flytter franken.',
              'h1': 'USD til CHF — omregn amerikanske dollar til schweiziske franc',
@@ -207,12 +195,9 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD til EUR — valutakurs, omregner 
                       "fra risiko. Den schweiziske inflation lå desuden i årtier langt under USA's "
                       'og euroområdets og bevarede valutaens købekraft.'),
                      ('Hvad gjorde SNB i januar 2015?',
-                      'Den opgav brat sit gulv for francens styrke mod euroen. USD/CHF og EUR/CHF '
-                      'brød sammen omkring 20–30 % på minutter – en af de største '
-                      'intradag-bevægelser nogensinde på et stort par, og grunden til, at '
-                      'handlende respekterer begrebet ”SNB-risiko” den dag i dag.')]},
+                      'Den 15. januar 2015 opgav SNB loftet for francens styrke over for euroen. USD/CHF og EUR/CHF bevægede sig usædvanligt hurtigt intradag; hændelsen blev kendt som SNB-risiko.')]},
  'USD-MXN': {'title': 'USD til MXN — valutakurs, omregner & pesoen i bevægelse',
-             'description': 'Omregn amerikanske dollar til mexicanske pesos med live-kurser: '
+             'description': 'Omregn amerikanske dollar til mexicanske pesos med vejledende kurser: '
                             'dagens USD/MXN-valutakurs, en gratis omregner, beløbstabeller og hvad '
                             'der flytter pesoen.',
              'h1': 'USD til MXN — omregn amerikanske dollar til mexicanske pesos',
@@ -221,22 +206,18 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD til EUR — valutakurs, omregner 
                        'handelspolitik, vækst, rentespændet mellem Fed og Banxico – plus '
                        'oliepriser og den enorme overførselskorridor fra USA.',
                        'Fordi den er så likvid, reagerer paret hurtigt på den globale '
-                       'risikostemning: et klassisk carry-trade-mål, der styrkes i rolige markeder '
-                       'og bryder sammen brat i panikker. Rejsende og overførselsafsendere finder '
-                       'ofte marginer på 3–6 % i lufthavnene – midtkursen nedenfor er målestokken '
-                       'for sammenligning.'],
+                      'risikostemning: et klassisk carry-trade-mål, der styrkes i rolige markeder '
+                      'og bryder sammen brat i panikker. Rejsende og overførselsafsendere bør '
+                      'sammenligne tilbudskurs, alle gebyrer og det samlede beløb, de modtager.'],
              'faq': [('Hvorfor er USD/MXN så volatil?',
                       'Høje renter i Mexico lokker kortvarige carry-penge til, der trækker sig '
                       'hurtigt ud i stress; samtidig er pesoen referenceaktivet for al handel og '
                       'politik mellem USA og Mexico. Tilsammen gør det den likvid, men hoppeparat '
                       '– store daglige sving er normalen, ikke en fejl.'),
-                     ('Hvad er den billigste måde at sende dollars til Mexico på?',
-                      'Specialiserede overførselstjenester slår regelmæssigt banker og '
-                      'kontantoverførselsbutikker på denne korridor. Sammenlign det ankomne beløb '
-                      'med midtkursen: ved en overførsel på 300 dollars kan forskellen mellem et '
-                      'fair tilbud og en margen på 5 % svare til en hel dagsløn lokalt.')]},
+                     ('Hvordan sammenligner jeg omkostningerne ved at sende dollars til Mexico?',
+                      'Omkostningerne varierer efter udbyder, beløb og overførselsform. Sammenlign kurs, gebyrer og det modtagne beløb, før du vælger.')]},
  'USD-PHP': {'title': 'USD til PHP — valutakurs, omregner & pesoen i bevægelse',
-             'description': 'Omregn amerikanske dollar til filippinske pesos med live-kurser: '
+             'description': 'Omregn amerikanske dollar til filippinske pesos med vejledende kurser: '
                             'dagens USD/PHP-valutakurs, en gratis omregner, beløbstabeller og hvad '
                             'der flytter pesoen.',
              'h1': 'USD til PHP — omregn amerikanske dollar til filippinske pesos',
@@ -260,20 +241,16 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD til EUR — valutakurs, omregner 
                       'ankommer hos modtageren. Sammenlign tilbud med midtkursen i stedet for at '
                       'stole på den nærmeste butik.')]},
  'EUR-GBP': {'title': 'EUR til GBP — valutakurs, omregner & hvad der flytter paret',
-             'description': 'Omregn euro til britiske pund med live-kurser: dagens '
+             'description': 'Omregn euro til britiske pund med vejledende kurser: dagens '
                             'EUR/GBP-valutakurs, en gratis omregner, beløbstabeller og hvad der '
                             'flytter paret.',
              'h1': 'EUR til GBP — omregn euro til britiske pund',
-             'intro': ['EUR/GBP er den klassiske europæiske krydskurs: to økonomier, der handler '
-                       'omkring det halve af deres handel med hinanden, adskilt kun af en '
-                       'valutagrænse. Da begge er udviklede lavinflationsvalutaer, bevæger paret '
+             'intro': ['EUR/GBP er den klassiske europæiske krydskurs mellem euroområdet og Storbritannien. '
+                       'Handelsforbindelserne er vigtige, men andelen afhænger af målemetoden. '
+                       'Da begge er udviklede lavinflationsvalutaer, bevæger paret '
                        'sig langt mindre end dollarkryds – i bund og grund er det et væddemål om '
                        'euroområdets og Storbritanniens relative skæbne.',
-                       'Rentespændet mellem ECB og Bank of England driver størstedelen af trenden, '
-                       'mens britiske politiske og finanspolitiske nyheder leverer udstikkene. For '
-                       'grænsearbejdere, pensionister og virksomheder gør parets stabilitet selv '
-                       'små kursforskelle vigtige: en margen på 1 % er en stor andel af hele '
-                       'årsbevægelsen.'],
+                       'Omkostningerne varierer efter udbyder, beløb og overførselsform. Sammenlign kurs, gebyrer og det modtagne beløb, før du vælger.'],
              'faq': [('Hvorfor er EUR/GBP roligere end EUR/USD?',
                       'Hverken euro eller pund er globale risikovalutaer, så verdensomspændende '
                       'flugt-til-sikkerhed-bevægelser passerer dem forbi. Paret afspejler først og '
@@ -286,7 +263,7 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD til EUR — valutakurs, omregner 
                       'et strukturelt svagere pund. Hver runde af de britisk-europæiske '
                       'forhandlinger om handelsregler flytter paret den dag i dag.')]},
  'EUR-CHF': {'title': "EUR til CHF — valutakurs, omregner & SNB's rolle",
-             'description': 'Omregn euro til schweiziske franc med live-kurser: dagens '
+             'description': 'Omregn euro til schweiziske franc med vejledende kurser: dagens '
                             "EUR/CHF-valutakurs, en gratis omregner, beløbstabeller og SNB's rolle "
                             'ved dette par.',
              'h1': 'EUR til CHF — omregn euro til schweiziske franc',
@@ -295,11 +272,7 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD til EUR — valutakurs, omregner 
                        'flyder penge over den schweiziske grænse, og paret falder. Schweizerische '
                        'Nationalbank overvåger denne kurs nøjere end nogen anden og har grebet '
                        'gentagne gange ind, så franken ikke kvæler de schweiziske eksporter.',
-                       'Parets moderne historie er dramatisk: et gulv ved 1,20 fra 2011, derefter '
-                       'den bratte opgivelse af gulvet i januar 2015, der producerede et nedbrud '
-                       'på 20–30 % på minutter. Siden har franken handlet som ren, om end til '
-                       'tider for stærk tilflugt – og SNB forbliver en aktiv deltager på dette '
-                       'marked.'],
+                       'Parrets historie omfatter gulvet på 1,20 fra 2011 og afslutningen på regimet i januar 2015. Regimeændringer kan føre til kraftige kursbevægelser.'],
              'faq': [('Hvorfor interesserer SNB sig så meget for EUR/CHF?',
                       'Fordi den schweiziske økonomi sælger til Europa. En alt for stærk frank gør '
                       'schweiziske eksporter uattraktive og trækker inflationen under målet, så '
@@ -313,7 +286,7 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD til EUR — valutakurs, omregner 
                       'over. Den, der holdt paret for risikofrit, lærte det anderledes en enkelt '
                       'formiddag.')]},
  'EUR-PLN': {'title': 'EUR til PLN — valutakurs, omregner & zlotyen i bevægelse',
-             'description': 'Omregn euro til polske zloty med live-kurser: dagens '
+             'description': 'Omregn euro til polske zloty med vejledende kurser: dagens '
                             'EUR/PLN-valutakurs, en gratis omregner, beløbstabeller og hvad der '
                             'flytter zlotyen.',
              'h1': 'EUR til PLN — omregn euro til polske zloty',
@@ -337,7 +310,7 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD til EUR — valutakurs, omregner 
                       'valutaen hårdt. National Bank of Poland greb ind for at støtte zlotyen – '
                       'parets skarpeste bevægelser i to årtier.')]},
  'GBP-JPY': {'title': 'GBP til JPY — valutakurs, omregner & det volatile par',
-             'description': 'Omregn britiske pund til japanske yen med live-kurser: dagens '
+             'description': 'Omregn britiske pund til japanske yen med vejledende kurser: dagens '
                             'GBP/JPY-valutakurs, en gratis omregner, beløbstabeller og hvad der '
                             'flytter det volatile par.',
              'h1': 'GBP til JPY — omregn britiske pund til japanske yen',
@@ -346,23 +319,21 @@ PAIR_CONTENT_L10N = {'USD-EUR': {'title': 'USD til EUR — valutakurs, omregner 
                        'hinanden: sterlings følsomhed over for britisk politik og finans, og '
                        'yenens rolle som verdens finansieringsvaluta, som får den til at udbryde '
                        'voldsomt ved hver stemningsvending.',
-                       'Paret er en favorit i carry-traden: låne yen til renter nær nul for at '
-                       'købe højere afkastende pund. Det virker, indtil en krise tvinger alle til '
-                       'at lukke samtidig – derfor klatrer GBP/JPY i årevis og falder voldsomt på '
-                       'uger. Positionsstørrelse og timing tæller her mere end ved næsten ethvert '
-                       'andet stort par.'],
+                       'Paret kan indgå i carry-strategier, der udnytter forskelle mellem valutaers '
+                       'renter. GBP/JPY påvirkes af nyheder fra Storbritannien og Japan samt den '
+                       'globale markedsstemning og kan bevæge sig i begge retninger. Resultatet '
+                       'afhænger af markedsforhold, positionsstørrelse og timing.'],
              'faq': [('Hvorfor er GBP/JPY mere volatil end USD/JPY?',
-                      'Fordi den ganger to volatiliteter. Sterling lægger britisk politik og '
-                      'konjunkturrisiko oven på den globale risikostemning, der i forvejen driver '
-                      'USD/JPY. Paret har ingen fælles ankerøkonomi og handler derfor næsten '
-                      'udelukkende på rentespænd og stemning – ingredienser til store bevægelser.'),
+                      'GBP/JPY påvirkes af britiske og japanske forhold samt den globale '
+                      'risikostemning, der også påvirker USD/JPY. Der er ingen fast regel om, at '
+                      'det ene par altid er mere volatilt; begge kan bevæge sig kraftigt afhængigt '
+                      'af forholdene.'),
                      ('Hvad er carry-traden i GBP/JPY?',
-                      'At låne yen til japanske renter nær nul og investere i højere afkastende '
-                      'pund for at høste forskellen. Det betaler sig, så længe markederne er '
-                      'rolige, og straffer hårdt, når de ikke er: i risikofaser springer yenen, '
-                      'når carry-positioner lukkes – ofte 10 % og mere mod pundet på måneder.')]},
+                      'En carry-strategi indebærer at låne en valuta med lavere rente og investere '
+                      'i en med højere rente. Renter og valutakurser kan ændre sig, og strategien '
+                      'kan medføre tab ud over det forventede afkast.')]},
  'AUD-JPY': {'title': 'AUD til JPY — valutakurs, omregner & risikobarometer',
-             'description': 'Omregn australske dollar til japanske yen med live-kurser: dagens '
+             'description': 'Omregn australske dollar til japanske yen med vejledende kurser: dagens '
                             'AUD/JPY-valutakurs, en gratis omregner, beløbstabeller og hvad der '
                             'flytter risikobarometeret.',
              'h1': 'AUD til JPY — omregn australske dollar til japanske yen',

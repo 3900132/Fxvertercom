@@ -10,28 +10,27 @@ PAIR_CONTENT["tr"] içine birleştirir.
 """
 
 PAIR_UI_L10N = {
-    "pairConvert": "Canlı çevirici",
-    "pairRateHead": "Güncel döviz kuru",
-    "pairAsOf": "{d} tarihli referans kur. Yukarıdaki canlı çevirici her zaman en güncel kuru getirir — aşağıdaki tablolar yalnızca yol göstermesi için derleme anında alınmış bir anlık görüntüdür.",
+    "pairConvert": 'Referans kur çevirici',
+    "pairRateHead": 'Referans döviz kuru',
+    "pairAsOf": '{d} tarihli referans kur. Çevirici, mevcut bir veri sağlayıcısından kur alır; aşağıdaki tablolar oluşturma anındaki bir görüntüdür ve yalnızca yol gösterir.',
     "pairAmounts": "Sık kullanılan tutarlar: {f} → {t}",
     "pairReverse": "Sık kullanılan tutarlar: {t} → {f}",
     "pairMore": "Diğer {f} çevirileri",
     "pairMorePairs": "Diğer döviz çiftleri",
     "pairIntroHead": "{f}/{t} döviz kuru hakkında",
     "pairCurLinks": "Para birimi sayfaları",
-    "pairMetaTmpl": ("{f} birimini {t} birimine canlı döviz kurlarıyla çevirin: günün {f}/{t} kuru, ücretsiz bir hesaplayıcı, "
-                     "sık kullanılan tutar tabloları ve bu döviz çiftini etkileyen faktörler."),
+    "pairMetaTmpl": ('{f} para birimini yayımlanmış referans kurla {t} birimine çevirin: {f}/{t} referans kuru, ücretsiz hesaplayıcı, yaygın tutar tabloları ve kuru etkileyen faktörler.'),
 }
 
 PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → EUR ─────────────────────────
     "USD-EUR": {
         "title": "USD'den EUR'a — günün kuru, ücretsiz çevirici ve tutar tabloları",
-        "description": "ABD dolarını euroya canlı kurlarla çevirin: günün USD/EUR kuru, ücretsiz hesaplayıcı, tutar tabloları ve dünyanın en likit çiftini etkileyen faktörler.",
+        "description": "ABD dolarını euroya gösterge niteliğindeki kurlarla çevirin: günün USD/EUR kuru, ücretsiz hesaplayıcı, tutar tabloları ve dünyanın en likit çiftini etkileyen faktörler.",
         "h1": "USD'den EUR'a — ABD dolarını euroya çevirin",
         "intro": [
             "USD/EUR, dünyada en çok işlem gören döviz çiftidir — tüm döviz işlem hacminin yaklaşık dörtte biri — bu yüzden tüm çevrimler arasında en dar spread'lere ve en derin pazara sahiptir. Kur, tek bir ABD dolarının euro cinsinden fiyatından ibarettir; küresel ticaret, yatırım akımları ve Federal Reserve ile Avrupa Merkez Bankası arasındaki faiz farkı tarafından sürekli biçimde belirlenir.",
-            "Günlük çevrimlerde pratik soru, burada gösterilen orta piyasa kurunun üzerine ne kadar marj ödediğinizdir. Bankalar tipik olarak yüzde 1–4 ekler; kart ve havale hizmetleri geniş ölçüde değişkenlik gösterir. Bir alışveriş ya da havaleden önce canlı kura bakmak, elinize sunulan teklifin adil olup olmadığını anında söyler.",
+            "Günlük çevrimlerde burada gösterilen referans kura göre sağlayıcının uyguladığı kuru, ücretleri ve alıcının eline geçen tutarı karşılaştırın. Maliyetler sağlayıcıya ve işleme göre değişir; seçim yapmadan önce tüm koşulları inceleyin.",
         ],
         "faq": [
             ("USD/EUR döviz kuru nasıl belirlenir?",
@@ -43,7 +42,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → GBP ─────────────────────────
     "USD-GBP": {
         "title": "USD'den GBP'ye — canlı sterlin kuru, çevirici ve tutar tabloları",
-        "description": "ABD dolarını İngiliz sterlinine canlı kurlarla çevirin: günün USD/GBP kuru, ücretsiz hesaplayıcı, tutar tabloları ve sterlini hareket ettiren faktörler.",
+        "description": "ABD dolarını İngiliz sterlinine gösterge niteliğindeki kurlarla çevirin: günün USD/GBP kuru, ücretsiz hesaplayıcı, tutar tabloları ve sterlini hareket ettiren faktörler.",
         "h1": "USD'den GBP'ye — ABD dolarını İngiliz sterlinine çevirin",
         "intro": [
             "Dolar-sterlin kuru, onu 1860'larda ilk kez taşıyan transatlantik telgraf kablosundan ötürü “kablo” (cable) lakabını taşır ve dünyanın kesintisiz kote edilen en eski döviz kurlarından biridir. Bugün Fed ile İngiltere Merkez Bankası arasındaki faiz farkını, Birleşik Krallık enflasyonunu ve Britanya'nın ticaret ile mali durumunun sağlığını yansıtır.",
@@ -59,7 +58,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → JPY ─────────────────────────
     "USD-JPY": {
         "title": "USD'den JPY'ye — güncel yen kuru, ücretsiz hesaplayıcı ve tablolar",
-        "description": "ABD dolarını Japon yenine canlı kurlarla çevirin: günün USD/JPY kuru, ücretsiz hesaplayıcı, tutar tabloları ve yenin yönünü belirleyen faktörler.",
+        "description": "ABD dolarını Japon yenine gösterge niteliğindeki kurlarla çevirin: günün USD/JPY kuru, ücretsiz hesaplayıcı, tutar tabloları ve yenin yönünü belirleyen faktörler.",
         "h1": "USD'den JPY'ye — ABD dolarını Japon yenine çevirin",
         "intro": [
             "USD/JPY, dünyada en çok işlem gören ikinci döviz çifti ve ABD ile Japonya arasındaki faiz farkının klasik barometresidir. Japon faizleri onlarca yıl sıfıra yakın durduğu için yen, dünyanın gözde finansman para birimine dönüştü — piyasalar kendine güvenerken zayıflar, krizler bu pozisyonları kapatmaya zorladığında sertçe güçlenir.",
@@ -75,7 +74,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → CNY ─────────────────────────
     "USD-CNY": {
         "title": "USD'den CNY'ye — yönetilen yuan kuru, çevirici ve tutar tabloları",
-        "description": "ABD dolarını Çin yuanına canlı kurlarla çevirin: günün USD/CNY kuru, ücretsiz hesaplayıcı, tutar tabloları ve yönetilen kur sisteminin işleyişi.",
+        "description": "ABD dolarını Çin yuanına gösterge niteliğindeki kurlarla çevirin: günün USD/CNY kuru, ücretsiz hesaplayıcı, tutar tabloları ve yönetilen kur sisteminin işleyişi.",
         "h1": "USD'den CNY'ye — ABD dolarını Çin yuanına çevirin",
         "intro": [
             "Dolar-yuan kuru, bir merkez bankasınca yönetilen en büyük döviz çiftidir. Her sabah Çin Halk Bankası günlük bir sabitleme (fixing) açıklar ve kıyı içi kur (CNY) yalnızca bunun çevresindeki bir bandın içinde oynayabilir — USD/CNY'nin gün gün, ekonomik öneminin çağrıştırdığından çok daha az hareket etmesinin nedeni budur.",
@@ -91,7 +90,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → INR ─────────────────────────
     "USD-INR": {
         "title": "USD'den INR'ya — bugünkü rupi kuru, hesaplayıcı ve havale notları",
-        "description": "ABD dolarını Hint rupisine canlı kurlarla çevirin: günün USD/INR kuru, ücretsiz hesaplayıcı, tutar tabloları ve dünyanın en büyük havale koridorundan notlar.",
+        "description": "ABD dolarını Hint rupisine gösterge niteliğindeki kurlarla çevirin: günün USD/INR kuru, ücretsiz hesaplayıcı, tutar tabloları ve dünyanın en büyük havale koridorundan notlar.",
         "h1": "USD'den INR'ya — ABD dolarını Hint rupisine çevirin",
         "intro": [
             "USD/INR, dünyanın en önemli havale koridorlarından biridir — Hindistan, dünyanın diğer hiçbir ülkesinin almadığı kadar havale alır — ve yoğun işlem gören bir yükselen piyasa çiftidir. Hindistan Merkez Bankası (RBI) düzeyi değil oynaklığı yönetir: Rezervleriyle sert hareketleri yumuşatır ama rupiye uzun vadeli trendini bulma özgürlüğü tanır.",
@@ -101,13 +100,13 @@ PAIR_CONTENT_L10N = {
             ("Hint rupisi zaman içinde neden değer kaybeder?",
              "Başlıca nedenler enflasyon farklılıkları ve ticaret açığıdır: Hindistan, sattığından çok daha fazlasını ithal eder ve farkı sermaye girişleriyle finanse eder. RBI yolu yumuşatır; yine de on yıllar boyunca rupi dollara karşı istikrarlı biçimde zayıfladı — gelişen bir ekonomi için bu normaldir."),
             ("Hindistan'a para gönderirken en iyi kuru nasıl yakalarım?",
-             "Göndermeden önce yalnız ücretlere değil, sunulan kur ile orta piyasa kuru arasındaki farka da bakın. Bu koridorda uzmanlaşmış havale hizmetleri genellikle banka transferini geride bırakır; düzenli aile havalelerinde yüzde 1'lik fark bile bir yılın içinde kayda değer bir tutara dönüşür."),
+             "Göndermeden önce yalnız ücretlere değil, sunulan kur ile orta piyasa kuru arasındaki farka da bakın. Kur ve ücretler sağlayıcıya ve transfer türüne göre değişir. Seçim yapmadan önce tüm ücretler sonrası alınacak toplam tutarı karşılaştırın."),
         ],
     },
     # ───────────────────────── USD → CAD ─────────────────────────
     "USD-CAD": {
         "title": "USD'den CAD'e — canlı loonie kuru, ücretsiz çevirici ve tablolar",
-        "description": "ABD dolarını Kanada dolarına canlı kurlarla çevirin: günün USD/CAD kuru, ücretsiz hesaplayıcı, tutar tabloları ve loonie'yi etkileyen petrol ile faizler.",
+        "description": "ABD dolarını Kanada dolarına gösterge niteliğindeki kurlarla çevirin: günün USD/CAD kuru, ücretsiz hesaplayıcı, tutar tabloları ve loonie'yi etkileyen petrol ile faizler.",
         "h1": "USD'den CAD'e — ABD dolarını Kanada dolarına çevirin",
         "intro": [
             "USD/CAD — “loonie” — dünyanın ilk beş döviz çiftinden biridir ve yeryüzündeki en büyük ticaret ilişkilerinden birinin üzerine kuruludur. Kanada ihracatının kabaca dörtte üçünü ABD'ye gönderir; bu yüzden çift, ABD büyümesine, enerji fiyatlarına (Kanada önemli bir petrol ihracatçısıdır) ve Fed ile Kanada Merkez Bankası arasındaki faiz farkına göre yoğun biçimde fiyatlanır.",
@@ -123,7 +122,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → AUD ─────────────────────────
     "USD-AUD": {
         "title": "USD'den AUD'ye — güncel Aussie kuru, hesaplayıcı ve tutar tabloları",
-        "description": "ABD dolarını Avustralya dolarına canlı kurlarla çevirin: günün USD/AUD kuru, ücretsiz hesaplayıcı, tutar tabloları ve emtia parası Aussie'nin dinamikleri.",
+        "description": "ABD dolarını Avustralya dolarına gösterge niteliğindeki kurlarla çevirin: günün USD/AUD kuru, ücretsiz hesaplayıcı, tutar tabloları ve emtia parası Aussie'nin dinamikleri.",
         "h1": "USD'den AUD'ye — ABD dolarını Avustralya dolarına çevirin",
         "intro": [
             "Avustralya doları klasik emtia para birimidir: Kaderi demir cevheri, kömür ve gaz ihracatının, her şeyden önce de Çin'in bunlara duyduğu talebin izinde ilerler. USD/AUD bu yüzden küresel risk iştahının en temiz gerçek zamanlı göstergelerinden biridir — dünya ticareti canlanırken Aussie güçlenir, riskten kaçış dönemlerinde zayıflar.",
@@ -139,7 +138,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → CHF ─────────────────────────
     "USD-CHF": {
         "title": "USD'den CHF'ye — günün frangı kuru, ücretsiz çevirici ve tablolar",
-        "description": "ABD dolarını İsviçre frangına canlı kurlarla çevirin: günün USD/CHF kuru, ücretsiz hesaplayıcı, tutar tabloları ve frangıyı hareket ettiren faktörler.",
+        "description": "ABD dolarını İsviçre frangına gösterge niteliğindeki kurlarla çevirin: günün USD/CHF kuru, ücretsiz hesaplayıcı, tutar tabloları ve frangıyı hareket ettiren faktörler.",
         "h1": "USD'den CHF'ye — ABD dolarını İsviçre frangına çevirin",
         "intro": [
             "İsviçre frangı, dünyanın başta gelen güvenli liman para birimidir: Savaş, bankacılık stresi ya da pazar panisi vurduğunda para İsviçre'ye akar ve CHF güçlenir. Bu yüzden USD/CHF, dollanın kendisi bir sığınakken bile küresel krizlerde düşme eğilimindedir — frangı, yalnızca daha güçlü sığınaaktır.",
@@ -155,23 +154,23 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── USD → MXN ─────────────────────────
     "USD-MXN": {
         "title": "USD'den MXN'ye — canlı peso kuru, hesaplayıcı ve havale ipuçları",
-        "description": "ABD dolarını Meksika pesosuna canlı kurlarla çevirin: günün USD/MXN kuru, ücretsiz hesaplayıcı, tutar tabloları ve en likit yükselen çiftin dinamikleri.",
+        "description": "ABD dolarını Meksika pesosuna gösterge niteliğindeki kurlarla çevirin: günün USD/MXN kuru, ücretsiz hesaplayıcı, tutar tabloları ve en likit yükselen çiftin dinamikleri.",
         "h1": "USD'den MXN'ye — ABD dolarını Meksika pesosuna çevirin",
         "intro": [
             "USD/MXN, Amerika kıtasının en çok işlem gören yükselen piyasa çifti ve dünyanın en likit çiftleri arasındadır. Peso, ABD ekonomisini hareket ettiren her şeye göre fiyatlanır — ticaret politikası, büyüme, Fed ile Banxico arasındaki faiz farkı — üstüne petrol fiyatları ve ABD'den gelen devasa havale koridoru eklenir.",
-            "Bu kadar likit olduğu için çift, küresel risk iştahına çabuk yanıt verir: Sakin piyasalarda güçlenen, paniklerde şiddetle boşlanan klasik bir carry trade hedefidir. Gezginler ve havale gönderenler için havalimanlarında yüzde 3–6'lık marjlar olağandır — aşağıdaki orta piyasa kuru kıyaslama ölçütüdür.",
+            "Bu kadar likit olduğu için çift, küresel risk iştahına çabuk yanıt verir ve stres dönemlerinde sert hareket edebilir. Havalimanı ve havale işlemlerindeki maliyetler sağlayıcıya ve işleme göre değişir; toplam maliyeti ve alıcının eline geçen tutarı karşılaştırın.",
         ],
         "faq": [
             ("USD/MXN neden bu kadar oynaktır?",
              "Meksika'daki yüksek faizler, stres anlarında hızla kaçan kısa vadeli carry parasını çeker; pesoyu ayrıca ABD-Meksika ticareti ve siyasi haberlerinin referans varlığı yapar. İkisinin birleşimi çifti likit ama sıçrak kılar — büyük günlük hareketler normaldir, arıza değil."),
             ("Doları Meksika'ya göndermenin en ucuz yolu nedir?",
-             "Bu koridorda uzmanlaşmış havale hizmetleri, bankaları ve nakit transfer dükkanlarını düzenli olarak geride bırakır. Ulaşılan tutarı orta piyasa kuruyla karşılaştırın: 300 dolarlık bir havalede adil bir teklif ile yüzde 5'lik bir marj arasındaki fark, yerelde tam bir günlük ücrete denk düşebilir."),
+             "Maliyetler sağlayıcıya ve transfer koşullarına göre değişir. Ücretler ve uygulanan kur dahil alıcının eline geçen tutarı karşılaştırın, seçimden önce koşulları kontrol edin."),
         ],
     },
     # ───────────────────────── USD → PHP ─────────────────────────
     "USD-PHP": {
         "title": "USD'den PHP'ye — güncel peso kuru, ücretsiz çevirici ve havale rehberi",
-        "description": "ABD dolarını Filipinler pesosine canlı kurlarla çevirin: günün USD/PHP kuru, ücretsiz hesaplayıcı, tutar tabloları ve havale odaklı çiftin dinamikleri.",
+        "description": "ABD dolarını Filipinler pesosine gösterge niteliğindeki kurlarla çevirin: günün USD/PHP kuru, ücretsiz hesaplayıcı, tutar tabloları ve havale odaklı çiftin dinamikleri.",
         "h1": "USD'den PHP'ye — ABD dolarını Filipinler pesosine çevirin",
         "intro": [
             "Filipinler pesosu, dünyanın en büyük havale akışlarından birinin üzerine kuruludur: Milyonlarca yurt dışındaki Filipinli işçi (OFW) yuvaya para gönderir ve bu dolar girişleri ekonominin bir sütunudur. USD/PHP buna uygun olarak küresel risk iştahına, petrol fiyatlarına (Filipinler net ithalatçıdır) ve Bangko Sentral ng Pilipinas'ın politikasına göre fiyatlanır.",
@@ -187,10 +186,10 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → GBP ────────────────────────
     "EUR-GBP": {
         "title": "EUR'dan GBP'ye — euro-sterlin kuru, çevirici ve tutar tabloları",
-        "description": "Euroyu İngiliz sterlinine canlı kurlarla çevirin: günün EUR/GBP kuru, ücretsiz hesaplayıcı, tutar tabloları ve Avrupa'nın sakin çiftini etkileyen faktörler.",
+        "description": "Euroyu İngiliz sterlinine gösterge niteliğindeki kurlarla çevirin: günün EUR/GBP kuru, ücretsiz hesaplayıcı, tutar tabloları ve Avrupa'nın sakin çiftini etkileyen faktörler.",
         "h1": "EUR'dan GBP'ye — euroyu İngiliz sterlinine çevirin",
         "intro": [
-            "EUR/GBP, klasik Avrupa çaprazıdır: Ticaretlerinin kabaca yarısını birbirine yapan iki ekonomi, yalnızca bir para sınırıyla ayrılır. İkisi de gelişmiş, düşük enflasyonlu para birimleri olduğundan çift, dolar çaprazlarından çok daha az kıpırdar — özünde euro bölgesi ile Birleşik Krallığın göreli kaderine atılan bir bahstir.",
+            "EUR/GBP, klasik Avrupa çaprazıdır: Euro bölgesi ile Birleşik Krallık arasındaki ticaret bağları önemlidir, ancak pay kullanılan ölçüye göre değişir. İkisi de gelişmiş, düşük enflasyonlu para birimleri olduğundan çift, dolar çaprazlarından çok daha az kıpırdar — özünde euro bölgesi ile Birleşik Krallığın göreli kaderine atılan bir bahstir.",
             "ECB ile İngiltere Merkez Bankası arasındaki faiz farkı trendin büyük bölümünü taşır; sivrilikleri ise Birleşik Krallık siyaseti ve maliye haberleri üretir. İki yaka arasında çalışanlar, emekliler ve işletmeler için çiftin istikrarı küçük kur farklarını daha da önemli kılar: Yüzde 1'lik bir marj, toplam yıllık hareketin büyük bir dilimidir.",
         ],
         "faq": [
@@ -203,7 +202,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → CHF ────────────────────────
     "EUR-CHF": {
         "title": "EUR'dan CHF'ye — canlı kur, hesaplayıcı ve SNB'nin çiftteki rolü",
-        "description": "Euroyu İsviçre frangına canlı kurlarla çevirin: günün EUR/CHF kuru, ücretsiz hesaplayıcı, tutar tabloları ve İsviçre Merkez Bankası'nın çiftteki rolü.",
+        "description": "Euroyu İsviçre frangına gösterge niteliğindeki kurlarla çevirin: günün EUR/CHF kuru, ücretsiz hesaplayıcı, tutar tabloları ve İsviçre Merkez Bankası'nın çiftteki rolü.",
         "h1": "EUR'dan CHF'ye — euroyu İsviçre frangına çevirin",
         "intro": [
             "EUR/CHF, Avrupa'nın güvenli liman kıyas taşıdır: Euro bölgesi gerilimi yükseldiğinde — 2011 borç krizi, bankacılık korkuları, kıtada savaş — para İsviçre sınırını geçer ve çift düşer. İsviçre Merkez Bankası bu kuru diğer her kurdan yakından izler ve frangının İsviçre ihracatını boğmasını önlemek için defalarca müdahale etti.",
@@ -219,7 +218,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── EUR → PLN ────────────────────────
     "EUR-PLN": {
         "title": "EUR'dan PLN'ye — günün zloti kuru, ücretsiz çevirici ve tablolar",
-        "description": "Euroyu Polonya zlotisine canlı kurlarla çevirin: günün EUR/PLN kuru, ücretsiz hesaplayıcı, tutar tabloları ve zlotiyi hareket ettiren faktörler.",
+        "description": "Euroyu Polonya zlotisine gösterge niteliğindeki kurlarla çevirin: günün EUR/PLN kuru, ücretsiz hesaplayıcı, tutar tabloları ve zlotiyi hareket ettiren faktörler.",
         "h1": "EUR'dan PLN'ye — euroyu Polonya zlotisine çevirin",
         "intro": [
             "Polonya, kendi para birimini hâlâ kullanan AB'nin altıncı büyük ekonomisidir ve zloti, AB'nin euro dışı para birimleri arasında en çok işlem görendir. EUR/PLN, Polonya Merkez Bankası (NBP) ile faiz farkına, doğuya akan AB fonlarına, Polonya sanayisine gelen Alman fabrika siparişlerine ve bölgesel jeopolitik riske göre fiyatlanır.",
@@ -235,15 +234,15 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── GBP → JPY ────────────────────────
     "GBP-JPY": {
         "title": "GBP'den JPY'ye — oynak sterlin-yen kuru, çevirici ve tutar tabloları",
-        "description": "İngiliz sterlinini Japon yenine canlı kurlarla çevirin: günün GBP/JPY kuru, ücretsiz hesaplayıcı, tutar tabloları ve en oynak büyük çifti etkileyen faktörler.",
+        "description": "İngiliz sterlinini Japon yenine gösterge niteliğindeki kurlarla çevirin: günün GBP/JPY kuru, ücretsiz hesaplayıcı, tutar tabloları ve en oynak büyük çifti etkileyen faktörler.",
         "h1": "GBP'den JPY'ye — İngiliz sterlinini Japon yenine çevirin",
         "intro": [
             "GBP/JPY — eski tüccarlar ona “canavar” (the beast) ya da “ejder” (the dragon) derdi — en oynak büyük döviz çiftlerinden biridir. İki risk motorunu üst üste dizer: Sterlinin Birleşik Krallık siyaset ve maliye haberlerine duyarlılığı ile yenin dünyanın finansman para birimi rolü; küresel iştah her döndüğünde ikisi birlikte çifti sert biçimde sallar.",
-            "Çift, carry trade'in gözdesidir: Sıfıra yakın faizli yen borçlanıp daha yüksek getiri sunan sterlini almak. Bu düzen, bir kriz herkesi aynı anda pozisyon kapatmaya zorlayana dek işler; GBP/JPY'nin yıllarca tırmanıp haftalar içinde şiddetle düşmesinin nedeni budur. Pozisyon boyutu ve zamanlama, burada hemen her başka büyük çiftten daha çok belirleyicidir.",
+            "Carry trade stratejileri para birimleri arasındaki faiz farklarından yararlanabilir. GBP/JPY, Birleşik Krallık ve Japonya haberlerinden ve küresel piyasa duyarlılığından etkilenir; kur her iki yönde de hareket edebilir. Sonuç piyasa koşullarına, pozisyon büyüklüğüne ve zamanlamaya bağlıdır.",
         ],
         "faq": [
             ("GBP/JPY, USD/JPY'den neden daha oynaktır?",
-             "Çünkü iki oynaklığı çarpar. Sterlin, USD/JPY'yi zaten süren küresel risk iştahının üzerine Birleşik Krallık'a özgü siyasi ve ekonomik risk ekler. Çiftin ortak bir çapa ekonomisi yoktur; neredeyse tamamen faiz farkları ve iştaha göre işlem görür — büyük hareketlere hazır bir malzeme."),
+             "GBP/JPY, USD/JPY'yi etkileyen küresel risk iştahının yanı sıra Birleşik Krallık ve Japonya'daki gelişmelerden de etkilenir. İki kurdan birinin her zaman daha oynak olduğuna dair sabit bir kural yoktur; koşullara bağlı olarak ikisi de sert hareket edebilir."),
             ("GBP/JPY'de carry trade nedir?",
              "Japonya'nın sıfıra yakın faizleriyle yen borçlanıp, Birleşik Krallık'ın daha yüksek faizlerinde sterlin yatırımına girmek ve aradaki farkı cebe indirmek. Piyasalar sakinken kârlıdır, olmadıklarında acı verir: Riskten kaçış dönemlerinde carry pozisyonları kapanırken yen fırlar — aylar ölçeğinde sterline karşı sık sık yüzde 10 ve üzeri."),
         ],
@@ -251,7 +250,7 @@ PAIR_CONTENT_L10N = {
     # ───────────────────────── AUD → JPY ────────────────────────
     "AUD-JPY": {
         "title": "AUD'den JPY'ye — risk barometresi kuru, hesaplayıcı ve tablolar",
-        "description": "Avustralya dolarını Japon yenine canlı kurlarla çevirin: günün AUD/JPY kuru, ücretsiz hesaplayıcı, tutar tabloları ve piyasanın risk barometresinin dinamikleri.",
+        "description": "Avustralya dolarını Japon yenine gösterge niteliğindeki kurlarla çevirin: günün AUD/JPY kuru, ücretsiz hesaplayıcı, tutar tabloları ve piyasanın risk barometresinin dinamikleri.",
         "h1": "AUD'den JPY'ye — Avustralya dolarını Japon yenine çevirin",
         "intro": [
             "AUD/JPY, döviz piyasasının en saf risk barometresidir. Avustralya doları küresel büyümeyi ve emtia talebini — her şeyden önce Çin'in sanayi talebini — temsil eder; yen ise güvenliği. Dünya ekonomisi büyürken çift tırmanır; panik vurduğunda neredeyse her başka büyük çaprazdan çabuk düşer.",

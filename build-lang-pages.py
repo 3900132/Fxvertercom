@@ -17,6 +17,8 @@ from content.ui_strings import UI, SUPPORT_LABEL
 from content.content_ui import CONTENT_UI
 from content.supporters import SUPPORTERS
 from content.currencies import CURRENCY_INFO
+from content.currency_names import CURRENCY_NAME_L10N, REGION_NAME_L10N, COUNTRY_OVERRIDES
+from content.currency_sources import CENTRAL_BANKS, SOURCES_L10N
 from content.currency_articles import CURRENCY_ARTICLES
 from content.currency_articles_l10n import ARTICLES_L10N
 from content.pair_pages import PAIRS, PAIR_UI, PAIR_CONTENT
@@ -34,6 +36,11 @@ from content.sub_l10n import SUB_L10N
 from content.page_meta import PAGE_META
 from content.site_config import INDEXED_LANGS, INDEXED_CURRENCIES, ECB_SET, TRUST_PAGES
 from content.trust_l10n import TRUST, TRUST_LABELS, TRUST_OVERRIDES
+
+# These localized trust pages remain available to visitors, but are not indexed
+# until a qualified language review confirms the legal and privacy wording.
+TRUST_REVIEW_PENDING_LANGS = {"bn", "fa", "lo", "th", "tl"}
+TRUST_INDEXED_LANGS = [lang for lang in INDEXED_LANGS if lang not in TRUST_REVIEW_PENDING_LANGS]
 
 # per-language trust/guide extensions (22 additional languages beyond the
 # seven fully-translated ones); a missing module keeps that language on its
@@ -122,6 +129,78 @@ BASE = "https://fxverter.com/"
 BUILD_DATE = datetime.date.today().isoformat()
 
 
+def _has_text(value):
+    return isinstance(value, str) and bool(value.strip())
+
+
+def currency_article_for(lang, code):
+    if lang == "en":
+        return CURRENCY_ARTICLES.get(code)
+    return ARTICLES_L10N.get(lang, {}).get(code)
+
+
+def currency_article_is_complete(article):
+    """Require a real article structure before promoting a currency page."""
+    if not isinstance(article, dict):
+        return False
+    sections = article.get("sections")
+    faqs = article.get("faq")
+    if not isinstance(sections, list) or not isinstance(faqs, list):
+        return False
+    headings = sum(1 for item in sections if isinstance(item, (tuple, list)) and len(item) == 2 and item[0] == "h" and _has_text(item[1]))
+    paragraphs = sum(1 for item in sections if isinstance(item, (tuple, list)) and len(item) == 2 and item[0] == "p" and _has_text(item[1]))
+    complete_faqs = sum(1 for item in faqs if isinstance(item, (tuple, list)) and len(item) == 2 and _has_text(item[0]) and _has_text(item[1]))
+    return headings >= 3 and paragraphs >= 5 and complete_faqs >= 2
+
+
+def currency_profile_is_complete(lang, code):
+    if lang == "en":
+        return _has_text(CURRENCY_INFO.get(code, {}).get("about"))
+    return _has_text(ABOUT_L10N.get(lang, {}).get(code))
+
+
+def currency_page_is_indexable(lang, code):
+    # Bulgarian Lev translations still contain pre-adoption market guidance in
+    # some locales. Keep those pages available, but do not index them until
+    # every localized article has been reviewed for the 2026 euro transition.
+    if code == "BGN" and lang != "en":
+        return False
+    return (lang in INDEXED_LANGS and code in INDEXED_CURRENCIES
+            and currency_profile_is_complete(lang, code)
+            and currency_article_is_complete(currency_article_for(lang, code)))
+
+
+def indexed_currency_codes(lang):
+    """Return configured currencies with a specific profile and complete article."""
+    return [code for code in INDEXED_CURRENCIES if currency_page_is_indexable(lang, code)]
+
+
+def currency_index_is_complete(lang):
+    return lang in INDEXED_LANGS and len(indexed_currency_codes(lang)) == len(INDEXED_CURRENCIES)
+
+
+def pair_content_is_complete(content):
+    """Do not index pair pages that have only scaffold or partial copy."""
+    if not isinstance(content, dict):
+        return False
+    intro = content.get("intro")
+    faqs = content.get("faq")
+    return bool(
+        _has_text(content.get("title"))
+        and _has_text(content.get("description"))
+        and _has_text(content.get("h1"))
+        and isinstance(intro, list)
+        and sum(1 for paragraph in intro if _has_text(paragraph)) >= 2
+        and isinstance(faqs, list)
+        and sum(1 for item in faqs if isinstance(item, (tuple, list)) and len(item) == 2
+                and _has_text(item[0]) and _has_text(item[1])) >= 2
+    )
+
+
+def pair_page_is_indexable(lang, key):
+    return lang in INDEXED_LANGS and pair_content_is_complete(PAIR_CONTENT.get(lang, {}).get(key))
+
+
 def breadcrumb_schema(items):
     """BreadcrumbList JSON-LD. items: (name, url_or_None) from the root."""
     els = []
@@ -156,64 +235,64 @@ SUPPORTERS_API = ""
 
 # Localized <title> / <meta description> per language.
 META = {
- "en": ("Currency Converter \u2013 Live Exchange Rates for 140+ Currencies | Fxverter",
-        "Free online currency converter with live exchange rates for 140+ world currencies. No API key, no sign-up, no tracking. 29 languages, mobile-friendly."),
- "tr": ("D\u00f6viz \u00c7evirici \u2013 Canl\u0131 D\u00f6viz Kurlar\u0131 | Fxverter",
-        "140'dan fazla para birimi i\u00e7in \u00fccretsiz \u00e7evrimi\u00e7i d\u00f6viz \u00e7evirici. API anahtar\u0131 gerekmez, kay\u0131t yok, takip yok. Taray\u0131c\u0131n\u0131zda \u00e7al\u0131\u015f\u0131r."),
- "de": ("W\u00e4hrungsrechner \u2013 Aktuelle Wechselkurse | Fxverter",
-        "Kostenloser Online-W\u00e4hrungsrechner mit aktuellen Wechselkursen f\u00fcr \u00fcber 140 W\u00e4hrungen. Kein API-Schl\u00fcssel, keine Anmeldung, kein Tracking."),
- "fr": ("Convertisseur de Devises \u2013 Taux de Change en Direct | Fxverter",
-        "Convertisseur de devises en ligne gratuit avec les taux de change en direct de plus de 140 devises. Sans cl\u00e9 API, sans inscription, sans tracking."),
- "es": ("Conversor de Divisas \u2013 Tipos de Cambio en Vivo | Fxverter",
-        "Conversor de divisas online gratuito con tipos de cambio en vivo de m\u00e1s de 140 monedas. Sin clave API, sin registro, sin seguimiento."),
- "pt": ("Conversor de Moedas \u2013 Taxas de C\u00e2mbio ao Vivo | Fxverter",
-        "Conversor de moedas online gratuito com taxas de c\u00e2mbio ao vivo para mais de 140 moedas. Sem chave API, sem cadastro, sem rastreamento."),
- "ru": ("\u041a\u043e\u043d\u0432\u0435\u0440\u0442\u0435\u0440 \u0412\u0430\u043b\u044e\u0442 \u2013 \u0410\u043a\u0442\u0443\u0430\u043b\u044c\u043d\u044b\u0435 \u041a\u0443\u0440\u0441\u044b \u0412\u0430\u043b\u044e\u0442 | Fxverter",
-        "\u0411\u0435\u0441\u043f\u043b\u0430\u0442\u043d\u044b\u0439 \u043e\u043d\u043b\u0430\u0439\u043d-\u043a\u043e\u043d\u0432\u0435\u0440\u0442\u0435\u0440 \u0432\u0430\u043b\u044e\u0442 \u0441 \u0430\u043a\u0442\u0443\u0430\u043b\u044c\u043d\u044b\u043c\u0438 \u043a\u0443\u0440\u0441\u0430\u043c\u0438 \u0431\u043e\u043b\u0435\u0435 140 \u0432\u0430\u043b\u044e\u0442. \u0411\u0435\u0437 API-\u043a\u043b\u044e\u0447\u0430, \u0431\u0435\u0437 \u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u0438, \u0431\u0435\u0437 \u043e\u0442\u0441\u043b\u0435\u0436\u0438\u0432\u0430\u043d\u0438\u044f."),
- "zh": ("\u8d27\u5e01\u6362\u7b97\u5668 \u2013 \u5b9e\u65f6\u6c47\u7387 | Fxverter",
-        "\u514d\u8d39\u7684\u5728\u7ebf\u8d27\u5e01\u6362\u7b97\u5668\uff0c\u63d0\u4f9b 140 \u591a\u79cd\u8d27\u5e01\u7684\u5b9e\u65f6\u6c47\u7387\u3002\u65e0\u9700API\u5bc6\u94a5\u3001\u65e0\u9700\u6ce8\u518c\u3001\u65e0\u8ffd\u8e2a\uff0c\u6d4f\u89c8\u5668\u76f4\u63a5\u4f7f\u7528\u3002"),
- "ja": ("\u901a\u8ca8\u30b3\u30f3\u30d0\u30fc\u30bf\u30fc \u2013 \u30ea\u30a2\u30eb\u30bf\u30a4\u30e0\u70ba\u66ff\u30ec\u30fc\u30c8 | Fxverter",
-        "140\u4ee5\u4e0a\u306e\u901a\u8ca8\u306e\u30ea\u30a2\u30eb\u30bf\u30a4\u30e0\u70ba\u66ff\u30ec\u30fc\u30c8\u3092\u4f7f\u3048\u308b\u7121\u6599\u30aa\u30f3\u30e9\u30a4\u30f3\u901a\u8ca8\u30b3\u30f3\u30d0\u30fc\u30bf\u30fc\u3002API\u30ad\u30fc\u4e0d\u8981\u3001\u767b\u9332\u4e0d\u8981\u3001\u30c8\u30e9\u30c3\u30ad\u30f3\u30b0\u306a\u3057\u3002"),
- "ko": ("\ud658\uc728 \uacc4\uc0b0\uae30 \u2013 \uc2e4\uc2dc\uac04 \ud658\uc728 | Fxverter",
-        "140\uac1c \uc774\uc0c1 \ud1b5\ud654\uc758 \uc2e4\uc2dc\uac04 \ud658\uc728\uc744 \uc81c\uacf5\ud558\ub294 \ubb34\ub8cc \uc628\ub77c\uc778 \ud658\uc728 \uacc4\uc0b0\uae30. API \ud0a4 \ube44\ud544\uc694, \uac00\uc785 \ube44\ud544\uc694, \ucd94\uc801 \uc5c6\uc74c."),
- "ar": ("\u0645\u062d\u0648\u0644 \u0627\u0644\u0639\u0645\u0644\u0627\u062a \u2013 \u0623\u0633\u0639\u0627\u0631 \u0627\u0644\u0635\u0631\u0641 \u0627\u0644\u0645\u0628\u0627\u0634\u0631\u0629 | Fxverter",
-        "\u0645\u062d\u0648\u0644 \u0639\u0645\u0644\u0627\u062a \u0645\u062c\u0627\u0646\u064a \u0639\u0628\u0631 \u0627\u0644\u0625\u0646\u062a\u0631\u0646\u062a \u0628\u0623\u0633\u0639\u0627\u0631 \u0635\u0631\u0641 \u0645\u0628\u0627\u0634\u0631\u0629 \u0644\u0623\u0643\u062b\u0631 \u0645\u0646 140 \u0639\u0645\u0644\u0629. \u0628\u062f\u0648\u0646 \u0645\u0641\u062a\u0627\u062d API\u060c \u0628\u062f\u0648\u0646 \u062a\u0633\u062c\u064a\u0644\u060c \u0628\u062f\u0648\u0646 \u062a\u062a\u0628\u0639."),
- "hi": ("\u092e\u0941\u0926\u094d\u0930\u093e \u092a\u0930\u093f\u0935\u0930\u094d\u0924\u0915 \u2013 \u0932\u093e\u0907\u0935 \u0935\u093f\u0928\u093f\u092e\u092f \u0926\u0930\u0947\u0902 | Fxverter",
-        "140+ \u092e\u0941\u0926\u094d\u0930\u093e\u0913\u0902 \u0915\u0940 \u0932\u093e\u0907\u0935 \u0935\u093f\u0928\u093f\u092e\u092f \u0926\u0930\u094b\u0902 \u0935\u093e\u0932\u093e \u0928\u093f\u0903\u0936\u0941\u0932\u094d\u0915 \u0911\u0928\u0932\u093e\u0907\u0928 \u092e\u0941\u0926\u094d\u0930\u093e \u092a\u0930\u093f\u0935\u0930\u094d\u0924\u0915\u0964 \u0915\u094b\u0908 API \u0915\u0941\u0902\u091c\u0940 \u0928\u0939\u0940\u0902, \u0938\u093e\u0907\u0928-\u0905\u092a \u0928\u0939\u0940\u0902, \u091f\u094d\u0930\u0947\u0915\u093f\u0902\u0917 \u0928\u0939\u0940\u0902\u0964"),
- "id": ("Konverter Mata Uang \u2013 Kurs Real-time | Fxverter",
-        "Konverter mata uang online gratis dengan kurs real-time untuk 140+ mata uang. Tanpa kunci API, tanpa daftar, tanpa pelacakan."),
- "ms": ("Penukar Mata Wang \u2013 Kadar Semasa | Fxverter",
-        "Penukar mata wang dalam talian percuma dengan kadar semasa untuk 140+ mata wang. Tanpa kunci API, tanpa pendaftaran, tanpa penjejakan."),
- "tl": ("Tagapagpalit ng Pera \u2013 Live na Exchange Rates | Fxverter",
-        "Libreng online na tagapagpalit ng pera na may live na exchange rates para sa 140+ pera. Walang API key, walang sign-up, walang tracking."),
- "it": ("Convertitore Valute \u2013 Tassi di Cambio in Tempo Reale | Fxverter",
-        "Convertitore di valute online gratuito con tassi di cambio in tempo reale per oltre 140 valute. Senza chiave API, senza registrazione, senza tracciamento."),
- "nl": ("Valutaomrekenner \u2013 Actuele Wisselkoersen | Fxverter",
-        "Gratis online valutaomrekenner met actuele wisselkoersen voor meer dan 140 valuta. Geen API-sleutel, geen registratie, geen tracking."),
- "pl": ("Przelicznik Walut \u2013 Aktualne Kursy Walut | Fxverter",
-        "Darmowy przelicznik walut online z aktualnymi kursami ponad 140 walut. Bez klucza API, bez rejestracji, bez \u015bledzenia."),
- "uk": ("\u041a\u043e\u043d\u0432\u0435\u0440\u0442\u0435\u0440 \u0412\u0430\u043b\u044e\u0442 \u2013 \u0410\u043a\u0442\u0443\u0430\u043b\u044c\u043d\u0456 \u041a\u0443\u0440\u0441\u0438 \u0412\u0430\u043b\u044e\u0442 | Fxverter",
-        "\u0411\u0435\u0437\u043a\u043e\u0448\u0442\u043e\u0432\u043d\u0438\u0439 \u043e\u043d\u043b\u0430\u0439\u043d-\u043a\u043e\u043d\u0432\u0435\u0440\u0442\u0435\u0440 \u0432\u0430\u043b\u044e\u0442 \u0437 \u0430\u043a\u0442\u0443\u0430\u043b\u044c\u043d\u0438\u043c\u0438 \u043a\u0443\u0440\u0441\u0430\u043c\u0438 \u043f\u043e\u043d\u0430\u0434 140 \u0432\u0430\u043b\u044e\u0442. \u0411\u0435\u0437 API-\u043a\u043b\u044e\u0447\u0430, \u0431\u0435\u0437 \u0440\u0435\u0454\u0441\u0442\u0440\u0430\u0446\u0456\u0457, \u0431\u0435\u0437 \u0432\u0456\u0434\u0441\u0442\u0435\u0436\u0435\u043d\u043d\u044f."),
- "sv": ("Valutaomvandlare \u2013 Aktuella V\u00e4xelkurser | Fxverter",
-        "Gratis online-valutaomvandlare med aktuella v\u00e4xelkurser f\u00f6r \u00f6ver 140 valutor. Utan API-nyckel, utan registrering, utan sp\u00e5rning."),
- "th": ("\u0e41\u0e1b\u0e25\u0e07\u0e2a\u0e01\u0e38\u0e25\u0e40\u0e07\u0e34\u0e19 \u2013 \u0e2d\u0e31\u0e15\u0e23\u0e32\u0e41\u0e25\u0e01\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e41\u0e1a\u0e1a\u0e40\u0e23\u0e35\u0e22\u0e25\u0e44\u0e17\u0e21\u0e4c | Fxverter",
-        "\u0e15\u0e31\u0e27\u0e41\u0e1b\u0e25\u0e07\u0e2a\u0e01\u0e38\u0e25\u0e40\u0e07\u0e34\u0e19\u0e2d\u0e2d\u0e19\u0e44\u0e25\u0e19\u0e4c\u0e1f\u0e23\u0e35 \u0e1e\u0e23\u0e49\u0e2d\u0e21\u0e2d\u0e31\u0e15\u0e23\u0e32\u0e41\u0e25\u0e01\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e41\u0e1a\u0e1a\u0e40\u0e23\u0e35\u0e22\u0e25\u0e44\u0e17\u0e21\u0e4c\u0e01\u0e27\u0e48\u0e32 140 \u0e2a\u0e01\u0e38\u0e25 \u0e44\u0e21\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e43\u0e0a\u0e49 API Key \u0e44\u0e21\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e2a\u0e21\u0e31\u0e04\u0e23 \u0e44\u0e21\u0e48\u0e21\u0e35\u0e01\u0e32\u0e23\u0e15\u0e34\u0e14\u0e15\u0e32\u0e21"),
- "lo": ("\u0e95\u0ebb\u0ea7\u0e9b\u0ec8\u0ebd\u0e99\u0eaa\u0eb0\u0e81\u0eb8\u0e99\u0ec0\u0e07\u0e34\u0e99 \u2013 \u0ead\u0eb1\u0e94\u0e95\u0eb2\u0ec1\u0ea5\u0e81\u0e9b\u0ec8\u0ebd\u0e87\u0e9b\u0eb0\u0e88\u0eb8\u0e9a\u0eb1\u0e99 | Fxverter",
-        "\u0e95\u0ebb\u0ea7\u0e9b\u0ec8\u0ebd\u0e99\u0eaa\u0eb0\u0e81\u0eb8\u0e99\u0ec0\u0e07\u0e34\u0e99\u0ead\u0ead\u0e99\u0ea5\u0eb2\u0e8d\u0e9f\u0ebc\u0eb5 \u0e9e\u0ec9\u0ead\u0ea1\u0ead\u0eb1\u0e94\u0e95\u0eb2\u0ec1\u0ea5\u0e81\u0e9b\u0ec8\u0ebd\u0e87\u0e9b\u0eb0\u0e88\u0eb8\u0e9a\u0eb1\u0e99\u0e82\u0ead\u0e87\u0eaa\u0eb0\u0e81\u0eb8\u0e99\u0ec0\u0e87\u0e34\u0e99\u0e81\u0ea7\u0ec8\u0eb2 140 \u0eaa\u0eb0\u0e81\u0eb8\u0e99. \u0e9a\u0ecd\u0e95\u0ec9\u0ead\u0e87\u0ec3\u0e8a\u0ec9 API key, \u0e9a\u0ecd\u0e95\u0ec9\u0ead\u0e87\u0eaa\u0eb0\u0ec1\u0ea1\u0eb1\u0e81, \u0e9a\u0ecd\u0ea1\u0eb5\u0e81\u0eb2\u0e99\u0e95\u0eb4\u0e94\u0e95\u0eb2\u0ea1."),
- "vi": ("Chuy\u1ec3n \u0110\u1ed5i Ti\u1ec1n T\u1ec7 \u2013 T\u1ef7 Gi\u00e1 Tr\u1ef1c Tuy\u1ebfn | Fxverter",
-        "C\u00f4ng c\u1ee5 chuy\u1ec3n \u0111\u1ed5i ti\u1ec1n t\u1ec7 tr\u1ef1c tuy\u1ebfn mi\u1ec5n ph\u00ed v\u1edbi t\u1ef7 gi\u00e1 tr\u1ef1c tuy\u1ebfn cho h\u01a1n 140 lo\u1ea1i ti\u1ec1n. Kh\u00f4ng c\u1ea7n API key, kh\u00f4ng c\u1ea7n \u0111\u0103ng k\u00fd, kh\u00f4ng theo d\u00f5i."),
- "el": ("\u039c\u03b5\u03c4\u03b1\u03c4\u03c1\u03bf\u03c0\u03ad\u03b1\u03c2 \u039d\u03bf\u03bc\u03b9\u03c3\u03bc\u03ac\u03c4\u03c9\u03bd \u2013 \u0396\u03c9\u03bd\u03c4\u03b1\u03bd\u03ad\u03c2 \u0399\u03c3\u03bf\u03c4\u03b9\u03bc\u03af\u03b5\u03c2 | Fxverter",
-        "\u0394\u03c9\u03c1\u03b5\u03ac\u03bd online \u03bc\u03b5\u03c4\u03b1\u03c4\u03c1\u03bf\u03c0\u03ad\u03b1\u03c2 \u03bd\u03bf\u03bc\u03b9\u03c3\u03bc\u03ac\u03c4\u03c9\u03bd \u03bc\u03b5 \u03b6\u03c9\u03bd\u03c4\u03b1\u03bd\u03ad\u03c2 \u03b9\u03c3\u03bf\u03c4\u03b9\u03bc\u03af\u03b5\u03c2 \u03b3\u03b9\u03b1 \u03c0\u03ac\u03bd\u03c9 \u03b1\u03c0\u03cc 140 \u03bd\u03bf\u03bc\u03af\u03c3\u03bc\u03b1\u03c4\u03b1. \u03a7\u03c9\u03c1\u03af\u03c2 \u03ba\u03bb\u03b5\u03b9\u03b4\u03af API, \u03c7\u03c9\u03c1\u03af\u03c2 \u03b5\u03b3\u03b3\u03c1\u03b1\u03c6\u03ae, \u03c7\u03c9\u03c1\u03af\u03c2 \u03c0\u03b1\u03c1\u03b1\u03ba\u03bf\u03bb\u03bf\u03cd\u03b8\u03b7\u03c3\u03b7."),
- "bn": ("\u09ae\u09c1\u09a6\u09cd\u09b0\u09be \u09b0\u09c2\u09aa\u09be\u09a8\u09cd\u09a4\u09b0\u0995\u09be\u09b0\u09c0 \u2013 \u09b2\u09be\u0987\u09ad \u09ac\u09bf\u09a8\u09bf\u09ae\u09af\u09bc \u09b9\u09be\u09b0 | Fxverter",
-        "\u09e7\u09ea\u09ec\u099f\u09bf\u09b0 \u09ac\u09c7\u09b6\u09bf \u09ae\u09c1\u09a6\u09cd\u09b0\u09be\u09b0 \u09b2\u09be\u0987\u09ad \u09ac\u09bf\u09a8\u09bf\u09ae\u09af\u09bc \u09b9\u09be\u09b0\u09b8\u09b9 \u09ab\u09cd\u09b0\u09bf \u0985\u09a8\u09b2\u09be\u0987\u09a8 \u09ae\u09c1\u09a6\u09cd\u09b0\u09be \u09b0\u09c2\u09aa\u09be\u09a8\u09cd\u09a4\u09b0\u0995\u09be\u09b0\u09c0\u0964 \u0995\u09cb\u09a8\u09cb API \u0995\u09bf \u09a8\u09c7\u0987, \u09b8\u09be\u0987\u09a8-\u0986\u09aa \u09a8\u09c7\u0987, \u099f\u09cd\u09b0\u09cd\u09af\u09be\u0995\u09bf\u0982 \u09a8\u09c7\u0987\u0964"),
- "fa": ("\u062a\u0628\u062f\u06cc\u0644 \u0627\u0631\u0632 \u2013 \u0646\u0631\u062e \u0627\u0631\u0632 \u0644\u062d\u0638\u0647\u200c\u0627\u06cc | Fxverter",
-        "\u0645\u0628\u062f\u0644 \u0627\u0631\u0632 \u0622\u0646\u0644\u0627\u06cc\u0646 \u0631\u0627\u06cc\u06af\u0627\u0646 \u0628\u0627 \u0646\u0631\u062e \u0627\u0631\u0632 \u0644\u062d\u0638\u0647\u200c\u0627\u06cc \u0628\u0631\u0627\u06cc \u0628\u06cc\u0634 \u0627\u0632 \u06f1\u06f4\u06f0 \u0627\u0631\u0632. \u0628\u062f\u0648\u0646 \u06a9\u0644\u06cc\u062f API\u060c \u0628\u062f\u0648\u0646 \u062b\u0628\u062a\u200c\u0646\u0627\u0645\u060c \u0628\u062f\u0648\u0646 \u0631\u062f\u06cc\u0627\u0628\u06cc."),
- "cs": ("P\u0159evodn\u00edk M\u011bn \u2013 Aktu\u00e1ln\u00ed Kurzy M\u011bn | Fxverter",
-        "Bezplatn\u00fd online p\u0159evodn\u00edk m\u011bn s aktu\u00e1ln\u00edmi kurzy v\u00edce ne\u017e 140 m\u011bn. Bez kl\u00ed\u010de API, bez registrace, bez sledov\u00e1n\u00ed."),
- "ro": ("Convertor Valutar \u2013 Cursuri de Schimb \u00een Timp Real | Fxverter",
-        "Convertor valutar online gratuit cu cursuri de schimb \u00een timp real pentru peste 140 de valute. F\u0103r\u0103 cheie API, f\u0103r\u0103 \u00eenregistrare, f\u0103r\u0103 urm\u0103rire."),
- "da": ("Valutaomregner \u2013 Aktuelle Valutakurser | Fxverter",
-        "Gratis online valutaomregner med aktuelle valutakurser for mere end 140 valutaer. Uden API-n\u00f8gle, uden registrering, uden sporing."),
+ "en": ('Currency Converter – Indicative Reference Rates for 140+ Currencies | Fxverter',
+        'Free online currency converter with indicative reference rates published by data providers and updated when they publish new rates. No API key, no sign-up. 29 languages, mobile-friendly.'),
+ "tr": ('Döviz Çevirici – Gösterge Niteliğinde Referans Kurlar | Fxverter',
+        'Veri sağlayıcıların yayımladığı ve yeni kur yayımladıklarında güncellenen gösterge niteliğindeki referans kurlarıyla ücretsiz çevrimiçi döviz çevirici. API anahtarı ve kayıt gerekmez. 29 dil, mobil uyumlu.'),
+ "de": ('Währungsrechner – Indikative Referenzkurse | Fxverter',
+        'Kostenloser Online-Währungsrechner mit indikativen Referenzkursen, die von Datenanbietern veröffentlicht und bei neuen Veröffentlichungen aktualisiert werden. Kein API-Schlüssel und keine Anmeldung erforderlich. 29 Sprachen, mobilfreundlich.'),
+ "fr": ('Convertisseur de devises – Taux indicatifs de référence | Fxverter',
+        'Convertisseur de devises gratuit avec des taux indicatifs de référence publiés par les fournisseurs de données et actualisés lors de leurs nouvelles publications. Sans clé API ni inscription. 29 langues, adapté aux mobiles.'),
+ "es": ('Conversor de divisas – Tipos de referencia indicativos | Fxverter',
+        'Conversor de divisas gratuito con tipos de referencia indicativos publicados por proveedores de datos y actualizados cuando publican nuevos tipos. Sin clave API ni registro. 29 idiomas, compatible con móviles.'),
+ "pt": ('Conversor de moedas – Taxas de referência indicativas | Fxverter',
+        'Conversor de moedas gratuito com taxas de referência indicativas publicadas por provedores de dados e atualizadas quando eles publicam novas taxas. Sem chave API nem cadastro. 29 idiomas, compatível com dispositivos móveis.'),
+ "ru": ('Конвертер валют – Ориентировочные справочные курсы | Fxverter',
+        'Бесплатный онлайн-конвертер валют с ориентировочными справочными курсами, публикуемыми поставщиками данных и обновляемыми по мере выхода новых данных. Без API-ключа и регистрации. 29 языков, адаптация для мобильных устройств.'),
+ "zh": ('货币换算器 – 指示性参考汇率 | Fxverter',
+        '免费在线货币换算器，提供数据源发布的指示性参考汇率，并在数据源发布新汇率时更新。无需 API 密钥或注册。支持 29 种语言，适配移动设备。'),
+ "ja": ('通貨コンバーター – 参考為替レート | Fxverter',
+        'データ提供元が公表する参考レートを使った無料オンライン通貨コンバーター。新しいレートの公表に合わせて更新されます。APIキー・登録不要。29言語対応、モバイルでも使えます。'),
+ "ko": ('환율 계산기 – 참고용 환율 | Fxverter',
+        '데이터 제공업체가 발표하고 새 데이터가 게시될 때 갱신되는 참고용 환율을 제공하는 무료 온라인 환율 계산기입니다. API 키와 가입이 필요 없습니다. 29개 언어, 모바일 지원.'),
+ "ar": ('محول العملات – أسعار صرف مرجعية إرشادية | Fxverter',
+        'محول عملات مجاني عبر الإنترنت يعرض أسعارًا مرجعية إرشادية تنشرها مزودات البيانات وتُحدَّث عند نشر أسعار جديدة. لا يلزم مفتاح API أو تسجيل. 29 لغة، ملائم للهواتف المحمولة.'),
+ "hi": ('मुद्रा परिवर्तक – संकेतात्मक संदर्भ दरें | Fxverter',
+        'डेटा प्रदाताओं द्वारा प्रकाशित संकेतात्मक संदर्भ दरों वाला मुफ़्त ऑनलाइन मुद्रा परिवर्तक; नई दरें प्रकाशित होने पर अपडेट होता है। API कुंजी और साइन-अप की आवश्यकता नहीं। 29 भाषाएँ, मोबाइल के अनुकूल।'),
+ "id": ('Konverter Mata Uang – Kurs Referensi Indikatif | Fxverter',
+        'Konverter mata uang online gratis dengan kurs referensi indikatif yang diterbitkan penyedia data dan diperbarui saat mereka menerbitkan kurs baru. Tanpa kunci API atau pendaftaran. 29 bahasa, ramah seluler.'),
+ "ms": ('Penukar Mata Wang – Kadar Rujukan Indikatif | Fxverter',
+        'Penukar mata wang dalam talian percuma dengan kadar rujukan indikatif yang diterbitkan oleh penyedia data dan dikemas kini apabila kadar baharu diterbitkan. Tanpa kunci API atau pendaftaran. 29 bahasa, mesra mudah alih.'),
+ "tl": ('Tagapagpalit ng Pera – Mga Indikatibong Reference Rate | Fxverter',
+        'Libreng online na currency converter na may mga indikatibong reference rate na inilalathala ng mga data provider at ina-update kapag may bagong inilathalang rate. Walang API key o sign-up. 29 na wika, para sa mobile.'),
+ "it": ('Convertitore di valute – Tassi di riferimento indicativi | Fxverter',
+        'Convertitore di valute online gratuito con tassi di riferimento indicativi pubblicati dai fornitori di dati e aggiornati quando vengono pubblicati nuovi valori. Senza chiave API né registrazione. 29 lingue, ottimizzato per dispositivi mobili.'),
+ "nl": ('Valutaomrekenaar – Indicatieve referentiekoersen | Fxverter',
+        'Gratis online valutaomrekenaar met indicatieve referentiekoersen die door gegevensproviders worden gepubliceerd en bij nieuwe publicaties worden bijgewerkt. Geen API-sleutel of registratie nodig. 29 talen, mobielvriendelijk.'),
+ "pl": ('Przelicznik walut – Orientacyjne kursy referencyjne | Fxverter',
+        'Darmowy przelicznik walut online z orientacyjnymi kursami referencyjnymi publikowanymi przez dostawców danych i aktualizowanymi po opublikowaniu nowych wartości. Bez klucza API i rejestracji. 29 języków, wersja mobilna.'),
+ "uk": ('Конвертер валют – Орієнтовні довідкові курси | Fxverter',
+        'Безкоштовний онлайн-конвертер валют з орієнтовними довідковими курсами, які публікують постачальники даних і оновлюють після появи нових значень. Без API-ключа та реєстрації. 29 мов, підтримка мобільних пристроїв.'),
+ "sv": ('Valutaomvandlare – Vägledande referenskurser | Fxverter',
+        'Gratis valutaomvandlare online med vägledande referenskurser som publiceras av dataleverantörer och uppdateras när nya kurser publiceras. Ingen API-nyckel eller registrering krävs. 29 språk, mobilanpassad.'),
+ "th": ('แปลงสกุลเงิน – อัตราอ้างอิงโดยประมาณ | Fxverter',
+        'เครื่องแปลงสกุลเงินออนไลน์ฟรี พร้อมอัตราอ้างอิงโดยประมาณที่ผู้ให้บริการข้อมูลเผยแพร่และอัปเดตเมื่อมีการเผยแพร่อัตราใหม่ ไม่ต้องใช้ API Key หรือสมัครสมาชิก รองรับ 29 ภาษาและมือถือ'),
+ "lo": ('ເຄື່ອງແປງສະກຸນເງິນ – ອັດຕາອ້າງອີງໂດຍປະມານ | Fxverter',
+        'ເຄື່ອງແປງສະກຸນເງິນອອນລາຍຟຣີ ພ້ອມອັດຕາອ້າງອີງໂດຍປະມານທີ່ຜູ້ໃຫ້ຂໍ້ມູນເຜີຍແຜ່ ແລະອັບເດດເມື່ອມີການເຜີຍແຜ່ອັດຕາໃໝ່. ບໍ່ຕ້ອງໃຊ້ API key ຫຼືລົງທະບຽນ. ຮອງຮັບ 29 ພາສາ ແລະມືຖື.'),
+ "vi": ('Chuyển đổi tiền tệ – Tỷ giá tham khảo mang tính chỉ dẫn | Fxverter',
+        'Công cụ chuyển đổi tiền tệ trực tuyến miễn phí với tỷ giá tham khảo mang tính chỉ dẫn do nhà cung cấp dữ liệu công bố và cập nhật khi có tỷ giá mới. Không cần API key hay đăng ký. 29 ngôn ngữ, thân thiện với thiết bị di động.'),
+ "el": ('Μετατροπέας νομισμάτων – Ενδεικτικές ισοτιμίες αναφοράς | Fxverter',
+        'Δωρεάν online μετατροπέας νομισμάτων με ενδεικτικές ισοτιμίες αναφοράς που δημοσιεύονται από παρόχους δεδομένων και ενημερώνονται όταν δημοσιεύονται νέες τιμές. Χωρίς κλειδί API ή εγγραφή. 29 γλώσσες, φιλικό για κινητά.'),
+ "bn": ('মুদ্রা রূপান্তরকারী – নির্দেশক রেফারেন্স হার | Fxverter',
+        'ডেটা প্রদানকারীদের প্রকাশিত নির্দেশক রেফারেন্স হারসহ ফ্রি অনলাইন মুদ্রা রূপান্তরকারী; নতুন হার প্রকাশিত হলে আপডেট হয়। API কী বা সাইন-আপ লাগে না। ২৯টি ভাষা, মোবাইল-উপযোগী।'),
+ "fa": ('تبدیل ارز – نرخ\u200cهای مرجع راهنما | Fxverter',
+        'مبدل ارز آنلاین رایگان با نرخ\u200cهای مرجعِ راهنمایی که ارائه\u200cدهندگان داده منتشر می\u200cکنند و با انتشار نرخ\u200cهای جدید به\u200cروزرسانی می\u200cشوند. بدون کلید API یا ثبت\u200cنام. ۲۹ زبان، سازگار با موبایل.'),
+ "cs": ('Převodník měn – Orientační referenční kurzy | Fxverter',
+        'Bezplatný online převodník měn s orientačními referenčními kurzy zveřejňovanými poskytovateli dat a aktualizovanými při zveřejnění nových hodnot. Bez klíče API a registrace. 29 jazyků, vhodný pro mobily.'),
+ "ro": ('Convertor valutar – Cursuri de referință orientative | Fxverter',
+        'Convertor valutar online gratuit cu cursuri de referință orientative publicate de furnizorii de date și actualizate când apar valori noi. Fără cheie API sau înregistrare. 29 de limbi, adaptat pentru mobil.'),
+ "da": ('Valutaomregner – Vejledende referencekurser | Fxverter',
+        'Gratis online valutaomregner med vejledende referencekurser, der offentliggøres af dataleverandører og opdateres, når nye kurser offentliggøres. Ingen API-nøgle eller registrering nødvendig. 29 sprog, mobilvenlig.'),
 }
 
 # brand the description of every language entry (meta/og/twitter all read from META)
@@ -275,6 +354,64 @@ for _c, _n in CURRENCIES:
 CUR_HTML = "".join(f"\n    <p><strong>{L}</strong> — " + " · ".join(items) + "</p>"
                    for L, items in sorted(_groups.items()))
 
+
+def cur_name(code, lang="en"):
+    """Localized display name for a currency code.
+
+    Non-English names come from CLDR (content/currency_names.py), generated
+    at build time; English keeps the hand-written names in currencies.py.
+    Falls back to the English name if CLDR has no entry for the code.
+    """
+    if lang != "en":
+        name = CURRENCY_NAME_L10N.get(lang, {}).get(code)
+        if name:
+            return name
+    return CURRENCY_INFO.get(code, {}).get("name", code)
+
+
+def cap_first(text):
+    """Uppercase the first letter, leaving leading punctuation/ZWSP intact.
+
+    CLDR lower-cases currency names in several languages (fr, es, it, ru, …).
+    That is correct mid-sentence but wrong at the start of a title/H1.
+    """
+    for i, ch in enumerate(text):
+        if ch.isalpha():
+            return text[:i] + ch.upper() + text[i + 1:]
+    return text
+
+
+def cur_list_html(lang="en"):
+    """Crawlable currency directory for one language page: `CODE — name`."""
+    groups = {}
+    for c, _n in CURRENCIES:
+        groups.setdefault(c[0], []).append(f"{c} — {html_lib.escape(cur_name(c, lang))}")
+    return "".join(f"\n    <p><strong>{L}</strong> — " + " · ".join(items) + "</p>"
+                   for L, items in sorted(groups.items()))
+
+
+def flag_region(flag):
+    """ISO 3166 alpha-2 region encoded in a flag emoji, or None."""
+    offs = [ord(ch) - 0x1F1E6 for ch in flag if 0x1F1E6 <= ord(ch) <= 0x1F1FF]
+    if len(offs) != 2 or any(o < 0 or o > 25 for o in offs):
+        return None
+    return "".join(chr(65 + o) for o in offs)
+
+
+def cur_country(code, lang="en"):
+    """Localized country/region label for the currency facts block."""
+    info = CURRENCY_INFO.get(code, {})
+    country = info.get("country", "")
+    if lang == "en":
+        return country
+    override = COUNTRY_OVERRIDES.get(code)
+    if override and override.get(lang):
+        return override[lang]
+    region = flag_region(info.get("flag", ""))
+    return (REGION_NAME_L10N.get(lang, {}).get(region) if region else None) or country
+
+
+
 LINK_F = '<a href="https://frankfurter.dev/" rel="noopener">Frankfurter</a>'
 LINK_E = '<a href="https://www.exchangerate-api.com/" rel="noopener">ExchangeRate-API</a>'
 LINK_W = '<a href="https://github.com/fawazahmed0/exchange-api" rel="noopener">Fawaz Currency API</a>'
@@ -314,12 +451,11 @@ def build_section(code):
         f'\n  <h3>{c["lh"]}</h3>\n'
         f'  <p><a href="{BASE}{code}/currencies/">{UI[code]["curLink"]}</a> · <a href="{BASE}{code}/guides/">{UI[code]["guideLink"]}</a></p>\n'
         f'  <p>{c["cur_intro"]}</p>\n'
-        f'  <details id="curList">\n    <summary>{c["cur_summary"]}</summary>{CUR_HTML}\n  </details>\n'
+        f'  <details id="curList">\n    <summary>{c["cur_summary"]}</summary>{cur_list_html(code)}\n  </details>\n'
         f'\n  <h3 id="faqTitle">{c["faq_h"]}</h3>{faq_items}\n'
         # crawlable privacy line; build_lang_page swaps in the localized /
         # advertising-aware version via id="privacyNote"
-        '\n  <p class="seo-disclaimer" lang="en">Privacy: this website uses no cookies and collects no personal data. '
-        'Anonymous, cookie-free visit statistics (page views and country) may be collected to improve the tool.</p>\n'
+        '\n  <p class="seo-disclaimer" id="privacyNote">Privacy details are available in the policy page.</p>\n'
         "</section>"
     )
 langs, order = {}, []
@@ -463,17 +599,19 @@ for code, t in langs.items():
     # fully localized About/FAQ section + localized FAQ structured data
     page = re.sub(r'<section class="seo-section".*?</section>',
                   lambda m: build_section(code), page, count=1, flags=re.S)
-    # localized privacy note replaces the lang="en" line added by build_section
-    page = page.replace(
-        '  <p class="seo-disclaimer" lang="en">Privacy: this website uses no cookies and collects no personal data. Anonymous, cookie-free visit statistics (page views and country) may be collected to improve the tool.</p>',
-        f'  <p class="seo-disclaimer" id="privacyNote">{UI[code]["privacy"]}</p>', 1)
-    # indexed languages get the advertising-aware privacy note linking to the
-    # full Privacy Policy page
-    if indexed and code in TRUST_OVERRIDES["privacyNote"]:
-        note = TRUST_OVERRIDES["privacyNote"][code].replace("{base}", BASE)
-        page = re.sub(r'<p class="seo-disclaimer" id="privacyNote">.*?</p>',
-                      lambda m: f'<p class="seo-disclaimer" id="privacyNote">{note}</p>',
-                      page, count=1, flags=re.S)
+    # Keep the crawlable note factual: reviewed locales use the matching policy
+    # summary; pending locales receive only a link until that copy is reviewed.
+    privacy = TRUST.get(code, {}).get("privacy", {})
+    privacy_title = html_lib.escape(privacy.get("title", "Privacy Policy"), quote=False)
+    privacy_url = f'{BASE}{"" if code == "en" else code + "/"}privacy/'
+    if code in TRUST_REVIEW_PENDING_LANGS:
+        note = f'<a href="{privacy_url}">{privacy_title}</a>'
+    else:
+        summary = html_lib.escape(privacy.get("desc", ""), quote=False)
+        note = f'{summary} <a href="{privacy_url}">{privacy_title}</a>'
+    page = re.sub(r'<p class="seo-disclaimer" id="privacyNote">.*?</p>',
+                  lambda m: f'<p class="seo-disclaimer" id="privacyNote">{note}</p>',
+                  page, count=1, flags=re.S)
     mainentity = '"mainEntity": ' + json.dumps(
         [{"@type": "Question", "name": q,
           "acceptedAnswer": {"@type": "Answer", "text": a}}
@@ -482,6 +620,14 @@ for code, t in langs.items():
     page = re.sub(r'"mainEntity": \[.*?\]', lambda m: mainentity, page, count=1, flags=re.S)
 
     page = inject_ui(page)
+
+    # localize the JS currency array too — the dropdown used to fall back to
+    # English names until the CLDR swap ran
+    _cur_arr = json.dumps([{"code": c, "name": cur_name(c, code)} for c, _n in CURRENCIES],
+                          ensure_ascii=False)
+    page = re.sub(r"const CURRENCIES=\[.*?\n\];",
+                  lambda m: "const CURRENCIES=" + _cur_arr + ";",
+                  page, count=1, flags=re.S)
 
     # footer support link: localized label + depth-correct href
     sup_label = SUPPORT_LABEL.get(code, "Support")
@@ -674,56 +820,33 @@ const CODE = "{code}";
 const SYMBOL = {sym_js};
 const HAS_CHART = {has_chart};
 const TREND_TPL = {trend_tpl};
-// localize the currency name in the heading via the browser's built-in CLDR
-// data — the static English markup stays for crawlers
-(function () {
-  try {
-    var lang = document.documentElement.lang || 'en';
-    var DN = new Intl.DisplayNames([lang], {type: 'currency', fallback: 'code'});
-    var n = DN.of(CODE);
-    var h1 = document.querySelector('.cur-head h1');
-    if (n && n !== CODE && h1) h1.textContent = n + ' (' + CODE + ')';
-    // swap the English name inside the localized intro for the localized one
-    var ab = document.querySelector('.about[data-en-name]');
-    if (ab && n && n !== CODE) {
-      var en = ab.getAttribute('data-en-name');
-      ab.textContent = ab.textContent.split(en).join(n);
-    }
-    // localize the country fact via the flag emoji → ISO region code
-    var flagEl = document.querySelector('.cur-flag');
-    var flag = flagEl ? flagEl.textContent.trim() : '';
-    // Array.from merges UTF-16 surrogate pairs — raw map.call would split them
-    var offs = Array.from(flag).map(function (c) { return c.codePointAt(0) - 127462; });
-    if (offs.length === 2 && offs[0] >= 0 && offs[0] <= 25 && offs[1] >= 0 && offs[1] <= 25) {
-      var region = String.fromCharCode(65 + offs[0], 65 + offs[1]);
-      var RD = new Intl.DisplayNames([lang], {type: 'region', fallback: 'code'});
-      var rn = RD.of(region);
-      if (rn && rn !== region) {
-        document.querySelectorAll('.fact').forEach(function (f) {
-          var k = f.querySelector('.k'), v = f.querySelector('.v');
-          if (k && v && k.textContent.indexOf('\\uD83C\\uDF0D') > -1) v.textContent = rn;
-        });
-      }
-    }
-  } catch (e) {}
-})();
 async function rates(){
   try {
     const r = await fetch('https://api.frankfurter.dev/v1/latest?from=' + CODE);
-    if (r.ok) return (await r.json()).rates;
+    if (r.ok) {
+      const data = await r.json();
+      if (data && data.rates) return {rates:data.rates, source:'Frankfurter', date:data.date || ''};
+    }
   } catch (e) {}
   try {
     const r = await fetch('https://api.exchangerate-api.com/v4/latest/' + CODE);
-    if (r.ok) return (await r.json()).rates;
+    if (r.ok) {
+      const data = await r.json();
+      if (data && data.rates) {
+        const date = data.time_last_updated ? new Date(data.time_last_updated * 1000).toISOString().slice(0, 10) : '';
+        return {rates:data.rates, source:'ExchangeRate-API', date:date};
+      }
+    }
   } catch (e) {}
   return null;
 }
 let R = null;
 (async () => {
-  R = await rates();
+  const data = await rates();
+  R = data && data.rates;
   const s = document.getElementById('st');
   if (!R) { s.textContent = {fail}; return; }
-  s.textContent = {loaded};
+  s.textContent = {loaded} + ' · ' + data.source + (data.date ? ' · ' + data.date : '');
   const tb = document.getElementById('rt');
   for (const t of {targets_js}) {
     if (R[t] === undefined) continue;
@@ -1036,11 +1159,15 @@ def tools_bar(lang, sub, root, lang_filter=None):
 def build_currency_page(code, en_name, lang="en"):
     C = CONTENT_UI.get(lang, CONTENT_UI["en"])
     info = CURRENCY_INFO.get(code, {})
-    name = info.get("name", en_name)
-    # localized <title>/<meta description>; the English name stays in the
-    # static HTML and is swapped to the localized one at runtime via CLDR
-    cur_title = C.get("curTitle", CONTENT_UI["en"]["curTitle"]).replace("{name}", name).replace("{code}", code)
+    # Static localized name for every language (CLDR data), not just at
+    # runtime: titles, descriptions, H1, facts and the article now ship in the
+    # target language for crawlers and no-JS visitors alike.
+    name = cur_name(code, lang)
+    name_head = cap_first(name)
+    cur_title = C.get("curTitle", CONTENT_UI["en"]["curTitle"]).replace("{name}", name_head).replace("{code}", code)
     cur_desc = C.get("curDesc", CONTENT_UI["en"]["curDesc"]).replace("{name}", name).replace("{code}", code)
+    cur_title_attr = html_lib.escape(cur_title, quote=True)
+    cur_desc_attr = html_lib.escape(cur_desc, quote=True)
     country = info.get("country", "")
     symbol = info.get("symbol", "")
     sub = info.get("sub", "")
@@ -1055,20 +1182,22 @@ def build_currency_page(code, en_name, lang="en"):
     # language-aware paths: /currencies/try/ (en) vs /zh/currencies/try/
     at_root = (lang == "en")
     dirpart = "" if at_root else f"{lang}/"
-    # indexation: only the promoted languages × promoted currencies are
-    # crawlable; everything else stays online but noindexed
-    indexed = lang in INDEXED_LANGS and code in INDEXED_CURRENCIES
+    # index only when this language has a complete, currency-specific article;
+    # missing or partial translations remain available to visitors but noindexed
+    article_data = currency_article_for(lang, code)
+    indexed = currency_page_is_indexable(lang, code)
     # about section: English pages keep the hand-written blurb (for crawlers
     # and English readers); every other language uses its per-currency intro
     # when one exists (ABOUT_L10N), otherwise a localized generic template with
-    # the English currency name baked in, swapped to the localized name at runtime
+    # the localized currency name baked in; the runtime CLDR swap is now only a
+    # belt-and-braces fallback for older cached pages.
     if at_root:
         about_html = f'<p class="about" itemprop="description">{about}</p>'
     elif ABOUT_L10N.get(lang, {}).get(code):
         about_html = f'<p class="about" itemprop="description">{ABOUT_L10N[lang][code]}</p>'
     else:
-        about_txt = C["curAbout"].replace("{name}", name)
-        about_html = f'<p class="about" itemprop="description" data-en-name="{name}">{about_txt}</p>'
+        about_txt = C["curAbout"].replace("{name}", html_lib.escape(name_head)).replace("{code}", code)
+        about_html = f'<p class="about" itemprop="description">{about_txt}</p>'
     # "All currencies" nav: one up from /currencies/try/ or two up from /zh/currencies/try/
     up = "../" if at_root else "../../"
     home = BASE if at_root else BASE + f"{lang}/"
@@ -1078,7 +1207,7 @@ def build_currency_page(code, en_name, lang="en"):
     if indexed:
         hreflangs = "\n".join(
             f'<link rel="alternate" hreflang="{l}" href="{BASE}{"" if l == "en" else l + "/"}currencies/{code.lower()}/">'
-            for l in INDEXED_LANGS)
+            for l in INDEXED_LANGS if code in indexed_currency_codes(l))
         hreflangs += f'\n<link rel="alternate" hreflang="x-default" href="{BASE}currencies/{code.lower()}/">'
     else:
         hreflangs = ""
@@ -1086,9 +1215,9 @@ def build_currency_page(code, en_name, lang="en"):
     # minor-unit fact: per-language translation when available (SUB_L10N),
     # otherwise the original English value
     sub_display = SUB_L10N.get(code, {}).get(lang, sub)
-    fact_defs = [("ISO", code), ("♦", symbol or "—"), ("🌍", country or "—"), ("¢", sub_display or "—")]
+    fact_defs = [("ISO", code), ("♦", symbol or "—"), ("🌍", cur_country(code, lang) or "—"), ("¢", sub_display or "—")]
     facts = "".join(
-        f'<div class="fact"><div class="k">{k}</div><div class="v">{v}</div></div>'
+        f'<div class="fact"><div class="k">{k}</div><div class="v">{html_lib.escape(v)}</div></div>'
         for k, v in fact_defs if v and v != "—")
 
     # links to sibling currency pages: page sits at /currencies/<code>/ so a
@@ -1102,14 +1231,9 @@ def build_currency_page(code, en_name, lang="en"):
     # long-form article + FAQ: English articles come from CURRENCY_ARTICLES,
     # translations from ARTICLES_L10N[lang]; rendered on any indexed language
     # page that has a complete entry for this currency.
-    article_data = None
-    if lang == "en":
-        article_data = CURRENCY_ARTICLES.get(code)
-    elif lang in ARTICLES_L10N:
-        article_data = ARTICLES_L10N[lang].get(code)
     article_html = ""
     faq_schema = ""
-    if article_data and lang in INDEXED_LANGS:
+    if currency_article_is_complete(article_data) and lang in INDEXED_LANGS:
         A = article_data
         body = []
         for kind, text in A["sections"]:
@@ -1135,18 +1259,37 @@ def build_currency_page(code, en_name, lang="en"):
                                    ensure_ascii=False)
                       + '\n</script>')
 
-    # "page updated" stamp on pages that carry a long-form article
+    # Do not publish a build date as an editorial update date.
     updstamp = ""
+
+    # citation block: the currency's monetary authority plus the two public
+    # datasets the converter itself relies on. Rendered with the long-form
+    # article, on pages that are actually indexed.
+    sources_html = ""
     if article_html:
-        _upd = UI.get(lang, UI["en"]).get("pageUpdated", "Page updated: {d}").replace("{d}", BUILD_DATE)
-        updstamp = f'<p class="updstamp">{html_lib.escape(_upd)}</p>'
+        S = SOURCES_L10N.get(lang, SOURCES_L10N["en"])
+        _src = []
+        bank = CENTRAL_BANKS.get(code)
+        if bank:
+            _src.append(f'<li><a href="{html_lib.escape(bank[1], quote=True)}" rel="noopener">'
+                        f'{html_lib.escape(S["bank"])}: {html_lib.escape(bank[0])}</a></li>')
+        _src.append('<li><a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/'
+                    'euro_reference_exchange_rates/html/index.en.html" rel="noopener">'
+                    'ECB euro reference rates</a> · <a href="https://frankfurter.dev/" rel="noopener">Frankfurter</a></li>')
+        _src.append('<li><a href="https://www.bis.org/statistics/rpfx22.htm" rel="noopener">'
+                    'BIS Triennial Central Bank Survey</a></li>')
+        _about_label = TRUST_LABELS.get(lang, TRUST_LABELS["en"]).get("about", "About")
+        _src.append(f'<li><a href="{BASE}{dirpart}about/">'
+                    f'{html_lib.escape(_about_label)}</a></li>')
+        sources_html = (f'<section class="cur-article cur-sources">\n'
+                        f'<h2>{html_lib.escape(S["head"])}</h2>\n<ul>' + "".join(_src) + '</ul>\n</section>')
 
     # links to this currency's pair pages (rendered only where pair content exists)
     pair_links = ""
     if lang in PAIR_CONTENT:
         _pl = " ".join(
             f'<a href="../{f.lower()}-to-{t.lower()}/">{f} → {t}</a>'
-            for f, t in PAIRS if code in (f, t))
+            for f, t in PAIRS if code in (f, t) and pair_page_is_indexable(lang, f"{f}-{t}"))
         if _pl:
             pair_links = f'<div class="links" aria-label="Popular conversions">{_pl}</div>'
 
@@ -1188,8 +1331,8 @@ def build_currency_page(code, en_name, lang="en"):
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{cur_title}</title>
-<meta name="description" content="{cur_desc}">
+<title>{html_lib.escape(cur_title)}</title>
+<meta name="description" content="{cur_desc_attr}">
 <link rel="canonical" href="{canon}">
 {hreflangs}
 {robots_line}
@@ -1199,8 +1342,8 @@ def build_currency_page(code, en_name, lang="en"):
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Fxverter">
 <meta property="og:url" content="{canon}">
-<meta property="og:title" content="{cur_title}">
-<meta property="og:description" content="{cur_desc}">
+<meta property="og:title" content="{cur_title_attr}">
+<meta property="og:description" content="{cur_desc_attr}">
 <meta property="og:image" content="{BASE}og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
@@ -1209,17 +1352,15 @@ def build_currency_page(code, en_name, lang="en"):
   "@type": "WebPage",
   "@id": "{canon}#page",
   "url": "{canon}",
-  "name": "{cur_title}",
-  "description": "{cur_desc}",
+  "name": {json.dumps(cur_title, ensure_ascii=False)},
+  "description": {json.dumps(cur_desc, ensure_ascii=False)},
   "inLanguage": "{lang}",
-  "dateModified": "{BUILD_DATE}",
   "isPartOf": {{"@type": "WebSite", "name": "Fxverter", "url": "{BASE}"}},
-  "about": {{"@type": "Thing", "name": "{name}"}}
+  "about": {{"@type": "Thing", "name": {json.dumps(name_head, ensure_ascii=False)}}}
 }}
 </script>
 {faq_schema}
 {breadcrumb}
-<script src="https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/{code.lower()}.min.json" defer></script>
 {CUR_PAGE_CSS}
 {THEME_HELPERS}
 </head>
@@ -1230,7 +1371,7 @@ def build_currency_page(code, en_name, lang="en"):
   <div class="cur-head">
     <div class="cur-flag" aria-hidden="true">{flag}</div>
     <div>
-      <h1 itemprop="name">{name} ({code})</h1>
+      <h1 itemprop="name">{html_lib.escape(name_head)} ({code})</h1>
       <div class="sub">{META.get(lang, META["en"])[0].split("|")[0].strip()}</div>
     </div>
   </div>
@@ -1252,6 +1393,7 @@ def build_currency_page(code, en_name, lang="en"):
   <div class="links" aria-label="Other currencies">{major_links}</div>
   {pair_links}
   {article_html}
+  {sources_html}
   {updstamp}
 </main>
 {trust_foot}
@@ -1269,7 +1411,7 @@ def build_cur_index(lang="en"):
     C = CONTENT_UI.get(lang, CONTENT_UI["en"])
     at_root = (lang == "en")
     idx_items = "".join(
-        f'<li><a href="{c.lower()}/">{c} — {CURRENCY_INFO.get(c, {}).get("name", dict(CURRENCIES).get(c, c))}</a></li>'
+        f'<li><a href="{c.lower()}/">{c} — {html_lib.escape(cur_name(c, lang))}</a></li>'
         for c, n in CURRENCIES)
     # popular-pair links: only where this language has pair-page content
     pair_block = ""
@@ -1280,12 +1422,12 @@ def build_cur_index(lang="en"):
                       f'<div class="links" aria-label="Popular conversions">{_pl}</div>')
     home = BASE if at_root else BASE + f"{lang}/"
     up = "../" if at_root else "../../"
-    indexed = lang in INDEXED_LANGS
+    indexed = currency_index_is_complete(lang)
     trust_foot = trust_foot_html(lang, "" if at_root else lang + "/")
     if indexed:
         hreflangs = "\n".join(
             f'<link rel="alternate" hreflang="{l}" href="{BASE}{"" if l == "en" else l + "/"}currencies/">'
-            for l in INDEXED_LANGS)
+            for l in INDEXED_LANGS if currency_index_is_complete(l))
         hreflangs += f'\n<link rel="alternate" hreflang="x-default" href="{BASE}currencies/">'
     else:
         hreflangs = ""
@@ -1317,24 +1459,8 @@ def build_cur_index(lang="en"):
 {pair_block}
 </main>
 {trust_foot}
-<script>
-// localize currency names via the browser's built-in CLDR data — the static
-// English list stays for crawlers
-(function () {{
-  try {{
-    var DN = new Intl.DisplayNames([document.documentElement.lang || 'en'], {{type: 'currency', fallback: 'code'}});
-    document.querySelectorAll('main ul li a').forEach(function (a) {{
-      var i = a.textContent.indexOf(' — ');
-      if (i < 0) return;
-      var code = a.textContent.slice(0, i);
-      var loc = DN.of(code);
-      if (loc && loc !== code) a.textContent = code + ' — ' + loc;
-    }});
-     }} catch (e) {{}}
-  }})();
- </script>
- </body>
- </html>"""
+</body>
+</html>"""
 
 for _lang in CONTENT_UI:
     ld = cur_dir if _lang == "en" else os.path.join(_lang, "currencies")
@@ -1375,6 +1501,7 @@ def fetch_static_rates():
     snapshot tables are skipped and the page relies on the live converter."""
     import urllib.request
     rates = {}
+    rate_dates = {}
     for f in sorted({f for f, _t in PAIRS}):
         tos = sorted({t for ff, t in PAIRS if ff == f})
         try:
@@ -1383,13 +1510,16 @@ def fetch_static_rates():
                 headers={"User-Agent": "fxverter-build/1.0"})
             with urllib.request.urlopen(req, timeout=15) as r:
                 data = json.loads(r.read().decode())
+            if data.get("date"):
+                rate_dates[f] = data["date"]
             for t, v in (data.get("rates") or {}).items():
                 rates[(f, t)] = v
         except Exception:
             continue
-    return rates
+    return rates, rate_dates
 
-STATIC_RATES = fetch_static_rates()
+
+STATIC_RATES, STATIC_RATE_DATES = fetch_static_rates()
 
 PAIR_AMTS = [1, 5, 10, 25, 50, 100, 500, 1000, 5000]
 
@@ -1398,8 +1528,8 @@ def build_pair_page(f, t, lang):
     PC = PAIR_CONTENT[lang][key]
     U = PAIR_UI.get(lang, PAIR_UI["en"])
     C = CONTENT_UI.get(lang, CONTENT_UI["en"])
-    fname = CURRENCY_INFO.get(f, {}).get("name", f)
-    tname = CURRENCY_INFO.get(t, {}).get("name", t)
+    fname = cur_name(f, lang)
+    tname = cur_name(t, lang)
     f_flag = CURRENCY_INFO.get(f, {}).get("flag", "🏳️")
     t_flag = CURRENCY_INFO.get(t, {}).get("flag", "🏳️")
 
@@ -1408,9 +1538,9 @@ def build_pair_page(f, t, lang):
     home = BASE if at_root else BASE + f"{lang}/"
     canon = f"{BASE}{dirpart}currencies/{f.lower()}-to-{t.lower()}/"
     slug = f"{f.lower()}-to-{t.lower()}"
-    indexed = lang in INDEXED_LANGS
+    indexed = pair_page_is_indexable(lang, key)
     if indexed:
-        pair_langs = [l for l in INDEXED_LANGS if key in PAIR_CONTENT.get(l, {})]
+        pair_langs = [l for l in INDEXED_LANGS if pair_page_is_indexable(l, key)]
         hreflangs = "\n".join(
             f'<link rel="alternate" hreflang="{l}" href="{BASE}{"" if l == "en" else l + "/"}currencies/{slug}/">'
             for l in pair_langs)
@@ -1419,11 +1549,15 @@ def build_pair_page(f, t, lang):
         hreflangs = ""
 
     rate = STATIC_RATES.get((f, t))
+    rate_date = STATIC_RATE_DATES.get(f)
     snap = ""
     tables = ""
-    if rate:
+    if rate and rate_date:
         snap = (f'<p class="updstamp" style="margin:-0.5rem 0 1.2rem">1 {f} = {_fmt_rate(rate)} {t} · '
-                f'{html_lib.escape(U["pairAsOf"].replace("{d}", BUILD_DATE))}</p>')
+                f'{html_lib.escape(U["pairAsOf"].replace("{d}", rate_date))} · '
+                f'<a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/'
+                f'euro_reference_exchange_rates/html/index.en.html" rel="noopener">ECB</a> · '
+                f'<a href="https://frankfurter.dev/" rel="noopener">Frankfurter</a></p>')
         rows_f = "".join(
             f'<tr><td>{_fmt_amt(a)} {f}</td><td class="r">{_fmt_amt(a * rate)} {t}</td></tr>'
             for a in PAIR_AMTS)
@@ -1468,17 +1602,6 @@ def build_pair_page(f, t, lang):
 
     page_js = f"""<script>
 const PF = {json.dumps(f)}, PT = {json.dumps(t)};
-// localize the currency names in the subtitle via the browser's CLDR data —
-// the static English markup stays for crawlers (same policy as currency pages)
-try {{
-  var sub = document.querySelector('.sub[data-pf]');
-  if (sub && window.Intl && Intl.DisplayNames) {{
-    var DN = new Intl.DisplayNames([document.documentElement.lang || 'en'], {{type: 'currency', fallback: 'code'}});
-    var qf = sub.getAttribute('data-pf'), qt = sub.getAttribute('data-pt');
-    var fn = DN.of(qf), tn = DN.of(qt);
-    sub.textContent = (fn || qf) + ' (' + qf + ') \\u2192 ' + (tn || qt) + ' (' + qt + ')';
-  }}
-}} catch (e) {{}}
 const NF = new Intl.NumberFormat(document.documentElement.lang || 'en', {{maximumFractionDigits: 4}});
 let RATE = null;
 function fmt(v){{ try {{ return NF.format(v); }} catch(e){{ return String(v); }} }}
@@ -1488,32 +1611,38 @@ function pairCalc(v){{
   if (!isFinite(a) || !RATE) {{ out.textContent = ''; return; }}
   out.textContent = fmt(a) + ' ' + PF + ' = ' + fmt(a * RATE) + ' ' + PT;
 }}
+function pairRateLoaded(v, provider, date){{
+  RATE = v;
+  const st = document.getElementById('st');
+  st.textContent = {json.dumps(C.get("ratesLoaded", ""))} + ' · ' + provider + (date ? ' · ' + date : '');
+  const inp = document.getElementById('amt');
+  if (inp && inp.value) pairCalc(inp.value);
+}}
 async function pairRate(){{
   const st = document.getElementById('st');
   try {{
     const r = await fetch('https://api.frankfurter.dev/v1/latest?from=' + PF + '&to=' + PT);
     const j = await r.json();
-    if (j && j.rates && j.rates[PT]) {{ RATE = j.rates[PT]; st.textContent = {json.dumps(C.get("ratesLoaded", ""))}; return; }}
+    if (j && j.rates && j.rates[PT]) {{ pairRateLoaded(j.rates[PT], 'Frankfurter', j.date || ''); return; }}
     throw 0;
   }} catch(e) {{
     try {{
       const r2 = await fetch('https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/' + PF.toLowerCase() + '.min.json');
       const j2 = await r2.json();
       const v2 = j2 && j2[PF.toLowerCase()] && j2[PF.toLowerCase()][PT.toLowerCase()];
-      if (v2) {{ RATE = v2; st.textContent = {json.dumps(C.get("ratesLoaded", ""))}; return; }}
+      if (v2) {{ pairRateLoaded(v2, 'Currency API', j2.date || ''); return; }}
       throw 0;
     }} catch(e2) {{
       try {{
         const r3 = await fetch('https://api.exchangerate-api.com/v4/latest/' + PF);
         const j3 = await r3.json();
         const v3 = j3 && j3.rates && j3.rates[PT];
-        if (v3) {{ RATE = v3; st.textContent = {json.dumps(C.get("ratesLoaded", ""))}; return; }}
+        const date3 = j3 && j3.time_last_updated ? new Date(j3.time_last_updated * 1000).toISOString().slice(0, 10) : '';
+        if (v3) {{ pairRateLoaded(v3, 'ExchangeRate-API', date3); return; }}
         throw 0;
       }} catch(e3) {{ st.textContent = {json.dumps(C.get("ratesFail", ""))}; }}
     }}
   }}
-  const inp = document.getElementById('amt');
-  if (inp && inp.value) pairCalc(inp.value);
 }}
 pairRate();
 </script>"""
@@ -1547,7 +1676,6 @@ pairRate();
   "name": "{html_lib.escape(PC["title"], quote=True)}",
   "description": "{html_lib.escape(PC["description"], quote=True)}",
   "inLanguage": "{lang}",
-  "dateModified": "{BUILD_DATE}",
   "isPartOf": {{"@type": "WebSite", "name": "Fxverter", "url": "{BASE}"}},
   "about": [
     {{"@type": "Thing", "name": "{html_lib.escape(fname, quote=True)}"}},
@@ -1646,10 +1774,64 @@ if os.path.isdir(guides_dir):
         guide_entries.append({"slug": slug, "title": title, "description": desc, "sections": sections})
 
 
+def guide_content_metrics(content):
+    sections = content.get("sections") if isinstance(content, dict) else None
+    if not isinstance(sections, list):
+        return 0, 0, 0
+    headings = sum(1 for item in sections if isinstance(item, (tuple, list)) and len(item) == 2
+                   and item[0] == "h" and _has_text(item[1]))
+    prose_items = [item[1] for item in sections if isinstance(item, (tuple, list)) and len(item) == 2
+                   and item[0] in ("p", "li") and _has_text(item[1])]
+    body_chars = sum(len(re.sub(r"\s+", "", text)) for text in prose_items)
+    return headings, len(prose_items), body_chars
+
+
+def guide_content_is_complete(content):
+    if not isinstance(content, dict) or not content.get("title") or not content.get("description"):
+        return False
+    headings, prose, _body_chars = guide_content_metrics(content)
+    return headings >= 3 and prose >= 5
+
+
+def guide_translation_is_complete(lang, slug):
+    if lang == "en":
+        return any(entry["slug"] == slug and guide_content_is_complete(entry) for entry in guide_entries)
+    translated = GUIDE_L10N.get(lang, {}).get(slug)
+    if not guide_content_is_complete(translated):
+        return False
+    reference = next((entry for entry in guide_entries if entry["slug"] == slug), None)
+    if not reference:
+        return False
+    ref_headings, ref_prose, ref_chars = guide_content_metrics(reference)
+    headings, prose, body_chars = guide_content_metrics(translated)
+    # Keep materially abbreviated translations available to visitors, but do
+    # not signal them as complete indexed equivalents of the English guide.
+    if headings < max(3, int(ref_headings * 0.75 + 0.999)):
+        return False
+    if prose < max(5, int(ref_prose * 0.6 + 0.999)):
+        return False
+    min_body_ratio = 0.3 if lang == "zh" else 0.45
+    return body_chars >= max(500, int(ref_chars * min_body_ratio))
+
+
+def guide_language_is_complete(lang):
+    if lang not in INDEXED_LANGS or not guide_entries:
+        return False
+    return lang == "en" or all(guide_translation_is_complete(lang, entry["slug"]) for entry in guide_entries)
+
+
 def _guide_html(sections):
     def inline(text):
         escaped = "<br>".join(html_lib.escape(part, quote=False) for part in text.split("<br>"))
-        return re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", escaped)
+        escaped = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", escaped)
+        # markdown links, restricted to http(s) and site-relative targets so a
+        # guide file can cite primary sources without allowing javascript: URLs
+        def _link(m):
+            label, href = m.group(1), m.group(2)
+            if not (href.startswith("https://") or href.startswith("http://") or href.startswith("/")):
+                return m.group(0)
+            return f'<a href="{href}" rel="noopener">{label}</a>'
+        return re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", _link, escaped)
 
     rendered = []
     for kind, text in sections:
@@ -1672,7 +1854,7 @@ def _guide_page(slug, lang, title, desc, sections):
     url = f"{BASE}{prefix}guides/{slug}/"
     home = BASE if lang == "en" else f"{BASE}{lang}/"
     all_guides = f"{BASE}{prefix}guides/"
-    indexed = lang in INDEXED_LANGS
+    indexed = lang in INDEXED_LANGS and guide_translation_is_complete(lang, slug)
     title_attr = html_lib.escape(title, quote=True)
     desc_attr = html_lib.escape(desc, quote=True)
     article_data = json.dumps({
@@ -1683,11 +1865,10 @@ def _guide_page(slug, lang, title, desc, sections):
         "author": {"@type": "Person", "name": "Seyyid Kadir"},
         "publisher": {"@type": "Organization", "name": "Fxverter", "url": BASE},
         "mainEntityOfPage": url,
-        "dateModified": BUILD_DATE,
     }, ensure_ascii=False).replace("</", "<\\\\/")
     lang_links = "\n".join(
         f'<link rel="alternate" hreflang="{l}" href="{BASE}{"" if l == "en" else l + "/"}guides/{slug}/">'
-        for l in INDEXED_LANGS if slug in GUIDE_L10N.get(l, {}) or l == "en")
+        for l in INDEXED_LANGS if guide_translation_is_complete(l, slug))
     if lang_links:
         lang_links += f'\n<link rel="alternate" hreflang="x-default" href="{BASE}guides/{slug}/">'
     breadcrumb = breadcrumb_schema([
@@ -1742,11 +1923,12 @@ def build_guides_index(lang):
             f'<li><a href="{BASE}{article_prefix}guides/{entry["slug"]}/" lang="{article_lang}">{html_lib.escape(title)}</a><br>'
             f'<span style="color:var(--muted);font-size:0.75rem" lang="{article_lang}">{html_lib.escape(desc[:110])}</span></li>')
     items_html = "".join(items) or f'<li style="color:var(--muted)">{C["guidesEmpty"]}</li>'
-    indexed = lang in INDEXED_LANGS
+    indexed = guide_language_is_complete(lang)
     if indexed:
         hreflangs = "\n".join(
-            f'<link rel="alternate" hreflang="{l}" href="{BASE}{"" if l == "en" else l + "/"}guides/">'
-            for l in INDEXED_LANGS)
+            f'<link rel="alternate" hreflang="{l}" href="{BASE}{"" if l == "en" else l + "/"}guides/>'
+            for l in INDEXED_LANGS if guide_language_is_complete(l))
+
         hreflangs += f'\n<link rel="alternate" hreflang="x-default" href="{BASE}guides/">'
     else:
         hreflangs = ""
@@ -1994,10 +2176,12 @@ def build_trust_page(lang, key):
     dirpart = "" if at_root else f"{lang}/"
     home = BASE if at_root else BASE + f"{lang}/"
     canon = f"{BASE}{dirpart}{key}/"
-    hreflangs = "\n".join(
-        f'<link rel="alternate" hreflang="{l}" href="{BASE}{"" if l == "en" else l + "/"}{key}/">'
-        for l in INDEXED_LANGS)
-    hreflangs += f'\n<link rel="alternate" hreflang="x-default" href="{BASE}{key}/">'
+    hreflangs = ""
+    if key != "feedback" and lang in TRUST_INDEXED_LANGS:
+        hreflangs = "\n".join(
+            f'<link rel="alternate" hreflang="{l}" href="{BASE}{"" if l == "en" else l + "/"}{key}/">'
+            for l in TRUST_INDEXED_LANGS)
+        hreflangs += f'\n<link rel="alternate" hreflang="x-default" href="{BASE}{key}/">'
     body = []
     for kind, text in T["sections"]:
         if kind == "h":
@@ -2074,7 +2258,7 @@ function fxSubmitFeedback(ev) {{
 <meta name="description" content="{T["desc"]}">
 <link rel="canonical" href="{canon}">
 {hreflangs}
-{robots_meta(lang in INDEXED_LANGS)}
+{robots_meta(lang in TRUST_INDEXED_LANGS and key != "feedback")}
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E💱%3C/text%3E%3C/svg%3E">
 <meta name="theme-color" content="#0d0d14">
 <meta property="og:type" content="website">
@@ -2177,39 +2361,48 @@ urls = [_u(BASE, "1.0", lastmod=_home_lastmod)]
 for c in INDEXED_LANGS:
     if c != "en":
         urls.append(_u(f"{BASE}{c}/", "0.9", lastmod=_home_lastmod))
-urls.append(_u(f"{BASE}currencies/", "0.8", lastmod=_cur_lastmod))
-for code in indexed_cur:
+if currency_index_is_complete("en"):
+    urls.append(_u(f"{BASE}currencies/", "0.8", lastmod=_cur_lastmod))
+for code in indexed_currency_codes("en"):
     urls.append(_u(f"{BASE}currencies/{code.lower()}/", "0.7", lastmod=_cur_lastmod))
 for l in INDEXED_LANGS:
     if l == "en":
         continue
-    urls.append(_u(f"{BASE}{l}/currencies/", "0.6", lastmod=_cur_lastmod))
-    for code in indexed_cur:
+    if currency_index_is_complete(l):
+        urls.append(_u(f"{BASE}{l}/currencies/", "0.6", lastmod=_cur_lastmod))
+    for code in indexed_currency_codes(l):
         urls.append(_u(f"{BASE}{l}/currencies/{code.lower()}/", "0.6", lastmod=_cur_lastmod))
-# currency pair pages, English canonical + languages with translated content
+# currency pair pages, English canonical + languages with complete translated content
 for _pf, _pt in PAIRS:
     _pkey = f"{_pf}-{_pt}"
-    urls.append(_u(f"{BASE}currencies/{_pf.lower()}-to-{_pt.lower()}/", "0.6", "monthly", _pair_lastmod))
+    if pair_page_is_indexable("en", _pkey):
+        urls.append(_u(f"{BASE}currencies/{_pf.lower()}-to-{_pt.lower()}/", "0.6", "monthly", _pair_lastmod))
     for l in INDEXED_LANGS:
-        if l != "en" and _pkey in PAIR_CONTENT.get(l, {}):
+        if l != "en" and pair_page_is_indexable(l, _pkey):
             urls.append(_u(f"{BASE}{l}/currencies/{_pf.lower()}-to-{_pt.lower()}/", "0.5", "monthly", _pair_lastmod))
 # localized guide indexes and translated articles + English canonical pages
 for l in INDEXED_LANGS:
-    if l != "en":
+    if l != "en" and guide_language_is_complete(l):
         urls.append(_u(f"{BASE}{l}/guides/", "0.5", "monthly", _guide_lastmod))
-urls.append(_u(f"{BASE}guides/", "0.5", "monthly", _guide_lastmod))
+if guide_language_is_complete("en"):
+    urls.append(_u(f"{BASE}guides/", "0.5", "monthly", _guide_lastmod))
 for _entry in guide_entries:
     slug = _entry["slug"]
-    urls.append(_u(f"{BASE}guides/{slug}/", "0.6", "monthly", _guide_lastmod))
+    if guide_translation_is_complete("en", slug):
+        urls.append(_u(f"{BASE}guides/{slug}/", "0.6", "monthly", _guide_lastmod))
     for l in INDEXED_LANGS:
-        if l != "en" and slug in GUIDE_L10N.get(l, {}):
+        if l != "en" and guide_translation_is_complete(l, slug):
             urls.append(_u(f"{BASE}{l}/guides/{slug}/", "0.6", "monthly", _guide_lastmod))
-# support + trust pages (About / Privacy / Terms / Contact)
+# support pages are available in every indexed language; trust pages are
+# submitted only for language versions that passed legal/privacy review.
 for l in INDEXED_LANGS:
-    dp = "" if l == "en" else f"{l}/"
     if l != "en":
         urls.append(_u(f"{BASE}{l}/support/", "0.4", "monthly", _trust_lastmod))
+for l in TRUST_INDEXED_LANGS:
+    dp = "" if l == "en" else f"{l}/"
     for p in TRUST_PAGES:
+        if p == "feedback":
+            continue  # form-only page, kept out of the index (noindex, follow)
         urls.append(_u(f"{BASE}{dp}{p}/", "0.4", "monthly", _trust_lastmod))
 urls.append(_u(f"{BASE}support/", "0.4", "monthly", _trust_lastmod))
 write_text("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

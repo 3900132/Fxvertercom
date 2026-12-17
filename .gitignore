@@ -1,4 +1,6 @@
 __pycache__/
 *.pyc
+.zcode/
+.zcodeignore
 _tmp_*
 _refresh_*

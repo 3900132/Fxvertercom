@@ -18,20 +18,15 @@
 <link rel="alternate" hreflang="hi" href="https://fxverter.com/hi/about/">
 <link rel="alternate" hreflang="ar" href="https://fxverter.com/ar/about/">
 <link rel="alternate" hreflang="it" href="https://fxverter.com/it/about/">
-<link rel="alternate" hreflang="th" href="https://fxverter.com/th/about/">
 <link rel="alternate" hreflang="tr" href="https://fxverter.com/tr/about/">
 <link rel="alternate" hreflang="id" href="https://fxverter.com/id/about/">
 <link rel="alternate" hreflang="ms" href="https://fxverter.com/ms/about/">
-<link rel="alternate" hreflang="tl" href="https://fxverter.com/tl/about/">
 <link rel="alternate" hreflang="nl" href="https://fxverter.com/nl/about/">
 <link rel="alternate" hreflang="pl" href="https://fxverter.com/pl/about/">
 <link rel="alternate" hreflang="uk" href="https://fxverter.com/uk/about/">
 <link rel="alternate" hreflang="sv" href="https://fxverter.com/sv/about/">
 <link rel="alternate" hreflang="vi" href="https://fxverter.com/vi/about/">
 <link rel="alternate" hreflang="el" href="https://fxverter.com/el/about/">
-<link rel="alternate" hreflang="lo" href="https://fxverter.com/lo/about/">
-<link rel="alternate" hreflang="bn" href="https://fxverter.com/bn/about/">
-<link rel="alternate" hreflang="fa" href="https://fxverter.com/fa/about/">
 <link rel="alternate" hreflang="cs" href="https://fxverter.com/cs/about/">
 <link rel="alternate" hreflang="ro" href="https://fxverter.com/ro/about/">
 <link rel="alternate" hreflang="da" href="https://fxverter.com/da/about/">
@@ -367,9 +362,17 @@ if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
 <h2>为什么做这个站</h2>
 <p>大多数换算网站用弹窗、注册墙和装 App 提醒把真正的汇率埋在底下。我们想做相反的东西：一个快速、私密的工具，把诚实的中间市场参考汇率放在第一位，其余一律不打扰。整个产品就是一个静态页面，任何设备都能用，支持 29 种语言，安装为应用后离线也能用。</p>
 <h2>它有什么不同</h2>
-<ul><li>无需账号、无追踪——换算全部在你自己的浏览器中完成</li><li>三个可切换的公开数据源：Frankfurter（欧洲央行参考汇率）、ExchangeRate-API 和 Fawaz Currency API</li><li>56 种主流货币各有独立页面：实时换算表、30/90 天趋势图和货币档案</li><li>用大白话解释汇率究竟怎么运作的科普指南</li><li>可安装为应用（PWA），离线也能用最后一次缓存的汇率</li></ul>
-<h2>关于数据</h2>
+<ul><li>无需账号。换算金额留在浏览器中，但汇率服务和字体服务会收到连接元数据；详见隐私政策。</li><li>三个可切换的公开数据源：Frankfurter（欧洲央行参考汇率）、ExchangeRate-API 和 Fawaz Currency API</li><li>56 种主流货币各有独立页面：实时换算表、30/90 天趋势图和货币档案</li><li>用大白话解释汇率究竟怎么运作的科普指南</li><li>可安装为应用（PWA），离线也能用最后一次缓存的汇率</li></ul>
+<h2>我们如何获取并核对汇率</h2>
 <p>汇率来自公开的央行和市场数据源，每日更新，仅供参考。它们与你在 Google 或财经新闻里看到的是同一类基准——适合比价和规划，不是某笔具体汇款的成交报价。</p>
+<p>默认数据源是 <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" rel="noopener">欧洲央行每日发布的欧元参考汇率</a>，发布时间约为每个工作日 16:00（中欧时间），经 Frankfurter API 提供。欧洲央行不覆盖的货币，回退到 ExchangeRate-API 和 Fawaz Currency API。每个币种页面都会标注所用来源；货币对页面会标注参考汇率快照的日期。</p>
+<p>参考汇率不是成交汇率。银行、卡组织和汇款服务会加收点差和手续费，你实际支付的汇率会不同。我们发布的是基准，不是某笔汇款的报价。</p>
+<h2>内容如何生产与审核</h2>
+<p>币种档案和指南面向需要理解汇率的普通人，而不是交易员。关于汇率制度、央行和货币史的事实性表述，均对照一手来源核对——央行出版物、<a href="https://www.bis.org/statistics/rpfx22.htm" rel="noopener">BIS 三年期调查</a>和 <a href="https://data.imf.org/" rel="noopener">IMF 数据</a>——每篇币种文章底部都列出所用来源。</p>
+<p>每篇文章并没有单独标注内容审核日期，我们也不承诺固定的审核周期。货币对页面显示的是汇率快照日期，不是内容审核日期。发现重要变化（例如汇率制度改变）时，我们会更新相关页面。如果发现错误，请将页面链接和更正内容发送至 <a href="mailto:hello@fxverter.com">hello@fxverter.com</a>；也可以通过公开的 GitHub 仓库提出修改建议。我们会阅读反馈，通常会在几个工作日内回复。</p>
+<h2>广告与编辑独立性</h2>
+<p>本站可能展示广告，以覆盖托管和开发成本。广告主不会审阅、批准或影响我们的内容，我们也不出售文章或指南中的位置。在法律要求的地区，个性化广告仅在获得同意后展示。</p>
+<p>通过支持页面的自愿赞助帮助本站保持免费；赞助不会影响内容、排名或汇率。</p>
 <h2>谁在做这个站</h2>
 <p>Fxverter 由一名独立开发者构建和维护，靠用户支持运转。全部源代码在 GitHub 上公开——任何人都可以审查、自托管或提交改进。</p>
 <p>有问题、勘误或想法？写信到 <a href="mailto:hello@fxverter.com">hello@fxverter.com</a>——每封邮件我们都会看。</p>

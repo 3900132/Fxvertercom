@@ -32,10 +32,10 @@ A folded stash of **US Dollars or Euros** is the universal backup: exchangeable 
 
 ## The checklist
 
-1. Notify your bank, or better, use a no-foreign-fee card
-2. Take a small amount of home cash for the first hours, not the whole budget
-3. Withdraw locally at bank ATMs, decline conversion offers
-4. Always pay in local currency
-5. Keep a USD/EUR reserve somewhere separate from your wallet
+- Notify your bank, or better, use a no-foreign-fee card
+- Take a small amount of home cash for the first hours, not the whole budget
+- Withdraw locally at bank ATMs, decline conversion offers
+- Always pay in local currency
+- Keep a USD/EUR reserve somewhere separate from your wallet
 
 Do those five things and you will beat the rate most travelers get, without thinking about money again until the flight home.
